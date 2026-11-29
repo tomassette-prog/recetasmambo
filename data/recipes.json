@@ -92080,5 +92080,571 @@
     ],
     "fuente_url": "https://www.thermorecetas.com/magdalenas-de-chorizo/",
     "creado_en": "2026-11-28"
+  },
+  {
+    "id": "0948996e-9f70-4e94-989e-96df447f5e2d",
+    "slug": "bizcocho-de-calabaza",
+    "titulo": "Bizcocho de calabaza",
+    "descripcion": "Bizcocho de calabaza: receta de postre para 8 personas con un tiempo total de 46 min. Ingredientes principales: harina de repostería (y algo más por si consideramos que debemos añadirla), azúcar, pumpkin puree o de calabaza cocida (ver receta ). Los 3 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "https://www.thermorecetas.com/wp-content/uploads/2013/11/bizcocho-de-calabaza.jpg",
+    "categoria": "postres",
+    "tiempo_total_min": 46,
+    "comensales": 8,
+    "dificultad": "Fácil",
+    "ingredientes": [
+      "200 g de harina de repostería (y algo más por si consideramos que debemos añadirla)",
+      "140 g de azúcar",
+      "240 g de pumpkin puree o de calabaza cocida (ver receta )",
+      "50 g de aceite de oliva",
+      "2 huevos",
+      "50 g de leche",
+      "Nuez moscada rallada",
+      "Canela en polvo",
+      "Jengibre en polvo",
+      "1 pizca de sal",
+      "1 sobre de levadura tipo Royal"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Ponemos todos los ingredientes en la jarra, siguiendo el orden especificado en los ingredientes. Programamos 1 minutos, velocidad 4.",
+        "accesorio": "Cuchillas",
+        "velocidad": 4,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 1,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Si vemos que la mezcla queda demasiado ligera podemos añadir más harina y mezclar unos segundos en velocidad 4.",
+        "accesorio": "Cuchillas",
+        "velocidad": 4,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "baja",
+        "sin_convertir": true,
+        "notas_conversion": [
+          "El texto menciona un tiempo que no se ha podido convertir; revisar manualmente."
+        ]
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Vertemos la mezcla en el molde previamente engrasado y horneamos en el horno precalentado a 180 °C durante 45 minutos o una hora, dependiendo del molde utilizado y de nuestro horno. Podemos utilizar un palo de brocheta para saber cuando está listo: pinchamos el bizcocho y, si sale limpio, será señal de que ya está cocinado.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 45,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "horno",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Paso de horno: se programa en el horno, no en la Mambo.",
+          "Horno a 180 °C."
+        ]
+      }
+    ],
+    "fuente_url": "https://www.thermorecetas.com/bizcocho-de-calabaza/",
+    "creado_en": "2026-11-29"
+  },
+  {
+    "id": "0d6ef1d3-2fcd-446d-b61d-5767deda1e12",
+    "slug": "albondigas-de-tofu-con-salsa-de-albaricoques",
+    "titulo": "Albóndigas de tofu con salsa de albaricoques",
+    "descripcion": "Albóndigas de tofu con salsa de albaricoques: receta de carne para 4 personas con un tiempo total de 26 min. Ingredientes principales: Media cebolla (75 g aprox.), 2 zanahorias medianas (130 g aprox.), aceite de oliva. Los 12 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "https://www.thermorecetas.com/wp-content/uploads/2013/11/albondigas-tofu1.jpg",
+    "categoria": "carnes",
+    "tiempo_total_min": 26,
+    "comensales": 4,
+    "dificultad": "Difícil",
+    "ingredientes": [
+      "Media cebolla (75 g aprox.)",
+      "2 zanahorias medianas (130 g aprox.)",
+      "25 ml de aceite de oliva",
+      "250 g de tofu fresco",
+      "2 cucharadas de salsa de soja",
+      "Media cucharadita de sal",
+      "2 cucharaditas de semillas de sésamo (opcional)",
+      "2 cucharadas de harina",
+      "Aceite para freír las albóndigas",
+      "50 g de zanahorias",
+      "40 g de patata",
+      "20 ml de aceite",
+      "75 g de orejones de albaricoque (albaricoques secos)",
+      "150 ml de leche (vegetal si sois veganos)",
+      "media cucharadita de sal"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Pondremos primero los orejones en remojo en agua caliente durante al menos una hora (mejor si son más) antes de la preparación de la salsa",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "baja",
+        "sin_convertir": true,
+        "notas_conversion": [
+          "El texto menciona un tiempo que no se ha podido convertir; revisar manualmente."
+        ]
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Sacamos el tofu de su envoltorio y lo podemos a escurrir sobre un colador o envuelto en un paño para que suelte todo el líquido posible.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Introducimos en la jarra la cebolla partida, las zanahorias en grandes trozos y los 25 ml de aceite. Trituramos durante 6 segundos a velocidad 5. Con cubilete.",
+        "accesorio": "Cuchillas",
+        "velocidad": 5,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.1,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "Bajamos los restos de las paredes y las rehogamos durante 10 min, a 100 °C, velocidad 2.",
+        "accesorio": "Cuchillas",
+        "velocidad": 2,
+        "temperatura_c": 100,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 10,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 5,
+        "instruccion": "Añadimos el tofu, la sal, la salsa de soja y las semillas de sésamo. Programamos 5 minutos, 80 °C, velocidad 2. Sin cubilete.",
+        "accesorio": "Cuchillas",
+        "velocidad": 2,
+        "temperatura_c": 80,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 5,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 6,
+        "instruccion": "Sacamos la masa, la dejamos enfriar, formamos bolitas con las manos, las rebozamos en harina y las freímos en aceite.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 7,
+        "instruccion": "Ponemos primeramente los orejones en remojo en agua caliente durante al menos una hora (mejor si son más) antes de la preparación de la salsa.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "baja",
+        "sin_convertir": true,
+        "notas_conversion": [
+          "El texto menciona un tiempo que no se ha podido convertir; revisar manualmente."
+        ]
+      },
+      {
+        "paso_numero": 8,
+        "instruccion": "Introducimos en la jarra las zanahorias y la patata (con piel) en grandes trozos. Trituramos durante 5 segundos, velocidad 5.",
+        "accesorio": "Cuchillas",
+        "velocidad": 5,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.08,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 9,
+        "instruccion": "Bajamos los restos de las paredes, añadimos en aceite y cocemos durante 10 minutos, 100 °C, velocidad 2. Con cubilete.",
+        "accesorio": "Cuchillas",
+        "velocidad": 2,
+        "temperatura_c": 100,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 10,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 10,
+        "instruccion": "Añadimos los orejones, la sal y la leche. Trituramos durante 1 minuto a velocidad 1.",
+        "accesorio": "Cuchillas",
+        "velocidad": 1,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 1,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 11,
+        "instruccion": "Comprobamos la sal y la textura, rectificamos de sal y añadimos más leche si la queremos más fluida. Mezclamos 10 segundos a velocidad 7.",
+        "accesorio": "Cuchillas",
+        "velocidad": 7,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.17,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 12,
+        "instruccion": "Servimos las albóndigas con su salsa.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      }
+    ],
+    "fuente_url": "https://www.thermorecetas.com/albondigas-de-tofu-con-salsa-de-albaricoques/",
+    "creado_en": "2026-11-29"
+  },
+  {
+    "id": "7a1b460b-aa4e-4f56-8dd6-a84f8fc6ec3f",
+    "slug": "bacalao-a-la-plancha-con-tapenade-de-provenza",
+    "titulo": "Bacalao a la plancha con tapenade de provenza",
+    "descripcion": "Bacalao a la plancha con tapenade de provenza: receta de pescado para 6 personas con un tiempo total de 6 min. Ingredientes principales: omos de bacalao desalado, r de aceitunas negras sin hueso, r de atún de lata al natural. Los 4 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "https://www.thermorecetas.com/wp-content/uploads/2013/11/Bacalao_tapenade.jpg",
+    "categoria": "pescados",
+    "tiempo_total_min": 6,
+    "comensales": 6,
+    "dificultad": "Fácil",
+    "ingredientes": [
+      "6 lomos de bacalao desalado",
+      "330 gr de aceitunas negras sin hueso",
+      "50 gr de atún de lata al natural",
+      "3 dientes de ajo",
+      "8 anchoas",
+      "1 cucharada de alcaparras",
+      "1 cucharadita de tomillo",
+      "30 gr de aceite de oliva virgen extra",
+      "Pimienta molida"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Ponemos todos los ingredientes en la jarra, excepto el aceite, y trituramos 3 minutos, subiendo la velocidad de forma progresiva 5 y 8 (ajústala a mano: la Mambo no tiene velocidad progresiva).",
+        "accesorio": "Cuchillas",
+        "velocidad": 8,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 3,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Velocidad progresiva 5-8: la Mambo no la programa; ajusta la velocidad a mano en 2 tramos."
+        ],
+        "velocidad_progresiva": [
+          5,
+          8
+        ]
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Bajamos los restos de la tapadera y las paredes con la espátula. Cerramos la jarra con la tapa y el cubilete y ponemos el selector en velocidad 4 (sin tiempo) y vamos echando el aceite por la tapa poco a poco (como si fuera una mayonesa). El aceite irá cayendo despacito por el cubilete y la tapadera.",
+        "accesorio": "Cuchillas",
+        "velocidad": 4,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "baja",
+        "sin_convertir": true,
+        "notas_conversion": [
+          "El texto original no indica tiempo de programación; hay que revisar manualmente."
+        ]
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Ya sólo nos queda hacer nuestro bacalao a la plancha o al horno (como más os guste). Recordad dejar el pescado jugoso por dentro. Si lo hacéis a la plancha, con 3 minutos por cada cara será suficiente si los lomos no son muy gruesos. Y también recordad que deben estar muy bien secos, sino no se hará bien a la plancha.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 3,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "horno",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Paso de horno: se programa en el horno, no en la Mambo."
+        ]
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "En breve publicaremos otra receta donde podréis aprovechar el tapenade que os haya sobrado, así que mientras… guardadlo en un botecito de cristal o un tupper en la nevera.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      }
+    ],
+    "fuente_url": "https://www.thermorecetas.com/bacalao-la-plancha-con-tapenade-de-provenza/",
+    "creado_en": "2026-11-29"
+  },
+  {
+    "id": "fd1830dc-93b0-4170-b2e6-ee456fc9d81b",
+    "slug": "pudding-de-limon",
+    "titulo": "Pudding de limón",
+    "descripcion": "Pudding de limón: receta de postre para 8 personas con un tiempo total de 53 min. Ingredientes principales: mantequilla, azúcar pulverizada, el zumo de 1 limón y medio. Los 6 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "https://www.thermorecetas.com/wp-content/uploads/2013/11/pudding-de-limón-thermorecetas.jpg",
+    "categoria": "postres",
+    "tiempo_total_min": 53,
+    "comensales": 8,
+    "dificultad": "Media",
+    "ingredientes": [
+      "50 g de mantequilla",
+      "150 g de azúcar pulverizada",
+      "el zumo de 1 limón y medio",
+      "2 huevos",
+      "190 g de leche",
+      "60 g de harina bizcochona",
+      "Sal"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Precalentar el horno a 150 °C, sin ventilador ni turbo.",
+        "accesorio": "Cuchillas",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "horno",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Paso de horno: se programa en el horno, no en la Mambo.",
+          "Horno a 150 °C."
+        ]
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Poner la Mariposa en las cuchillas. Batir la claras con un pellizco de sal durante 2 minutos, velocidad 4. Retirar y reservar.",
+        "accesorio": "Mariposa",
+        "velocidad": 4,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 2,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Sin lavar la jarra, poner la mantequilla y el azúcar. Batir durante 30 segundos a velocidad 6. Bajar la mantequilla hacia las cuchillas e incorporar el zumo, las yemas, la harina y la leche. Batir durante 30 segundos a velocidad 4.",
+        "accesorio": "Cuchillas",
+        "velocidad": 6,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 1,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "Incorporar las claras a punto de nieve que teníamos reservadas. Meclar con movimientos envolventes.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 5,
+        "instruccion": "Verter la mezcla sobre un molde ligeramente untado de mantequilla, aceite o spray.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 6,
+        "instruccion": "Colocar el molde dentro del horno, en la parte más baja y sobre la rejilla. Hornear unos 50 minutos o hasta que la parte superior esté ligeramente tostada.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 50,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "horno",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Paso de horno: se programa en el horno, no en la Mambo."
+        ]
+      }
+    ],
+    "fuente_url": "https://www.thermorecetas.com/pudding-de-limon/",
+    "creado_en": "2026-11-29"
+  },
+  {
+    "id": "c1405550-17d2-4beb-9f85-9bf573276fd2",
+    "slug": "emulsion-de-patata-con-pulpo",
+    "titulo": "Emulsión de patata con pulpo",
+    "descripcion": "Emulsión de patata con pulpo: receta de pescado para 18 personas con un tiempo total de 39 min. Ingredientes principales: agua, 1 hoja de laurel, ' de sal. Los 3 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "https://www.misthermorecetas.com/wp-content/uploads/2021/12/emulsion_patata_pulpo.jpg",
+    "categoria": "pescados",
+    "tiempo_total_min": 39,
+    "comensales": 18,
+    "dificultad": "Fácil",
+    "ingredientes": [
+      "1500 g de agua",
+      "1 hoja de laurel",
+      "1½ cucharadita' de sal",
+      "500 g de patatas para cocer (rojas) en trozos",
+      "350-400 g de pulpo cocido, cortado en rodajas",
+      "200 g de nata",
+      "30 g de aceite de oliva virgen extra",
+      "1-2 pellizcos de pimienta molida",
+      "80 g de aceite de oliva virgen extra",
+      "1 cucharada rasa de pimentón dulce",
+      "½ cucharadita de pimentón picante",
+      "1 pellizco de sal",
+      "3-4 pellizcos de sal en escamas"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "En la jarra del Thermomix ponemos el agua y la hoja de laurel. Programamos 15 minutos, 100 °C y velocidad 1, poniendo el cestillo sobre la tapa en lugar del cubilete. Añadimos 1 cucharadita de sal. Introducimos el cestillo con las patatas y situamos la Vaporera de dos niveles en su posición con el pulpo en rodajas. Tapamos y programamos 20 minutos, 120 °C con la Vaporera de dos niveles y velocidad 1. Retiramos la Vaporera de dos niveles y reservamos tapado. Con la muesca de la espátula, extraemos el cestillo y vaciamos la jarra. Ponemos en la jarra la patata cocida, ½ cucharadita de sal, la nata, el aceite y la pimienta. Programamos 3 minutos, 70 °C y velocidad 4. Vertemos en una manga pastelera y reservamos. Lavamos y secamos la jarra y la tapa.",
+        "accesorio": "Cestillo de hervir",
+        "velocidad": 1,
+        "temperatura_c": 100,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 38,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Ponemos el aceite en la jarra y lo calentamos durante 1 minuto, 100 °C y velocidad 1, poniendo el cestillo sobre la tapa en lugar del cubilete. Añadimos el pimentón dulce, el pimentón picante y la sal. Mezclamos durante 10 segundos, a velocidad 3.",
+        "accesorio": "Cestillo de hervir",
+        "velocidad": 1,
+        "temperatura_c": 100,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 1.17,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Repartimos la emulsión de patata en vasos de chupito o similares e introducimos en cada uno una cucharilla pequeña. Ponemos encima una rodaja de pulpo (si son pequeñas podemos poner 2 o 3 en cada jarra) y regamos con el aceite de pimentón. Espolvoreamos con unas escamas de sal y servimos.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      }
+    ],
+    "fuente_url": "https://www.misthermorecetas.com/emulsion-de-patata-con-pulpo/",
+    "creado_en": "2026-11-29"
   }
 ]
