@@ -92646,5 +92646,255 @@
     ],
     "fuente_url": "https://www.misthermorecetas.com/emulsion-de-patata-con-pulpo/",
     "creado_en": "2026-11-29"
+  },
+  {
+    "id": "9ef541e7-a0b6-4ab7-a179-27939ea9c0d8",
+    "slug": "arroz-con-marisco-sin-fumet-ni-caldo-de-pescado",
+    "titulo": "Arroz con marisco (sin fumet ni caldo de pescado)",
+    "descripcion": "Arroz con marisco (sin fumet ni caldo de pescado): receta de arroces para 4 personas con un tiempo total de 48 min. Ingredientes principales: tomate triturado, natural o en conserva, cebolla, ajo. Los 6 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "https://www.thermorecetas.com/wp-content/uploads/2013/11/arroz-con-marisco.jpg",
+    "categoria": "arroces",
+    "tiempo_total_min": 48,
+    "comensales": 4,
+    "dificultad": "Media",
+    "ingredientes": [
+      "200 g de tomate triturado, natural o en conserva",
+      "100 g de cebolla",
+      "2 dientes de ajo",
+      "1 zanahoria cortada en trozos grandes",
+      "70 g de aceite de oliva",
+      "1 cucharadita de pimentón de la Vera dulce",
+      "1 litro de agua",
+      "Sal",
+      "Azafrán o colorante (opcional, yo no le he puesto)",
+      "200 g de arroz",
+      "300 g de marisco (puede ser congelado)"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Sacamos el marisco del congelador para que esté descongelado cuando vayamos a preparar el arroz. Si no lo hemos descongelado y se nos echa el tiempo encima podemos utilizar el microondas para descongelarlo, utilizando la función adecuada.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Ponemos el tomate, la cebolla, los ajos y la zanahoria en la jarra. Programamos 5 segundos, velocidad 4.",
+        "accesorio": "Cuchillas",
+        "velocidad": 4,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.08,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Bajamos con la espátula lo que haya podido quedar en las paredes. Añadimos ahora el aceite y programamos 15 minutos, 120 °C con la Vaporera de dos niveles, con la Cuchara MamboMix (función SlowMambo), Cuchara MamboMix, velocidad 1. Acabado el tiempo, quitamos la tapa y echamos el pimentón alrededor de las cuchillas. Cerramos la jarra y programamos 20 segundos, 120 °C con la Vaporera de dos niveles, con la Cuchara MamboMix (función SlowMambo), Cuchara MamboMix, velocidad 1.",
+        "accesorio": "Vaporera",
+        "velocidad": 1,
+        "temperatura_c": 120,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 15.33,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "Añadimos el agua y la sal y programamos 20 minutos, 100 °C, con la Cuchara MamboMix (función SlowMambo), Cuchara MamboMix, velocidad 1.",
+        "accesorio": "Cuchara MamboMix",
+        "velocidad": 1,
+        "temperatura_c": 100,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 20,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 5,
+        "instruccion": "Incorporamos ahora el colorante o el azafrán, si queremos utilizarlo, el arroz y el marisco. Programamos 13 minutos, 100 °C, con la Cuchara MamboMix (función SlowMambo), Cuchara MamboMix, velocidad 1.",
+        "accesorio": "Cuchara MamboMix",
+        "velocidad": 1,
+        "temperatura_c": 100,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 13,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 6,
+        "instruccion": "Y listo. Servimos inmediatamente.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      }
+    ],
+    "fuente_url": "https://www.thermorecetas.com/arroz-con-marisco-express-sin-fumet/",
+    "creado_en": "2026-11-30"
+  },
+  {
+    "id": "b1a19e8b-ace8-45c4-8d17-b1bfd1f1f24e",
+    "slug": "batido-de-chocolate-caliente",
+    "titulo": "Batido de chocolate caliente",
+    "descripcion": "Batido de chocolate caliente: receta de bebida para 4 personas con un tiempo total de 10 min. Ingredientes principales: chocolate negro, itro de leche, sopera de miel. Los 3 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "https://www.thermorecetas.com/wp-content/uploads/2013/11/batido-invierno.jpg",
+    "categoria": "bebidas",
+    "tiempo_total_min": 10,
+    "comensales": 4,
+    "dificultad": "Fácil",
+    "ingredientes": [
+      "75 g de chocolate negro",
+      "1 litro de leche",
+      "1 cucharada sopera de miel",
+      "25 ml de brandy (el brandy es al gusto, podéis eliminarlo o añadir más)"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Introducimos en la jarra el chocolate troceado y lo rayamos a golpe de turbo",
+        "accesorio": "Cuchillas",
+        "velocidad": "Turbo",
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "baja",
+        "sin_convertir": true,
+        "notas_conversion": [
+          "El texto original no indica tiempo de programación; hay que revisar manualmente."
+        ]
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Añadimos la leche y la miel. Calentamos durante 10 minutos, 80 °C, velocidad 5",
+        "accesorio": "Cuchillas",
+        "velocidad": 5,
+        "temperatura_c": 80,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 10,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Añadimos el brandy y mezclamos durante 10 segundos, velocidad 3.",
+        "accesorio": "Cuchillas",
+        "velocidad": 3,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.17,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      }
+    ],
+    "fuente_url": "https://www.thermorecetas.com/batido-de-chocolate-caliente/",
+    "creado_en": "2026-11-30"
+  },
+  {
+    "id": "e2bb3f53-03d4-49b7-bc9c-85964a786ad9",
+    "slug": "mousse-de-jamon-cocido",
+    "titulo": "Mousse de jamón cocido",
+    "descripcion": "Mousse de jamón cocido: receta de carne para 8 personas con un tiempo total de 1 min. Ingredientes principales: jamón cocido, queso de untar, queso de cabra. Los 3 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "https://www.thermorecetas.com/wp-content/uploads/2013/11/mousse-de-jamón-cocido-thermorecetas.jpg",
+    "categoria": "carnes",
+    "tiempo_total_min": 1,
+    "comensales": 8,
+    "dificultad": "Fácil",
+    "ingredientes": [
+      "400 g de jamón cocido",
+      "100 g de queso de untar",
+      "50 g de queso de cabra",
+      "30 g de nata para cocinar",
+      "10 g de coñac o brandy",
+      "Pimienta y perejil picado"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Poner el jamón, el queso de cabra, la nata y el coñac en la jarra. Triturar durante 30 segundos a velocidad 5. Retirar la mitad de la preparación a un cuenco y reservar.",
+        "accesorio": "Cuchillas",
+        "velocidad": 5,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.5,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Añadir el queso de untar y programar 45 segundos, velocidad 5. Juntar las dos preparaciones, sazonar con pimienta recién molida y espolvorear el perejil picado. Mezclar con la espátula hasta que estén bien integradas.",
+        "accesorio": "Cuchillas",
+        "velocidad": 5,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.75,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Servir acompañado de tostadas de pan o grissini.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      }
+    ],
+    "fuente_url": "https://www.thermorecetas.com/mousse-de-jamon-cocido/",
+    "creado_en": "2026-11-30"
   }
 ]
