@@ -75,6 +75,21 @@ export default async function CategoryPage({ params }: Props) {
           {recipes.length} {recipes.length === 1 ? "receta" : "recetas"}
         </p>
 
+        <section className="max-w-3xl mb-10">
+          <p className="text-gray-600 leading-relaxed">
+            {recipes.length === 1
+              ? `La receta de ${cat.nombre.toLowerCase()} de Recetas Mambo está convertida a Mambo paso a paso:`
+              : `Las ${recipes.length} recetas de ${cat.nombre.toLowerCase()} de Recetas Mambo están convertidas a Mambo paso a paso:`}{" "}
+            cada ficha indica accesorio, velocidad, temperatura y tiempo para
+            cada instrucción, junto con las notas de conversión de la receta
+            original.{" "}
+            <Link href="/convertir" className="underline" style={{ color: "#00AC46" }}>
+              Convierte tu propia receta
+            </Link>{" "}
+            y tendrás la misma ficha lista para cocinar.
+          </p>
+        </section>
+
         {recipes.length === 0 ? (
           <p className="text-gray-400 py-16 text-center">
             Aún no hay recetas en esta categoría. ¡Usa el conversor para añadir!
