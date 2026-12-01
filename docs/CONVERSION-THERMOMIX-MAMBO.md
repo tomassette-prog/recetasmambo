@@ -22,6 +22,13 @@ Cada fila indica si la equivalencia está **VERIFICADA** contra fuentes oficiale
    esta generación; solo especificaciones de tienda). Todas las equivalencias del motor se limitan
    al rango seguro común de ambas generaciones (velocidades 0-10, temperaturas ≤ 120 °C) salvo
    indicación expresa.
+3. **Reverificación 2026-12-01** del PDF oficial del manual (304 pp., todos los idiomas): los
+   términos «velocidad cuchara», «espiga», «Varoma» y «giro inverso» **no aparecen** en el manual
+   (cero ocurrencias); «giro»/«izquierda» solo aparecen en otros contextos (anillo del accesorio de
+   limpieza, gestos de pantalla). Confirma que **no existe tabla oficial de equivalencias** Thermomix
+   → Mambo: las cuatro equivalencias NO VERIFICADAS de la tabla inferior siguen **pendientes de
+   revisión humana** (fuentes de comunidad consultadas se contradicen entre sí y no se usan como
+   verificación).
 
 ## Especificaciones verificadas de la Mambo (manual oficial)
 
@@ -71,7 +78,7 @@ no usar la Mariposa a la vez que la espátula ni por encima de velocidad 4 (p. 5
 | Thermomix | Mambo | Estado | Notas |
 |---|---|---|---|
 | Velocidad 0-10 | Velocidad 0-10 (misma escala) | VERIFICADO | Ambas escalas comparten 0-10; la jarra Victory XL llega a 15 pero no se usa. |
-| Turbo | Turbo (≤ 5 s por pulsación, solo cuchillas) | VERIFICADO | Si el paso pide más de 5 s se marca `confianza: "media"` con nota «repetir en pulsos». |
+| Turbo | Turbo (≤ 5 s por pulsación, solo cuchillas) | VERIFICADO | Si el paso pide más de 5 s se marca `confianza: "media"` con nota «repetir en pulsos». «N golpes/pulsos de turbo» son N pulsaciones de Turbo (sin tiempo programado, `confianza: "media"`). |
 | Temperaturas 37-120 °C | Mismo valor | VERIFICADO | Dentro del rango 37-180 °C de la Mambo y del 37-120 °C de la generación anterior. |
 | «sin temperatura» | Sin calor (sin temperatura ni potencia) | VERIFICADO | `temperatura_c: null`, nota «Sin calor». |
 | «a temperatura ambiente» | Sin calor (se refiere al ingrediente) | VERIFICADO | No se lee como programación de temperatura. |
@@ -84,11 +91,14 @@ no usar la Mariposa a la vez que la espátula ni por encima de velocidad 4 (p. 5
 | Mariposa | Mariposa (máx. velocidad 4) | VERIFICADO | «Montar: … gracias a su mariposa». |
 | «espátula» (raspar) | Espátula | VERIFICADO | Accesorio incluido en la caja. |
 | «con la espátula colocada/puesta» (accesorio de remover de Thermomix) | Cuchara MamboMix | NO VERIFICADO | En Mambo el accesorio de remover es la Cuchara MamboMix. |
-| «velocidad progresiva 5-7-9» | Rampa manual 5 → 7 → 9 | VERIFICADO (limitación) | La Mambo no tiene velocidad progresiva programable (no figura en el manual); el texto indica el ajuste manual y se guarda `velocidad_progresiva: [5, 7, 9]`. |
-| Medias velocidades («3 1/2», «1/2») | Entero más cercano (4, 1) | NO VERIFICADO | La Mambo solo admite velocidades enteras; se redondea al entero más cercano y se marca `confianza: "media"` conservando el valor original en la nota. |
+| «velocidad progresiva 5-7-9» (también «velocidad 5-7-9» sin la palabra «progresiva» y «progresivo» en masculino) | Rampa manual 5 → 7 → 9 | VERIFICADO (limitación) | La Mambo no tiene velocidad progresiva programable (no figura en el manual); el texto indica el ajuste manual y se guarda `velocidad_progresiva: [5, 7, 9]`. |
+| Medias velocidades («3 1/2», «1/2», «4 y medio») | Entero más cercano (4, 1, 5) | NO VERIFICADO | La Mambo solo admite velocidades enteras; se redondea al entero más cercano y se marca `confianza: "media"` conservando el valor original en la nota y en el texto («velocidad 4 (antes velocidad 3 1/2)»). |
+| «velocidad máxima» | Velocidad 10 | NO VERIFICADO | Máximo de la escala común 0-10; sin cifra oficial en el manual. Se marca `confianza: "media"`. «A máxima velocidad» (adjetivo delante, p. ej. de un microondas) NO se interpreta como velocidad de la robot. |
+| «sin tiempo» / «sin programar tiempo» / «sin temporizador» | Ejecución sin temporizador (`tiempo_minutos: null`) | VERIFICADO (limitación) | Equivale al uso sin temporizador de la Mambo (con los límites de uso continuo del manual); `confianza: "media"` y nota «Sin tiempo fijo». Ídem para «unos segundos hasta que…» (tiempo guiado por el punto descrito). |
+| «a la misma velocidad» / «a la misma temperatura» | Sin equivalencia automática | — | Remiten a un paso anterior; el motor no arrastra parámetros entre pasos, así que el paso se marca `sin_convertir: true` con nota explicativa. Revisión humana. |
 | Varoma (recipiente) / cocinar al vapor | Vaporera de dos niveles · Cestillo de hervir (máx. vel. 3) | VERIFICADO | Accesorios y límites del manual. |
 | «precalentamos el horno…», «horneamos…» | Paso de horno (`tipo_paso: "horno"`), sin parámetros de robot | VERIFICADO | El horno no es la Mambo: `velocidad: null`, `temperatura_c: null`; la temperatura del horno queda en la nota y el tiempo sí cuenta en el total. |
-| Tiempos: segundos / minutos / horas / rangos | Minutos (decimales para segundos), `tiempo_minutos` + `tiempo_max_minutos` en rangos | VERIFICADO | «20 segundos» → 0,33 min; «2-3 minutos» → 2-3 min. |
+| Tiempos: segundos / minutos / horas / rangos | Minutos (decimales para segundos), `tiempo_minutos` + `tiempo_max_minutos` en rangos | VERIFICADO | «20 segundos» → 0,33 min; «2-3 minutos» → 2-3 min; «4 o 5 minutos» → 4-5 min; «un par de horas» → 120 min (`confianza: "media"`, nota «aproximado»). |
 | Límites de tiempo por velocidad | Se respetan y se avisa | VERIFICADO | Velocidad 8+ más de 5 min o velocidades 1-7 más de 1 h → `confianza: "baja"` + nota (nunca se recorta el tiempo en silencio). |
 
 ## Metadatos de calidad por paso
@@ -96,7 +106,7 @@ no usar la Mariposa a la vez que la espátula ni por encima de velocidad 4 (p. 5
 | Campo | Valores | Significado |
 |---|---|---|
 | `confianza` | `alta` | Todo lo programable aparece explícito en el texto y se mapea 1:1. |
-| | `media` | Hay alguna aproximación documentada (redondeo de medias velocidades, equivalencias NO VERIFICADAS, accesorio inferido de la acción, rampas manuales). |
+| | `media` | Hay alguna aproximación documentada (redondeo de medias velocidades, equivalencias NO VERIFICADAS, accesorio inferido de la acción, rampas manuales, tiempos aproximados como «un par de horas», usos sin temporizador). |
 | | `baja` | Algo no se ha podido convertir o se sale de los límites documentados. Requiere revisión humana. |
 | `sin_convertir` | `true` | El parser no pudo extraer parámetros que el texto prometía (p. ej. «batimos» sin tiempo/velocidad). Implica `confianza: "baja"`. |
 | `tipo_paso` | `robot` / `horno` / `manual` | Dónde se ejecuta el paso. |
@@ -108,11 +118,20 @@ no usar la Mariposa a la vez que la espátula ni por encima de velocidad 4 (p. 5
 El texto de los pasos se reescribe con el vocabulario del manual de la Mambo:
 `vaso` → `jarra`, `Varoma` → `Vaporera de dos niveles`, `velocidad cuchara` → `Cuchara MamboMix, velocidad 1`,
 `giro a la izquierda` → `con la Cuchara MamboMix (función SlowMambo)`, `bocal` → `abertura de la tapa`,
-`sin temperatura` → `sin calor`, `180º` → `180 °C`. Se eliminan entidades HTML
-(`&amp;#8230;` → `…`) y se repara el mojibake UTF-8/Latin-1 (`DifÃ­cil` → `Difícil`).
+`sin temperatura` → `sin calor`, `180º` → `180 °C`, `velocidad 5-7-9` → `subiendo la velocidad de
+forma progresiva 5, 7 y 9 (ajústala a mano…)`.
 
-La reescritura es **idempotente**: volver a convertir un paso ya convertido conserva los
-mismos parámetros de máquina (cubierto por tests).
+Las aproximaciones conservan su valor original en el texto para que la marca de confianza
+sobreviva a re-conversiones: `velocidad 3 1/2` → `velocidad 4 (antes velocidad 3 1/2)`,
+`velocidad 4 y medio` → `velocidad 5 (antes velocidad 4 y medio)`, `velocidad Varoma` →
+`velocidad 1 (antes velocidad Varoma)`. Se eliminan entidades HTML (`&amp;#8230;` → `…`) y se
+repara el mojibake UTF-8/Latin-1 (`DifÃ­cil` → `Difícil`).
+
+La reescritura es **idempotente**: volver a convertir un paso ya convertido conserva los mismos
+parámetros de máquina **y las marcas de confianza** (el parser reconoce sus propias formas
+reescritas — «Cuchara MamboMix, velocidad 1/3», «función SlowMambo», «120 °C con la Vaporera de
+dos niveles», «(antes velocidad …)» — de modo que las equivalencias NO VERIFICADAS nunca se
+«lavan» a `confianza: "alta"` al re-ejecutar el pipeline). Cubierto por tests.
 
 ## Cálculo del tiempo total
 

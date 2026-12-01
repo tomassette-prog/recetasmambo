@@ -208,13 +208,16 @@ export type ParsedTime = {
   maxMinutos: number | null;
   aproximado: boolean;
   sinParsear: boolean;
+  /** Approximation note when a word quantity is mapped to a number ("un par de horas" → 2 h). */
+  nota?: string;
 };
 
+// Leading boundary also tolerates digits glued to a word ("durante3 minutos", source typo).
 const RE_RANGO_TIEMPO =
-  /\b(?:entre\s+)?(\d+(?:[.,]\d+)?)\s*(?:-|–|—|a|y)\s*(\d+(?:[.,]\d+)?)\s*(minutos?|mins?|m|segundos?|segs?|s|horas?|h)\b/i;
+  /(?:\b|(?<=[a-záéíóúñ]))(?:entre\s+)?(\d+(?:[.,]\d+)?)\s*(?:-|–|—|a|y|o)\s*(\d+(?:[.,]\d+)?)\s*(minutos?|mins?|m|segundas?|segundos?|segs?|s|horas?|h)\b/i;
 
 const RE_TIEMPO_UNIDAD =
-  /\b(\d+(?:[.,]\d+)?)\s*(horas?|h|minutos?|mins?|m|segundos?|segs?|s)\b/gi;
+  /(?:\b|(?<=[a-záéíóúñ]))(\d+(?:[.,]\d+)?)\s*(horas?|h|minutos?|mins?|m|segundas?|segundos?|segs?|s)\b/gi;
 
 function unitToMinutes(value: number, unit: string): number {
   const u = unit.toLowerCase();
@@ -261,6 +264,18 @@ export function parseStepTime(text: string | undefined | null): ParsedTime {
   }
   if (/\bminuto\s+y\s+medio\b/.test(t)) {
     return { minutos: 1.5, maxMinutos: null, aproximado: true, sinParsear: false };
+  }
+
+  // "un par de horas", "un par de minutos" → 2 units (approximate quantifier)
+  const parDe = /\bun\s+par\s+de\s+(minutos?|horas?|segundos?|segundas?)\b/.exec(t);
+  if (parDe) {
+    return {
+      minutos: round2(unitToMinutes(2, parDe[1])),
+      maxMinutos: null,
+      aproximado: true,
+      sinParsear: false,
+      nota: `«Un par de ${parDe[1]}» interpretado como 2 ${parDe[1]} (aproximado).`,
+    };
   }
 
   // Ranges: "2-3 minutos", "de 2 a 3 minutos", "entre 20 y 25 minutos"
@@ -322,7 +337,7 @@ export function parseSpeed(text: string): ParsedSpeed {
 
   // "velocidad progresiva 5-7-9" / "subiendo la velocidad de forma progresiva 5, 7 y 9"
   // → keep the ramp (not programmable on the Mambo)
-  const progresiva = /\bvelocidad(?:\s+[a-záéíóúñ]+){0,3}\s+progresiva\s+(?:hasta\s+)?(\d+(?:\s*[-–—,]\s*\d+|\s+y\s+\d+)+)/.exec(
+  const progresiva = /\bvelocidad(?:\s+[a-záéíóúñ]+){0,3}\s+progresiv[oa]\s+(?:hasta\s+)?(\d+(?:\s*[-–—,]\s*\d+|\s+y\s+\d+)+)/.exec(
     t
   );
   if (progresiva) {
@@ -338,7 +353,7 @@ export function parseSpeed(text: string): ParsedSpeed {
   }
 
   // "velocidad progresiva 5" (single target ramp, Thermomix TM31 wording)
-  const progresivaSimple = /\bvelocidad(?:\s+[a-záéíóúñ]+){0,3}\s+progresiva\s+(?:hasta\s+)?(\d{1,2})\b/.exec(t);
+  const progresivaSimple = /\bvelocidad(?:\s+[a-záéíóúñ]+){0,3}\s+progresiv[oa]\s+(?:hasta\s+)?(\d{1,2})\b/.exec(t);
   if (progresivaSimple) {
     const objetivo = nearestInt(num(progresivaSimple[1]));
     return {
@@ -346,6 +361,21 @@ export function parseSpeed(text: string): ParsedSpeed {
       velocidad: objetivo,
       progresiva: [objetivo],
       nota: "La Mambo no dispone de velocidad progresiva programable: sube la velocidad a mano.",
+    };
+  }
+
+  // Bare Thermomix ramps (word "progresiva" optional or masculine): "velocidad 5-7-9",
+  // "velocidad 6-7 progresivo" → same manual ramp as above.
+  const rampaBare = /\bvel(?:ocidad)?\.?\s*(\d{1,2}(?:\s*[-–—]\s*\d{1,2})+)(?:\s+progresiv[oa]\w*)?/.exec(t);
+  if (rampaBare) {
+    const rampa = (rampaBare[1].match(/\d+/g) ?? [])
+      .map((n) => nearestInt(num(n)))
+      .filter((n) => Number.isFinite(n));
+    return {
+      ...EMPTY_SPEED,
+      velocidad: rampa.length > 0 ? rampa[rampa.length - 1] : null,
+      progresiva: rampa,
+      nota: "La Mambo no dispone de velocidad progresiva programable.",
     };
   }
 
@@ -380,6 +410,25 @@ export function parseSpeed(text: string): ParsedSpeed {
     };
   }
 
+  // Rewritten forms produced by rewriteToMambo: recognize them again so the
+  // NO-VERIFIED equivalence marks survive re-conversion (confidence stays honest).
+  if (/\bcuchara\s+mambo\s*mix\b[^.]{0,30}\bvelocidad\s+1\b/.test(t)) {
+    return {
+      ...EMPTY_SPEED,
+      velocidad: 1,
+      especial: true,
+      nota: "«Velocidad cuchara» de Thermomix: Cuchara MamboMix a velocidad 1 (equivalencia conservadora, sin cifra oficial).",
+    };
+  }
+  if (/\bcuchara\s+mambo\s*mix\b[^.]{0,30}\bvelocidad\s+3\b/.test(t)) {
+    return {
+      ...EMPTY_SPEED,
+      velocidad: LIMITES_MAMBO.velocidadMaxPorAccesorio["Cuchara MamboMix"],
+      especial: true,
+      nota: "«Modo espiga» de Thermomix: Cuchara MamboMix a velocidad 3 (máximo documentado para amasar; equivalencia sin cifra oficial).",
+    };
+  }
+
   // Fractions: "velocidad 3 1/2", "velocidad 1/2" (Thermomix half speeds)
   const mixta = /\bvel(?:ocidad)?\.?\s*(\d+)\s+(\d+)\s*\/\s*(\d+)\b/.exec(t);
   if (mixta) {
@@ -399,6 +448,28 @@ export function parseSpeed(text: string): ParsedSpeed {
       velocidad: nearestInt(exacto),
       aproximada: true,
       nota: `La Thermomix indicaba velocidad ${fraccion[1]}/${fraccion[2]}; la Mambo solo admite velocidades enteras (redondeado al entero más cercano).`,
+    };
+  }
+
+  // "velocidad 4 y medio" (Thermomix half-speed wording)
+  const yMedio = /\bvel(?:ocidad)?\.?\s*(\d+)\s+y\s+medio\b/.exec(t);
+  if (yMedio) {
+    const exacto = num(yMedio[1]) + 0.5;
+    return {
+      ...EMPTY_SPEED,
+      velocidad: nearestInt(exacto),
+      aproximada: true,
+      nota: `La Thermomix indicaba velocidad ${yMedio[1]} y medio; la Mambo solo admite velocidades enteras (redondeado al entero más cercano).`,
+    };
+  }
+
+  // "velocidad máxima" → top of the shared 0-10 scale (no official figure; conservative)
+  if (/\bvel(?:ocidad)?\.?\s+maxima\b/.test(t)) {
+    return {
+      ...EMPTY_SPEED,
+      velocidad: LIMITES_MAMBO.velocidadMax,
+      especial: true,
+      nota: "«Velocidad máxima» de Thermomix interpretada como velocidad 10 (máximo de la escala común 0-10; sin cifra oficial en el manual Mambo).",
     };
   }
 
@@ -466,6 +537,21 @@ export function parseTemperature(text: string): ParsedTemp {
       temperatura: 120,
       inferida: true,
       nota: "«Temperatura Varoma» de Thermomix ≈ 120 °C (temperatura de referencia del manual Mambo para hervor/vapor).",
+    };
+  }
+
+  // Rewritten form ("temperatura Varoma" → "120 °C con la Vaporera de dos niveles"):
+  // recognize it again so the NO-VERIFIED equivalence survives re-conversion.
+  if (
+    /\bvaporera\b/.test(t) &&
+    !/\bvaroma\b/.test(t) &&
+    (/\b120\s*(?:º|°|˚)(?:\s*c\b)?/.test(t) || /\b120\s*grados\b/.test(t))
+  ) {
+    return {
+      ...EMPTY_TEMP,
+      temperatura: 120,
+      inferida: true,
+      nota: "«Temperatura Varoma» de Thermomix ≈ 120 °C (equivalencia NO VERIFICADA; el texto reescrito no permite distinguirla de un 120 °C explícito).",
     };
   }
 
@@ -562,7 +648,8 @@ export function rewriteToMambo(text: string, tipo: TipoPasoMambo = "robot"): str
   s = s.replace(/\bel\s+varoma\b/gi, "la Vaporera de dos niveles");
   s = s.replace(/\bal\s+varoma\b/gi, "a la Vaporera de dos niveles");
   s = s.replace(/\bdel\s+varoma\b/gi, "de la Vaporera de dos niveles");
-  s = s.replace(/\bvaroma\b/gi, "Vaporera de dos niveles");
+  s = s.replace(/(?<!antes )\bvelocidad\s+varoma\b/gi, "velocidad 1 (antes velocidad Varoma)");
+  s = s.replace(/(?<!velocidad )\bvaroma\b/gi, "Vaporera de dos niveles");
 
   s = s.replace(/\bvelocidad\s+(?:de\s+)?cuchara\b/gi, "Cuchara MamboMix, velocidad 1");
   s = s.replace(/\b(?:modo|velocidad)\s+espiga\b/gi, "Cuchara MamboMix, velocidad 3");
@@ -587,15 +674,32 @@ export function rewriteToMambo(text: string, tipo: TipoPasoMambo = "robot"): str
     (_m, objetivo: string) =>
       `subiendo la velocidad de forma progresiva hasta ${objetivo} (ajústala a mano: la Mambo no tiene velocidad progresiva)`
   );
-
-  // Half speeds → nearest integer (documented approximation)
+  // Bare ramps ("velocidad 5-7-9", "velocidad 6-7 progresivo") → same manual ramp
   s = s.replace(
-    /\bvelocidad\s+(\d+)\s+(\d+)\s*\/\s*(\d+)\b/gi,
-    (_m, a: string, b: string, c: string) => `velocidad ${nearestInt(num(a) + num(b) / num(c))}`
+    /\b(?:a\s+)?velocidad\s+(\d+(?:\s*[-–—]\s*\d+)+)(?:\s+progresiv[oa]\w*)?/gi,
+    (_m, nums: string) => {
+      const rampa = nums.match(/\d+/g) ?? [];
+      const ultimo = rampa.pop() as string;
+      const frase = rampa.length > 0 ? `${rampa.join(", ")} y ${ultimo}` : ultimo;
+      return `subiendo la velocidad de forma progresiva ${frase} (ajústala a mano: la Mambo no tiene velocidad progresiva)`;
+    }
+  );
+
+  // Half speeds → nearest integer (documented approximation). The original value
+  // stays in the text so re-conversion keeps the approximation flag (the
+  // "(antes …)" forms must not be rewritten again — lookbehind guards).
+  s = s.replace(
+    /(?<!antes )\bvelocidad\s+(\d+)\s+(\d+)\s*\/\s*(\d+)\b/gi,
+    (_m, a: string, b: string, c: string) =>
+      `velocidad ${nearestInt(num(a) + num(b) / num(c))} (antes velocidad ${a} ${b}/${c})`
   );
   s = s.replace(
-    /\bvelocidad\s+(\d+)\s*\/\s*(\d+)\b/gi,
-    (_m, a: string, b: string) => `velocidad ${nearestInt(num(a) / num(b))}`
+    /(?<!antes )\bvelocidad\s+(\d+)\s*\/\s*(\d+)\b/gi,
+    (_m, a: string, b: string) => `velocidad ${nearestInt(num(a) / num(b))} (antes velocidad ${a}/${b})`
+  );
+  s = s.replace(
+    /(?<!antes )\bvelocidad\s+(\d+)\s+y\s+medio\b/gi,
+    (_m, a: string) => `velocidad ${nearestInt(num(a) + 0.5)} (antes velocidad ${a} y medio)`
   );
 
   s = s.replace(/\bsin\s+temperatura\b/gi, "sin calor");
@@ -626,12 +730,23 @@ export function rewriteToMambo(text: string, tipo: TipoPasoMambo = "robot"): str
 // ---------------------------------------------------------------------------
 
 const RE_VERBOS_ROBOT =
-  /\b(programar|programamos|programa\b|batir|batimos|batemos|bate\b|batiendo|triturar|trituramos|tritura\w*|picar|picamos|pica\b|pulveriza\w*|rallar|rallamos|ralla\b|licua\w*|moler|molemos|muele\w*|amasar|amasamos|amasa\b|montar\b|montamos|monta\b|montando|sofre\w*|sofr[ií]e\w*|hervir|hervimos|hierv\w*|cocinar|cocinamos|cocina\b|cocinando|calentar|calentamos|calentando|calienta\b|emulsiona\w*|trocea\w*|al\s+vapor)/;
-const RE_VERBOS_HORNO = /\bhorn\w*|\bgratin\w*/;
+  /\b(programar|programamos|programa\b|batir|batimos|batemos|bate\b|batiendo|triturar|trituramos|tritura\w*|picar|picamos|pica\b|pulveriza\w*|rallar|rallamos|ralla\b|licua\w*|moler|molemos|muele\w*|amasar|amasamos|amasa\b|montar\b|montamos|monta\b|montando|sofre\w*|sofr[ií]e\w*|hervir|hervimos|hierv\w*|cocinar|cocinamos|(?<!de\s)cocina\b|cocinando|calentar|calentamos|calentando|calienta\b|emulsiona\w*|trocea\w*|al\s+vapor)/;
+// Oven verbs/contexts; "papel de horno" / "sacarlo del horno" are NOT oven steps.
+const RE_VERBOS_HORNO = /(?<!de\s)(?<!del\s)(?:horn\w*|gratin\w*)/;
 // Cooking that clearly does NOT happen in the robot (stovetop, fridge…) unless
 // the step also carries machine parameters.
 const RE_CONTEXTO_NO_ROBOT = /\bsart[ée]n\b|\bfuego\b|\bcazuela\b|\bmicroondas\b|\bnevera\b|\bcongelador\b/;
-const RE_TIEMPO_ABIERTO = /\bhasta\s+(?:que|obtener|el\s+punto|que\s+est)/;
+// Kitchen-prep contexts that mark manual work even when a robot verb appears
+// ("en un bol, batimos…"), unless the step also carries machine programming.
+const RE_CONTEXTO_MANUAL =
+  /\bcuchillo\b|\ben\s+(?:un|el|una)\s+(?:bol|cuenco|fuent[ea]|bandeja|plat[oa]|mortero|cazo|olla|cacerola)\b|\bcon\s+(?:la\s+ayuda\s+de\s+)?(?:un|el)\s+tenedor\b|\bcon\s+las?\s+manos?\b/;
+const RE_MARCADOR_MAQUINA = /\bprograma\w*|\bvelocidad\b|\bcuchillas?\b|\bturbo\b/;
+const RE_TIEMPO_ABIERTO =
+  /\bhasta\s+(?:que|obtener|el\s+punto|que\s+est)|\bsin\s+(?:programar\s+|fijar\s+(?:el\s+)?)?tiempo\b|\bsin\s+temporizador\b/;
+// Turbo used as pulses ("3 golpes de turbo", "pulsando turbo 3 veces"): the
+// documented Turbo usage (≤ 5 s per pulse), complete without a programmed time.
+const RE_PULSOS_TURBO =
+  /\b(?:golpes?|pulsos?|pulsaciones?)\s+(?:de\s+)?turbo\b|\bpuls\w*\s+(?:el\s+)?turbo\b|\bturbo\s+\w*\s+veces\b/;
 
 export function convertStep(raw: string, index: number): MamboStep {
   const text = cleanText(raw);
@@ -646,21 +761,55 @@ export function convertStep(raw: string, index: number): MamboStep {
 
   const esHorno = RE_VERBOS_HORNO.test(t) && !/\bvelocidad\b/.test(t);
   const tieneVelocidad = speed.velocidad !== null || speed.progresiva !== null;
+  const esManualPrep = RE_CONTEXTO_MANUAL.test(t) && !RE_MARCADOR_MAQUINA.test(t);
   const tipo: TipoPasoMambo = esHorno
     ? "horno"
     : tieneVelocidad
       ? "robot"
-      : RE_VERBOS_ROBOT.test(t) && !RE_CONTEXTO_NO_ROBOT.test(t)
+      : RE_VERBOS_ROBOT.test(t) && !RE_CONTEXTO_NO_ROBOT.test(t) && !esManualPrep
         ? "robot"
         : "manual";
+  const tiempoAbierto = RE_TIEMPO_ABIERTO.test(t) && time.minutos === null;
+  const pulsosTurbo = speed.velocidad === "Turbo" && RE_PULSOS_TURBO.test(t);
 
-  if (time.sinParsear) {
+  if (time.sinParsear && !tiempoAbierto) {
     sinConvertir = true;
     notas.push("El texto menciona un tiempo que no se ha podido convertir; revisar manualmente.");
   }
   if (speed.sinParsear) {
     sinConvertir = true;
-    notas.push("El texto menciona una velocidad que no se ha podido convertir; revisar manualmente.");
+    notas.push(
+      /\bmisma\s+(?:temperatura\s+y\s+)?velocidad\b/.test(t)
+        ? "«La misma velocidad» remite al paso anterior: el motor no arrastra parámetros entre pasos; revisar manualmente."
+        : "El texto menciona una velocidad que no se ha podido convertir; revisar manualmente."
+    );
+  }
+  if (time.nota) {
+    notas.push(time.nota);
+    if (confianza === "alta") confianza = "media";
+  }
+  if (tiempoAbierto && tipo !== "manual") {
+    notas.push("Sin tiempo fijo: cocinar según el punto indicado en el texto.");
+    if (confianza === "alta") confianza = "media";
+  }
+  // NO-VERIFIED Thermomix equivalences, recognized also in their rewritten form
+  // so the confidence marks survive re-conversion (see the conversion doc).
+  if (/\bgiro\s+(?:a\s+la\s+)?izquierda\b|\bgiro\s+inverso\b|\bfuncion\s+slowmambo\b/.test(t)) {
+    notas.push(
+      "«Giro a la izquierda» de Thermomix: con la Cuchara MamboMix (función SlowMambo). El manual de la Mambo no documenta un giro inverso como tal (NO VERIFICADO)."
+    );
+    if (confianza === "alta") confianza = "media";
+  }
+  if (
+    (/\bcon\s+la\s+espatula\s+(?:colocada|puesta|montada)\b/.test(t) ||
+      /\bcon\s+la\s+cuchara\s+mambo\s*mix\b/.test(t)) &&
+    !/\bfuncion\s+slowmambo\b/.test(t) &&
+    !speed.especial
+  ) {
+    notas.push(
+      "«Con la espátula» (accesorio de remover de Thermomix): Cuchara MamboMix (equivalencia NO VERIFICADA)."
+    );
+    if (confianza === "alta") confianza = "media";
   }
 
   let velocidad: number | "Turbo" | null = speed.velocidad;
@@ -678,7 +827,8 @@ export function convertStep(raw: string, index: number): MamboStep {
     } else if (/\bmisma\s+temperatura\b/.test(t)) {
       notas.push("Horno a la misma temperatura del paso anterior.");
     }
-    if (time.minutos === null && /\b(minutos?|segundos?|horas?)\b/.test(t)) sinConvertir = true;
+    if (time.minutos === null && !tiempoAbierto && /\b(minutos?|segundos?|horas?)\b/.test(t))
+      sinConvertir = true;
   } else if (tipo === "robot") {
     if (velocidad === null && !speed.sinParsear) {
       sinConvertir = true;
@@ -687,21 +837,33 @@ export function convertStep(raw: string, index: number): MamboStep {
     if (
       time.minutos === null &&
       !time.sinParsear &&
-      !RE_TIEMPO_ABIERTO.test(t) &&
+      !tiempoAbierto &&
+      !pulsosTurbo &&
       !/\bminutos?\b.*\bno\s+fij/.test(t)
     ) {
       if (/\b(minutos?|segundos?|horas?)\b/.test(t)) {
         // already flagged by sinParsear
       } else {
         sinConvertir = true;
-        notas.push("El texto original no indica tiempo de programación; hay que revisar manualmente.");
+        notas.push(
+          /tiempo\s+(?:indicad\w*\s+(?:en|por)\s+el\s+|que\s+indique\s+el\s+)paquete/.test(t)
+            ? "El tiempo de programación depende del paquete del ingrediente: revisar manualmente."
+            : "El texto original no indica tiempo de programación; hay que revisar manualmente."
+        );
       }
     }
     if (temp.sinCalor && temp.nota) notas.push(temp.nota);
     if (temp.temperatura !== null && temp.nota) notas.push(temp.nota);
-    if (RE_TIEMPO_ABIERTO.test(t) && time.minutos === null) {
-      notas.push("Sin tiempo fijo: cocinar según el punto indicado en el texto.");
-      confianza = "media";
+    if (/\bmisma\s+temperatura\b/.test(t) && temp.temperatura === null && !temp.sinCalor) {
+      notas.push(
+        "«La misma temperatura» remite al paso anterior: el motor no arrastra parámetros entre pasos; revisar manualmente."
+      );
+    }
+    if (pulsosTurbo && time.minutos === null) {
+      notas.push(
+        "«Golpes de turbo»: pulsaciones de Turbo (máx. 5 s por pulsación, solo cuchillas); el paso no lleva tiempo programado."
+      );
+      if (confianza === "alta") confianza = "media";
     }
 
     // Documented Mambo limits (flag, never clamp)
@@ -738,8 +900,9 @@ export function convertStep(raw: string, index: number): MamboStep {
     }
     if (speed.progresiva) {
       if (confianza === "alta") confianza = "media";
+      const tramos = speed.progresiva.length;
       notas.push(
-        `Velocidad progresiva ${speed.progresiva.join("-")}: la Mambo no la programa; ajusta la velocidad a mano en ${speed.progresiva.length} tramos.`
+        `Velocidad progresiva ${speed.progresiva.join("-")}: la Mambo no la programa; ajusta la velocidad a mano en ${tramos} ${tramos === 1 ? "tramo" : "tramos"}.`
       );
     }
     if (speed.aproximada || speed.especial) {

@@ -51,6 +51,21 @@ describe("parseStepTime", () => {
     expect(parseStepTime("1 sobre de levadura").minutos).toBeNull();
     expect(parseStepTime("180º").minutos).toBeNull();
   });
+
+  it("parses ranges with «o» and digits glued to words (source typos)", () => {
+    const r = parseStepTime("calentamos en el microondas durante 4 o 5 minutos");
+    expect(r.minutos).toBe(4);
+    expect(r.maxMinutos).toBe(5);
+    expect(parseStepTime("Bate durante3 minutos, velocidad 3").minutos).toBe(3);
+    expect(parseStepTime("En 3 segundas estará totalmente picada").minutos).toBeCloseTo(0.05, 2);
+  });
+
+  it("maps «un par de» as an approximate quantity with a note", () => {
+    const r = parseStepTime("Dejamos reposar en la nevera un par de horas");
+    expect(r.minutos).toBe(120);
+    expect(r.aproximado).toBe(true);
+    expect(r.nota).toContain("aproximado");
+  });
 });
 
 describe("parseSpeed", () => {
@@ -80,6 +95,39 @@ describe("parseSpeed", () => {
     expect(parseSpeed("batimos a velocidad turbo").velocidad).toBe("Turbo");
     expect(parseSpeed("removemos a velocidad cuchara").velocidad).toBe(1);
     expect(parseSpeed("amasamos en modo espiga").velocidad).toBe(3);
+  });
+
+  it("treats bare dash ramps as progressive ramps, not as the first speed", () => {
+    const s = parseSpeed("Pulverizar el azúcar 20 segundos a velocidad 5-7-9 progresiva.");
+    expect(s.progresiva).toEqual([5, 7, 9]);
+    expect(s.velocidad).toBe(9);
+
+    const s2 = parseSpeed("Mezclar a velocidad 3-5-7.");
+    expect(s2.progresiva).toEqual([3, 5, 7]);
+    expect(s2.velocidad).toBe(7);
+
+    const s3 = parseSpeed("programa 5 minutos, velocidad 6-7 progresivo.");
+    expect(s3.progresiva).toEqual([6, 7]);
+    expect(s3.velocidad).toBe(7);
+  });
+
+  it("rounds «velocidad N y medio» to the nearest integer and flags it", () => {
+    const s = parseSpeed("Programamos velocidad 4 y medio y vamos vertiendo el aceite.");
+    expect(s.velocidad).toBe(5);
+    expect(s.aproximada).toBe(true);
+  });
+
+  it("maps «velocidad máxima» to the top of the shared scale, not «a máxima velocidad»", () => {
+    const s = parseSpeed("rallamos a velocidad máxima durante unos segundos");
+    expect(s.velocidad).toBe(10);
+    expect(s.especial).toBe(true);
+    // "a máxima velocidad" often refers to another appliance (microwave): do not guess
+    expect(parseSpeed("calentar en el microondas 30 segundos a máxima velocidad").sinParsear).toBe(true);
+  });
+
+  it("re-reads its own rewritten forms keeping the special-speed flags", () => {
+    expect(parseSpeed("Removemos la crema Cuchara MamboMix, velocidad 1, 5 minutos.").especial).toBe(true);
+    expect(parseSpeed("Amasamos 3 minutos, Cuchara MamboMix, velocidad 3.").velocidad).toBe(3);
   });
 
   it("flags speeds it cannot understand instead of guessing", () => {
@@ -249,6 +297,112 @@ describe("convertStep (before/after audit cases)", () => {
     expect(p.notas_conversion?.join(" ")).toContain("revisar manualmente");
   });
 
+  it("«sin tiempo» is an open-time run, not a missing parameter", () => {
+    const p = convertStep(
+      "Ponemos la Mariposa en las cuchillas y la montamos a velocidad 4, sin programar tiempo.",
+      0
+    );
+    expect(p.velocidad).toBe(4);
+    expect(p.tiempo_minutos).toBeNull();
+    expect(p.sin_convertir).toBeFalsy();
+    expect(p.confianza).toBe("media");
+    expect(p.notas_conversion?.join(" ")).toContain("Sin tiempo fijo");
+  });
+
+  it("«unos segundos hasta que…» is an open-time run guided by the point", () => {
+    const p = convertStep("Trituramos a velocidad 2 unos segundos hasta que se integre bien.", 0);
+    expect(p.velocidad).toBe(2);
+    expect(p.sin_convertir).toBeFalsy();
+    expect(p.confianza).toBe("media");
+    expect(p.notas_conversion?.join(" ")).toContain("Sin tiempo fijo");
+  });
+
+  it("«golpes de turbo» is the documented pulse usage, complete without a time", () => {
+    const p = convertStep("Añadir la patata y las espinacas. Si están congeladas darle un golpe de turbo.", 0);
+    expect(p.velocidad).toBe("Turbo");
+    expect(p.accesorio).toBe("Cuchillas");
+    expect(p.tiempo_minutos).toBeNull();
+    expect(p.sin_convertir).toBeFalsy();
+    expect(p.confianza).toBe("media");
+    expect(p.notas_conversion?.join(" ")).toContain("pulsaciones de Turbo");
+  });
+
+  it("«un par de horas» is a real (approximate) time, flagged as media", () => {
+    const p = convertStep("Dejamos reposar en la nevera un par de horas.", 0);
+    expect(p.tipo_paso).toBe("manual");
+    expect(p.tiempo_minutos).toBe(120);
+    expect(p.sin_convertir).toBeFalsy();
+    expect(p.confianza).toBe("media");
+    expect(p.notas_conversion?.join(" ")).toContain("aproximado");
+  });
+
+  it("kitchen-prep contexts are manual steps, not robot steps without parameters", () => {
+    const p = convertStep("Mientras, en un bol, batimos ligeramente los huevos.", 0);
+    expect(p.tipo_paso).toBe("manual");
+    expect(p.sin_convertir).toBeFalsy();
+    expect(p.confianza).toBe("alta");
+
+    const p2 = convertStep("Humedecemos un paño de cocina y lo extendemos sobre la mesa.", 0);
+    expect(p2.tipo_paso).toBe("manual");
+    expect(p2.sin_convertir).toBeFalsy();
+  });
+
+  it("«papel de horno» is not an oven step", () => {
+    const p = convertStep("Forramos el molde con papel de horno y dejamos reposar la masa 10 minutos.", 0);
+    expect(p.tipo_paso).toBe("manual");
+    expect(p.tiempo_minutos).toBe(10);
+    expect(p.sin_convertir).toBeFalsy();
+    expect(p.notas_conversion?.join(" ")).not.toContain("Paso de horno");
+  });
+
+  it("«la misma velocidad» stays flagged with an explanatory cross-reference note", () => {
+    const p = convertStep(
+      "Comprobar que los tomates no hayan soltado mucha agua. Si veis que está muy aguado alargar la cocción otros 5 minutos a la misma temperatura y velocidad.",
+      0
+    );
+    expect(p.sin_convertir).toBe(true);
+    expect(p.notas_conversion?.join(" ")).toContain("La misma velocidad");
+    expect(p.notas_conversion?.join(" ")).toContain("paso anterior");
+  });
+
+  it("«el tiempo indicado en el paquete» stays flagged with a specific note", () => {
+    const p = convertStep(
+      "Agregamos la pasta y programamos el tiempo indicado en el paquete, 100 °C, Cuchara MamboMix, velocidad 1.",
+      0
+    );
+    expect(p.sin_convertir).toBe(true);
+    expect(p.notas_conversion?.join(" ")).toContain("paquete");
+  });
+
+  it("NO-VERIFIED equivalence marks survive re-conversion (no confidence laundering)", () => {
+    const cuchara1 = convertStep("Removemos la crema a velocidad cuchara, 5 minutos, 90º.", 0);
+    const cuchara2 = convertStep(cuchara1.instruccion, 0);
+    expect(cuchara2.confianza).toBe("media");
+    expect(cuchara2.notas_conversion?.join(" ")).toContain("Velocidad cuchara");
+    expect(cuchara2.velocidad).toBe(1);
+
+    const varoma1 = convertStep("Programamos 15 minutos, temperatura Varoma, velocidad 1.", 0);
+    const varoma2 = convertStep(varoma1.instruccion, 0);
+    expect(varoma2.confianza).toBe("media");
+    expect(varoma2.temperatura_c).toBe(120);
+    expect(varoma2.notas_conversion?.join(" ")).toContain("Varoma");
+
+    const giro1 = convertStep("Sofreímos 5 minutos, 120º, velocidad 2 y giro a la izquierda.", 0);
+    const giro2 = convertStep(giro1.instruccion, 0);
+    expect(giro2.confianza).toBe("media");
+    expect(giro2.notas_conversion?.join(" ")).toContain("NO VERIFICADO");
+
+    const media1 = convertStep("Montamos la nata, bien fría, 3 minutos, a velocidad 3 1/2.", 0);
+    const media2 = convertStep(media1.instruccion, 0);
+    expect(media2.confianza).toBe("media");
+    expect(media2.velocidad).toBe(4);
+
+    const rampa1 = convertStep("Pulverizar el azúcar 20 segundos a velocidad 5-7-9 progresiva.", 0);
+    const rampa2 = convertStep(rampa1.instruccion, 0);
+    expect(rampa2.confianza).toBe("media");
+    expect(rampa2.velocidad_progresiva).toEqual([5, 7, 9]);
+  });
+
   it("flags Turbo beyond the documented 5 s pulse limit", () => {
     const p = convertStep("Trituramos 10 segundos a velocidad Turbo.", 0);
     expect(p.velocidad).toBe("Turbo");
@@ -337,6 +491,9 @@ describe("convertStep (before/after audit cases)", () => {
       "Programamos 15 minutos, temperatura Varoma, velocidad 1.",
       "Programamos 10 segundos, velocidad progresiva 5.",
       "Colocamos los ramilletes en el recipiente varoma.",
+      "Mezclar a velocidad 3-5-7.",
+      "Programamos velocidad 4 y medio, sin tiempo y vamos vertiendo el aceite por la abertura de la tapa.",
+      "Pulverizar el azúcar 20 segundos a velocidad 5-7-9 progresiva.",
     ];
     for (const text of originals) {
       const primero = convertStep(text, 0);
