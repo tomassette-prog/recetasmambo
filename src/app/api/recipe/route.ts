@@ -1,5 +1,5 @@
 import { scrapeRecipe } from "@/lib/scrape";
-import { convertScrapedRecipe } from "@/lib/convert";
+import { convertScrapedRecipe, splitPastedSteps } from "@/lib/convert";
 import { addRecipe } from "@/lib/store";
 import type { Recipe } from "@/lib/types";
 
@@ -13,6 +13,15 @@ export async function POST(request: Request) {
     }
 
     const scraped = await scrapeRecipe(url);
+
+    // Steps pasted by the user override the scraped ones (sources that hide
+    // their preparation behind a login wall, e.g. Cookidoo).
+    const manualSteps =
+      typeof body?.steps === "string" ? splitPastedSteps(body.steps) : [];
+    if (manualSteps.length > 0) {
+      scraped.instructions = manualSteps;
+    }
+
     const converted = convertScrapedRecipe(scraped);
 
     const newRecipe: Recipe = {
@@ -25,6 +34,21 @@ export async function POST(request: Request) {
       fuente_url: url,
       creado_en: new Date().toISOString().slice(0, 10),
     };
+
+    if (converted.pasos_mambo.length === 0) {
+      // Never save or present a stepless recipe as converted. Return the
+      // partial result so the caller can supply the missing steps.
+      return Response.json({
+        ok: true,
+        needs_steps: true,
+        result: newRecipe,
+        warnings: [
+          scraped.stepsGated
+            ? "Los pasos de esta receta están protegidos (la fuente los muestra solo a usuarios registrados). Pégalos manualmente para completar la conversión."
+            : "No se encontraron los pasos de preparación en la fuente. Pégalos manualmente para completar la conversión.",
+        ],
+      });
+    }
 
     addRecipe(newRecipe);
 

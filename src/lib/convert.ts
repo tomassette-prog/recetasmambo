@@ -1028,10 +1028,53 @@ export function generarDescripcion(
   const conIngredientes =
     principales.length > 0 ? ` Ingredientes principales: ${principales.join(", ")}.` : "";
   const tiempo = tiempoMin > 0 ? ` con un tiempo total de ${tiempoMin} min` : "";
+  const pasos =
+    numPasos > 0
+      ? ` Los ${numPasos} pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.`
+      : " Los pasos de preparación no están disponibles: la receta está marcada como incompleta hasta que se aporten.";
   return (
     `${titulo}: receta de ${cat} para ${comensales} ${comensales === 1 ? "persona" : "personas"}${tiempo}.` +
-    `${conIngredientes} Los ${numPasos} pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.`
+    `${conIngredientes}${pasos}`
   );
+}
+
+/**
+ * Split user-pasted step text into individual instructions. A new step starts
+ * at a numbered/bulleted line, after a blank line, or at a line starting with
+ * an uppercase letter; lowercase-starting lines are treated as wrapped
+ * continuation of the previous step. Used when the source hides its steps.
+ *
+ * The list marker requires a following space or uppercase letter so decimal
+ * quantities at line start ("1.5 dl de leche") are never mistaken for one.
+ */
+const MARCADOR_PASO = /^(?:\d+[.):](?=\s|[A-ZÁÉÍÓÚÜÑ¿¡])|[-•*](?=\s|[A-ZÁÉÍÓÚÜÑ¿¡]))/;
+
+export function splitPastedSteps(text: string): string[] {
+  const steps: string[] = [];
+  let previousWasBlank = true;
+
+  for (const raw of text.split(/\r?\n/)) {
+    const line = raw.trim();
+    if (!line) {
+      previousWasBlank = true;
+      continue;
+    }
+
+    const startsNewStep =
+      steps.length === 0 ||
+      previousWasBlank ||
+      MARCADOR_PASO.test(line) ||
+      /^[A-ZÁÉÍÓÚÜÑ¿¡]/.test(line);
+
+    if (startsNewStep) {
+      steps.push(line.replace(MARCADOR_PASO, "").trim());
+    } else {
+      steps[steps.length - 1] += ` ${line}`;
+    }
+    previousWasBlank = false;
+  }
+
+  return steps;
 }
 
 export function convertScrapedRecipe(
@@ -1040,6 +1083,7 @@ export function convertScrapedRecipe(
   const mambo = convertToMambo(recipe);
   const tiempo =
     mambo.tiempo_total_min > 0 ? mambo.tiempo_total_min : parseDurationToMinutes(recipe.time) ?? 0;
+  const incompleta = mambo.pasos_mambo.length === 0;
 
   return {
     slug: slugify(recipe.title) || Math.random().toString(36).slice(2, 10),
@@ -1059,6 +1103,7 @@ export function convertScrapedRecipe(
     dificultad: dificultadPorPasos(mambo.pasos_mambo),
     ingredientes: mambo.ingredientes,
     pasos_mambo: mambo.pasos_mambo,
+    ...(incompleta ? { incompleta: true } : {}),
   };
 }
 

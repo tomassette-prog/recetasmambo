@@ -33,18 +33,24 @@ export default function ConvertPage() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [result, setResult] = useState<ConvertedRecipe | null>(null);
+  const [warnings, setWarnings] = useState<string[]>([]);
+  const [needsSteps, setNeedsSteps] = useState(false);
+  const [stepsText, setStepsText] = useState("");
 
-  async function handleSubmit(e: React.FormEvent) {
+  async function handleSubmit(e: React.FormEvent, steps?: string) {
     e.preventDefault();
     setLoading(true);
     setError(null);
     setResult(null);
+    setWarnings([]);
 
     try {
       const res = await fetch("/api/recipe", {
         method: "POST",
         headers: { "content-type": "application/json" },
-        body: JSON.stringify({ url }),
+        body: JSON.stringify(
+          steps !== undefined ? { url, steps } : { url }
+        ),
       });
 
       const json = await res.json();
@@ -54,6 +60,8 @@ export default function ConvertPage() {
       }
 
       setResult(json.result);
+      setWarnings(Array.isArray(json.warnings) ? json.warnings : []);
+      setNeedsSteps(Boolean(json.needs_steps));
     } catch (err: unknown) {
       setError(err instanceof Error ? err.message : "Error desconocido");
     } finally {
@@ -101,24 +109,65 @@ export default function ConvertPage() {
         </div>
       )}
 
+      {warnings.length > 0 && (
+        <div className="rounded-lg bg-amber-50 border border-amber-200 p-4 text-amber-800 mb-8">
+          {warnings.map((w, i) => (
+            <p key={i}>{w}</p>
+          ))}
+        </div>
+      )}
+
+      {needsSteps && result && (
+        <div className="rounded-lg border border-gray-200 p-4 mb-8">
+          <h3 className="font-semibold mb-2">Pega los pasos de preparación</h3>
+          <p className="text-sm text-gray-500 mb-3">
+            Abre la receta en su web de origen y copia aquí los pasos tal cual aparecen.
+            Nosotros los convertimos a los ajustes de tu Mambo.
+          </p>
+          <textarea
+            value={stepsText}
+            onChange={(e) => setStepsText(e.target.value)}
+            rows={6}
+            placeholder={"1. Precalienta el horno a 180°C...\n2. Introduce la naranja en el vaso..."}
+            className="w-full rounded-lg border border-gray-300 px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-[#00AC46]"
+          />
+          <button
+            onClick={(e) => handleSubmit(e, stepsText)}
+            disabled={loading || stepsText.trim().length === 0}
+            className="btn-primary rounded-lg px-6 py-3 mt-3"
+          >
+            {loading ? "Convirtiendo..." : "Convertir con estos pasos"}
+          </button>
+        </div>
+      )}
+
       {result && (
         <div className="space-y-6">
           <div className="flex items-center justify-between">
-            <h2 className="text-2xl font-bold">{result.titulo}</h2>
-            <div className="flex gap-2">
-              <button
-                onClick={downloadJson}
-                className="rounded-lg bg-gray-100 px-4 py-2 text-sm font-medium hover:bg-gray-200 transition-colors"
-              >
-                📥 Descargar JSON
-              </button>
-              <Link
-                href={`/recetas/${result.slug}`}
-                className="btn-primary rounded-lg px-4 py-2 text-sm"
-              >
-                Ver Receta →
-              </Link>
-            </div>
+            <h2 className="text-2xl font-bold">
+              {result.titulo}
+              {needsSteps && (
+                <span className="ml-3 align-middle rounded bg-amber-100 px-2 py-1 text-xs font-semibold text-amber-800">
+                  Incompleta — faltan pasos
+                </span>
+              )}
+            </h2>
+            {!needsSteps && (
+              <div className="flex gap-2">
+                <button
+                  onClick={downloadJson}
+                  className="rounded-lg bg-gray-100 px-4 py-2 text-sm font-medium hover:bg-gray-200 transition-colors"
+                >
+                  📥 Descargar JSON
+                </button>
+                <Link
+                  href={`/recetas/${result.slug}`}
+                  className="btn-primary rounded-lg px-4 py-2 text-sm"
+                >
+                  Ver Receta →
+                </Link>
+              </div>
+            )}
           </div>
 
           <div>
@@ -130,9 +179,10 @@ export default function ConvertPage() {
             </ul>
           </div>
 
-          <div>
-            <h3 className="font-semibold mb-3">Pasos adaptados a Mambo</h3>
-            <div className="space-y-4">
+          {result.pasos_mambo.length > 0 && (
+            <div>
+              <h3 className="font-semibold mb-3">Pasos adaptados a Mambo</h3>
+              <div className="space-y-4">
               {result.pasos_mambo.map((paso) => (
                 <div key={paso.paso_numero} className="rounded-xl border border-gray-200 p-4">
                   <div className="flex items-center gap-2 mb-2">
@@ -181,6 +231,7 @@ export default function ConvertPage() {
               ))}
             </div>
           </div>
+          )}
         </div>
       )}
     </div>

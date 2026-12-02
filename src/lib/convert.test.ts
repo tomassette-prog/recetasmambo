@@ -1,15 +1,18 @@
 import { describe, expect, it } from "vitest";
 import {
   cleanText,
+  convertScrapedRecipe,
   convertStep,
   convertToMambo,
   fixMojibake,
   formatTiempo,
+  generarDescripcion,
   parseDurationToMinutes,
   parseSpeed,
   parseStepTime,
   parseTemperature,
   rewriteToMambo,
+  splitPastedSteps,
   sumarTiempos,
 } from "./convert";
 
@@ -566,5 +569,88 @@ describe("helpers", () => {
   it("rewriteToMambo is pure terminology (keeps machine-parseable parameters)", () => {
     const out = rewriteToMambo("Programamos 5 minutos, 100º, velocidad 2 en el vaso.");
     expect(out).toBe("Programamos 5 minutos, 100 °C, velocidad 2 en la jarra.");
+  });
+});
+
+describe("incomplete recipes (source hides the steps)", () => {
+  it("never claims '0 pasos' are adapted", () => {
+    const desc = generarDescripcion("Bizcocho de naranja", "postres", 60, 8, ["250 g de azúcar"], 0);
+    expect(desc).not.toMatch(/0 pasos/);
+    expect(desc).toMatch(/incompleta/);
+  });
+
+  it("keeps the normal wording when steps exist", () => {
+    const desc = generarDescripcion("Bizcocho", "postres", 60, 8, ["250 g de azúcar"], 6);
+    expect(desc).toContain("Los 6 pasos están adaptados");
+  });
+
+  it("flags a stepless conversion as incompleta", () => {
+    const out = convertScrapedRecipe({
+      title: "Bizcocho de naranja",
+      ingredients: ["250 g de azúcar"],
+      servings: "8 raciones",
+      time: "PT1H",
+      instructions: [],
+    });
+    expect(out.incompleta).toBe(true);
+    expect(out.pasos_mambo).toEqual([]);
+    expect(out.tiempo_total_min).toBe(60);
+    expect(out.descripcion).not.toMatch(/0 pasos/);
+  });
+
+  it("does not mark complete recipes", () => {
+    const out = convertScrapedRecipe({
+      title: "Bizcocho de naranja",
+      ingredients: ["250 g de azúcar"],
+      instructions: ["Mezclar todo 10 segundos a velocidad 5."],
+    });
+    expect(out.incompleta).toBeUndefined();
+    expect(out.pasos_mambo).toHaveLength(1);
+  });
+});
+
+describe("splitPastedSteps", () => {
+  it("splits numbered steps and merges continuation lines", () => {
+    const text = [
+      "1. Precalienta el horno a 180°C.",
+      "2. Introduce la naranja en el vaso y tritura",
+      "30 segundos a velocidad 8.",
+      "3. Añade el resto de ingredientes y mezcla 10 segundos a velocidad 5.",
+    ].join("\n");
+
+    expect(splitPastedSteps(text)).toEqual([
+      "Precalienta el horno a 180°C.",
+      "Introduce la naranja en el vaso y tritura 30 segundos a velocidad 8.",
+      "Añade el resto de ingredientes y mezcla 10 segundos a velocidad 5.",
+    ]);
+  });
+
+  it("accepts bullets and unnumbered lines", () => {
+    expect(splitPastedSteps("• Mezclar\nBatir 5 segundos\n\n• Hornear 50 minutos")).toEqual([
+      "Mezclar",
+      "Batir 5 segundos",
+      "Hornear 50 minutos",
+    ]);
+  });
+
+  it("returns empty for blank input", () => {
+    expect(splitPastedSteps("  \n\n ")).toEqual([]);
+  });
+
+  it("does not corrupt decimal quantities at step start", () => {
+    expect(splitPastedSteps("Mezclar bien.\n\n1.5 dl de leche en el vaso")).toEqual([
+      "Mezclar bien.",
+      "1.5 dl de leche en el vaso",
+    ]);
+    expect(splitPastedSteps("0.5 cucharaditas de sal\nmezclar")).toEqual([
+      "0.5 cucharaditas de sal mezclar",
+    ]);
+  });
+
+  it("detects numbered steps without space after the marker", () => {
+    expect(splitPastedSteps("1.Precalienta el horno.\n2.Introduce la naranja.")).toEqual([
+      "Precalienta el horno.",
+      "Introduce la naranja.",
+    ]);
   });
 });

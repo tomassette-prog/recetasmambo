@@ -54,6 +54,8 @@ export type Recipe = {
   fuente_url?: string;
   creado_en: string;
   destacada?: boolean;
+  /** True when the recipe has no converted steps yet (e.g. source hides them). */
+  incompleta?: boolean;
 };
 
 export type Category = {
