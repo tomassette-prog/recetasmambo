@@ -107,7 +107,7 @@ export default function Home() {
             Recetas para tu<br /><strong style={{ fontWeight: 600 }}>Mambo</strong>
           </h1>
           <p className="text-lg text-white/90 mb-6 max-w-lg" style={{ lineHeight: 1.5 }}>
-            Miles de recetas de Thermomix adaptadas a la Cecotec Mambo Cooking Total Gourmet
+            Miles de recetas Mambo y recetas Thermomix adaptadas a la Cecotec Mambo Cooking Total Gourmet
           </p>
           <div className="flex flex-col sm:flex-row gap-3 items-start">
             <Link href="/recetas" className="btn-primary" style={{ fontSize: "1rem", padding: "14px 28px" }}>

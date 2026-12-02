@@ -13,9 +13,9 @@ const roboto = Roboto({
 });
 
 export const metadata: Metadata = {
-  title: "Mambo Cooking Total Gourmet — Recetas adaptadas de Thermomix",
+  title: "Recetas Mambo · Miles de recetas para tu robot Cecotec Mambo",
   description:
-    "Recetas adaptadas de Thermomix a la Cecotec Mambo Cooking Total Gourmet. Conversión automática con tiempos, temperaturas y accesorios correctos.",
+    "Miles de recetas Mambo y recetas Cecotec para tu robot de cocina: Mambo Cooking Total Gourmet y Mambo Touch, con tiempos, temperaturas y velocidades convertidas.",
   metadataBase: new URL("https://recetasmambo.com"),
   openGraph: {
     type: "website",

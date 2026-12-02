@@ -28,7 +28,7 @@ export async function generateMetadata({ params }: Props) {
   const cat = categories.find((c) => c.slug === category);
   if (!cat) return { title: "Categoría no encontrada" };
   return {
-    title: `${cat.nombre} — Recetas Mambo`,
+    title: `Recetas de ${cat.nombre} para Mambo y Cecotec — Recetas Mambo`,
     description: cat.descripcion,
     alternates: { canonical: `https://recetasmambo.com/categorias/${category}` },
   };
