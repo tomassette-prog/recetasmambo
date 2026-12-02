@@ -265,7 +265,7 @@ const ALIMENTOS: Record<string, Alimento> = {
 // Key list built with normalized variants (accents stripped, plurals
 // tolerated, "|" alternates expanded), sorted longest-first so specific
 // foods beat generic ones.
-type Entrada = { variantes: string[]; primeraPalabra: string; alimento: Alimento };
+type Entrada = { clave: string; variantes: string[]; primeraPalabra: string; alimento: Alimento };
 
 const ENTRADAS: Entrada[] = Object.entries(ALIMENTOS)
   .map(([clave, alimento]) => {
@@ -273,7 +273,7 @@ const ENTRADAS: Entrada[] = Object.entries(ALIMENTOS)
       .split("|")
       .map((v) => normalize(v))
       .filter(Boolean);
-    return { variantes, primeraPalabra: variantes[0]?.split(" ")[0] ?? "", alimento };
+    return { clave, variantes, primeraPalabra: variantes[0]?.split(" ")[0] ?? "", alimento };
   })
   .sort(
     (a, b) =>
@@ -342,6 +342,76 @@ function matchAlimento(texto: string): Entrada | null {
  * when coverage is too poor to be meaningful — never publish a number built
  * from thin data.
  */
+export type IngredienteResuelto = {
+  /** Matched food-table key (as written in ALIMENTOS). */
+  clave: string;
+  /** Quantified grams; 0 when the item matched but could not be quantified. */
+  gramos: number;
+  insignificante: boolean;
+};
+
+/**
+ * Resolve one ingredient line to its food-table entry and grams: explicit
+ * weight first ("1 cola de merluza de 700 g"), then household units and
+ * counted pieces with word checks. Shared by nutrition and cost estimation.
+ */
+export function resuelveIngrediente(ing: string): IngredienteResuelto | null {
+  const texto = normalize(ing);
+  const match = matchAlimento(texto);
+  if (!match) return null;
+  if (match.alimento.insignificante) {
+    return { clave: match.clave, gramos: 0, insignificante: true };
+  }
+
+  let gramos = 0;
+
+  // 1) Explicit mass anywhere in the line wins ("1 cola de merluza de 700 g").
+  const masa = RE_MASA.exec(texto);
+  if (masa) {
+    const cantidad = parseNumero(masa[1]);
+    const unidad = masa[2].toLowerCase();
+    if (unidad === "kg") gramos = cantidad * 1000;
+    else if (unidad === "g" || unidad === "gr" || unidad === "grs") gramos = cantidad;
+    else if (unidad === "l") gramos = cantidad * 1000;
+    else if (unidad === "ml") gramos = cantidad;
+    else if (unidad === "cl") gramos = cantidad * 10;
+  }
+
+  // 2) Otherwise: leading quantity + household units / counted pieces.
+  if (gramos <= 0) {
+    const m = RE_NUM.exec(texto);
+    if (m) {
+      const cantidad = parseNumero(m[1]);
+      const unidad = (m[2] ?? "").toLowerCase();
+      const unidadG = UNIDAD_G[unidad] ?? UNIDAD_G[unidad.replace(/s$/, "")];
+      const esPiezaContada =
+        !unidad ||
+        unidad === "u" ||
+        unidad === "ud" ||
+        unidad === "uds" ||
+        unidad === "unidad" ||
+        unidad === "unidades";
+      if (unidad === "kg") gramos = cantidad * 1000;
+      else if (unidad === "g" || unidad === "gr" || unidad === "grs") gramos = cantidad;
+      else if (unidad === "l") gramos = cantidad * 1000;
+      else if (unidad === "ml") gramos = cantidad;
+      else if (unidad === "cl") gramos = cantidad * 10;
+      else if (unidadG !== undefined) gramos = cantidad * unidadG;
+      else if (esPiezaContada && match.alimento.unidad_g && cantidad > 0 && cantidad <= 6) {
+        // Counted pieces ("3 huevos", "1 naranja"): the word after the number
+        // must be the food itself. Unknown unit words with a count
+        // ("8 tiras de piel de limón") are not pieces — skip, never guess.
+        const resto = texto.slice(m.index + m[0].length).trim();
+        if (resto.split(" ")[0].startsWith(match.primeraPalabra)) {
+          gramos = cantidad * match.alimento.unidad_g;
+        }
+      }
+    }
+  }
+
+  return { clave: match.clave, gramos, insignificante: false };
+}
+
 export function estimateNutrition(
   ingredientes: string[],
   comensales: number
@@ -356,67 +426,20 @@ export function estimateNutrition(
   let matched = 0;
 
   for (const ing of ingredientes) {
-    const texto = normalize(ing);
-    const match = matchAlimento(texto);
-    if (!match) continue;
-    if (match.alimento.insignificante) {
+    const r = resuelveIngrediente(ing);
+    if (!r) continue;
+    if (r.insignificante) {
       matched++;
       continue;
     }
-
-    let gramos = 0;
-
-    // 1) Explicit mass anywhere in the line wins ("1 cola de merluza de 700 g").
-    const masa = RE_MASA.exec(texto);
-    if (masa) {
-      const cantidad = parseNumero(masa[1]);
-      const unidad = masa[2].toLowerCase();
-      if (unidad === "kg") gramos = cantidad * 1000;
-      else if (unidad === "g" || unidad === "gr" || unidad === "grs") gramos = cantidad;
-      else if (unidad === "l") gramos = cantidad * 1000;
-      else if (unidad === "ml") gramos = cantidad;
-      else if (unidad === "cl") gramos = cantidad * 10;
-    }
-
-    // 2) Otherwise: leading quantity + household units / counted pieces.
-    if (gramos <= 0) {
-      const m = RE_NUM.exec(texto);
-      if (m) {
-        const cantidad = parseNumero(m[1]);
-        const unidad = (m[2] ?? "").toLowerCase();
-        const unidadG = UNIDAD_G[unidad] ?? UNIDAD_G[unidad.replace(/s$/, "")];
-        const esPiezaContada =
-          !unidad ||
-          unidad === "u" ||
-          unidad === "ud" ||
-          unidad === "uds" ||
-          unidad === "unidad" ||
-          unidad === "unidades";
-        if (unidad === "kg") gramos = cantidad * 1000;
-        else if (unidad === "g" || unidad === "gr" || unidad === "grs") gramos = cantidad;
-        else if (unidad === "l") gramos = cantidad * 1000;
-        else if (unidad === "ml") gramos = cantidad;
-        else if (unidad === "cl") gramos = cantidad * 10;
-        else if (unidadG !== undefined) gramos = cantidad * unidadG;
-        else if (esPiezaContada && match.alimento.unidad_g && cantidad > 0 && cantidad <= 6) {
-          // Counted pieces ("3 huevos", "1 naranja"): the word after the number
-          // must be the food itself. Unknown unit words with a count
-          // ("8 tiras de piel de limón") are not pieces — skip, never guess.
-          const resto = texto.slice(m.index + m[0].length).trim();
-          if (resto.split(" ")[0].startsWith(match.primeraPalabra)) {
-            gramos = cantidad * match.alimento.unidad_g;
-          }
-        }
-      }
-    }
-
-    if (gramos <= 0) continue;
+    if (r.gramos <= 0) continue;
     matched++;
-    const f = gramos / 100;
-    kcal += match.alimento.kcal * f;
-    proteinas += match.alimento.proteinas_g * f;
-    grasas += match.alimento.grasas_g * f;
-    carbohidratos += match.alimento.carbohidratos_g * f;
+    const a = ALIMENTOS[r.clave];
+    const f = r.gramos / 100;
+    kcal += a.kcal * f;
+    proteinas += a.proteinas_g * f;
+    grasas += a.grasas_g * f;
+    carbohidratos += a.carbohidratos_g * f;
   }
 
   // Meaningful only when at least half the ingredients informed the sum.
