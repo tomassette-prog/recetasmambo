@@ -88,6 +88,12 @@ const SLUG_ART: Record<string, string> = {
   "tartaletas-de-champinones": "gen-tartaletas-de-champinones.jpg",
   marquesas: "gen-marquesas.jpg",
   "peras-al-vino-con-crema-de-queso": "gen-peras-al-vino-con-crema-de-queso.jpg",
+  "besugo-con-guarnicion": "gen-besugo-con-guarnicion.jpg",
+  "espaguetis-con-tomates-secos-gulas-y-queso-de-cabra": "gen-espaguetis-con-tomates-secos-gulas-y-queso-de-cabra.jpg",
+  "nuggets-de-pavo": "gen-nuggets-de-pavo.jpg",
+  "ensaladilla-rusa-ii": "gen-ensaladilla-rusa-ii.jpg",
+  "empanadillas-de-queso": "gen-empanadillas-de-queso.jpg",
+  "pizza-de-champinones-al-ajillo": "gen-pizza-de-champinones-al-ajillo.jpg",
 };
 const ANCHORS: [number, number][] = [
   [0.5, 0.5],
