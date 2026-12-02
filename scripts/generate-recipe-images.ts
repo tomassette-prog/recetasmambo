@@ -83,24 +83,28 @@ function overlaySvg(
   categoryName: string,
   categoryColor: string,
   scrim: (typeof SCRIMS)[number],
-  chipRight: boolean
+  chipRight: boolean,
+  soft = false
 ): Buffer {
+  // Photos get lighter scrims: the dish must stay visible — the image IS the
+  // product in this niche.
+  const k = soft ? 0.55 : 1;
   const scrimDefs =
     scrim === "diagonal"
       ? `<linearGradient id="scrim" x1="0" y1="1" x2="1" y2="0">
-           <stop offset="0.25" stop-color="#000000" stop-opacity="0.6"/>
+           <stop offset="0.25" stop-color="#000000" stop-opacity="${(0.6 * k).toFixed(2)}"/>
            <stop offset="0.85" stop-color="#000000" stop-opacity="0"/>
          </linearGradient>`
       : scrim === "band"
         ? `<linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
-             <stop offset="0" stop-color="#000000" stop-opacity="0.3"/>
+             <stop offset="0" stop-color="#000000" stop-opacity="${(0.3 * k).toFixed(2)}"/>
              <stop offset="0.35" stop-color="#000000" stop-opacity="0"/>
              <stop offset="0.6" stop-color="#000000" stop-opacity="0"/>
-             <stop offset="1" stop-color="#000000" stop-opacity="0.72"/>
+             <stop offset="1" stop-color="#000000" stop-opacity="${(0.72 * k).toFixed(2)}"/>
            </linearGradient>`
         : `<linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
              <stop offset="0.55" stop-color="#000000" stop-opacity="0"/>
-             <stop offset="1" stop-color="#000000" stop-opacity="0.6"/>
+             <stop offset="1" stop-color="#000000" stop-opacity="${(0.6 * k).toFixed(2)}"/>
            </linearGradient>`;
 
   const chipX = chipRight ? W - 40 - (categoryName.length * 14.5 + 64) : 40;
@@ -141,9 +145,50 @@ function overlaySvg(
 async function generateOne(r: Recipe): Promise<void> {
   const meta = CATEGORIES[r.categoria] ?? { nombre: "Recetas Mambo", color: "#00AC46" };
 
-  // Seed recipes use their dedicated dish art; the rest pick one of the
-  // three category dishes by slug.
+  // Seed recipes keep their dedicated dish art; the rest use the rescued
+  // source photo of the actual dish as the visual base — in recipe niches
+  // the real plate beats generic art.
   const override = SLUG_ART[r.slug];
+  const photo = findRescuedPhoto(r.slug);
+
+  const [h1, h2, h3] = [
+    hashBytes(r.slug, "framing"),
+    hashBytes(r.slug, "tone"),
+    hashBytes(r.slug, "layout"),
+  ];
+  const scrim = SCRIMS[h3[0] % SCRIMS.length];
+  const chipRight = h3[1] % 2 === 1;
+  const outPath = path.join(OUT_DIR, `${r.slug}.jpg`);
+
+  if (!override && photo) {
+    // Photo pipeline: real dish photo, light grade, brand overlay.
+    const saturation = 0.95 + (h2[0] / 255) * 0.15;
+    const brightness = 0.97 + (h2[1] / 255) * 0.1;
+    const zoom = 1 + (h1[0] / 255) * 0.12;
+    const zw = Math.round(W * zoom);
+    const zh = Math.round(H * zoom);
+    const filled = await sharp(photo)
+      .resize(zw, zh, { fit: "cover", position: "centre" })
+      .toBuffer();
+    const m = await sharp(filled).metadata();
+    const left = Math.max(0, Math.min((m.width ?? zw) - W, Math.round(((m.width ?? zw) - W) / 2)));
+    const top = Math.max(0, Math.min((m.height ?? zh) - H, Math.round(((m.height ?? zh) - H) / 2)));
+    const background = await sharp(filled)
+      .extract({ left, top, width: W, height: H })
+      .modulate({ saturation, brightness })
+      .jpeg({ quality: 85 })
+      .toBuffer();
+
+    await sharp(background)
+      .composite([
+        { input: overlaySvg(meta.nombre, meta.color, scrim, chipRight, true), top: 0, left: 0 },
+      ])
+      .jpeg({ quality: 85 })
+      .toFile(outPath);
+    return;
+  }
+
+  // Art pipeline: dedicated seed art or category dish illustration.
   let artFile: string;
   if (override) {
     artFile = path.join(ART_DIR, override);
@@ -157,17 +202,10 @@ async function generateOne(r: Recipe): Promise<void> {
   }
   const art = fs.existsSync(artFile) ? artFile : path.join(ART_DIR, "postres.jpg");
 
-  const [h1, h2, h3] = [
-    hashBytes(r.slug, "framing"),
-    hashBytes(r.slug, "tone"),
-    hashBytes(r.slug, "layout"),
-  ];
   const zoom = ZOOMS[h1[0] % ZOOMS.length];
   const [ax, ay] = ANCHORS[h1[1] % ANCHORS.length];
   const saturation = 0.85 + (h2[0] / 255) * 0.35;
   const brightness = 0.9 + (h2[1] / 255) * 0.2;
-  const scrim = SCRIMS[h3[0] % SCRIMS.length];
-  const chipRight = h3[1] % 2 === 1;
 
   // Cover-fit into a zoomed box, then extract the W×H window at the anchor.
   const zw = Math.round(W * zoom);
@@ -183,13 +221,22 @@ async function generateOne(r: Recipe): Promise<void> {
     .jpeg({ quality: 82 })
     .toBuffer();
 
-  const outPath = path.join(OUT_DIR, `${r.slug}.jpg`);
   await sharp(background)
     .composite([
       { input: overlaySvg(meta.nombre, meta.color, scrim, chipRight), top: 0, left: 0 },
     ])
     .jpeg({ quality: 82 })
     .toFile(outPath);
+}
+
+/** The rescued source photo of the recipe's real dish, if it exists. */
+function findRescuedPhoto(slug: string): string | null {
+  const dir = path.join(process.cwd(), "public", "images", "recipes");
+  for (const ext of ["jpg", "jpeg", "png", "webp"]) {
+    const p = path.join(dir, `${slug}.${ext}`);
+    if (fs.existsSync(p)) return p;
+  }
+  return null;
 }
 
 function argPresent(flag: string): boolean {

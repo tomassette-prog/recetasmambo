@@ -3,6 +3,7 @@ import Link from "next/link";
 import { getAllRecipes } from "@/lib/store";
 import { generateWeeklyMenu, type RecipeInput } from "@/lib/menu-planner";
 import type { PreferenciasDieta } from "@/lib/diet";
+import PrintButton from "@/components/PrintButton";
 
 export const metadata: Metadata = {
   title: "Planificador de menús semanales con Mambo — presupuesto y lista de compra",
@@ -21,6 +22,7 @@ export default async function PlanificadorPage({ searchParams }: { searchParams:
   const presupuesto = Number(one(sp.presupuesto)) || 60;
   const comensales = Math.min(Math.max(Number(one(sp.comensales)) || 2, 1), 12);
   const proteinasMinimas = Number(one(sp.proteinas)) || undefined;
+  const seed = Number(one(sp.seed)) || 7;
   const excluir = one(sp.excluir)
     .split(",")
     .map((s) => s.trim())
@@ -53,10 +55,22 @@ export default async function PlanificadorPage({ searchParams }: { searchParams:
   const plan = generateWeeklyMenu(inputs, {
     presupuestoSemanal: presupuesto,
     comensales,
-    seed: 7,
+    seed,
     preferencias: hayPreferencias ? pref : undefined,
     nutricionPorSlug,
   });
+
+  const paramsOtroMenu = new URLSearchParams({
+    presupuesto: String(presupuesto),
+    comensales: String(comensales),
+    seed: String(seed + 1),
+  });
+  if (pref.vegetariano) paramsOtroMenu.set("vegetariano", "on");
+  if (pref.vegano) paramsOtroMenu.set("vegano", "on");
+  if (pref.sinGluten) paramsOtroMenu.set("sin_gluten", "on");
+  if (pref.sinLactosa) paramsOtroMenu.set("sin_lactosa", "on");
+  if (pref.proteinasMinimas) paramsOtroMenu.set("proteinas", String(pref.proteinasMinimas));
+  if (excluir.length > 0) paramsOtroMenu.set("excluir", excluir.join(", "));
 
   const porDia = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"].map(
     (dia) => ({
@@ -190,9 +204,20 @@ export default async function PlanificadorPage({ searchParams }: { searchParams:
             ))}
           </div>
 
-          <h2 className="text-2xl mb-4" style={{ fontWeight: 600, color: "#23282A" }}>
-            Lista de la compra
-          </h2>
+          <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
+            <h2 className="text-2xl" style={{ fontWeight: 600, color: "#23282A" }}>
+              Lista de la compra
+            </h2>
+            <div className="flex flex-wrap gap-3">
+              <PrintButton />
+              <Link
+                href={`/planificador?${paramsOtroMenu.toString()}`}
+                className="rounded-lg border border-gray-300 px-6 py-3 text-gray-700 hover:border-[#00AC46] hover:text-[#00AC46] transition-colors"
+              >
+                🎲 Proponer otro menú
+              </Link>
+            </div>
+          </div>
           <div className="rounded-xl border border-gray-200 bg-white p-6 shadow-sm mb-10">
             <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-2">
               {plan.lista.map((i) => (
