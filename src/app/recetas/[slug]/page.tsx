@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { getAllRecipes, getRecipeBySlug } from "@/lib/store";
 import { formatTiempo } from "@/lib/convert";
 import { categories } from "@/lib/recipes-data";
+import RecipeRating from "@/components/RecipeRating";
 import AffiliateProducts from "@/components/AffiliateProducts";
 import PinterestShare from "@/components/PinterestShare";
 
@@ -133,6 +134,8 @@ export default async function RecipePage({ params }: Props) {
             </span>
           )}
         </div>
+
+        <RecipeRating slug={recipe.slug} />
 
         {/* Two-column: ingredients + steps */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">

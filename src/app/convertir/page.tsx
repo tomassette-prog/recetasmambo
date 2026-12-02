@@ -87,8 +87,8 @@ export default function ConvertPage() {
 
   return (
     <div className="mx-auto max-w-3xl px-4 py-10">
-      <h1 className="text-3xl mb-2" style={{ fontWeight: 400 }}>Convertir Receta</h1>
-      <p className="text-gray-500 mb-8">
+      <h1 className="text-3xl mb-2" style={{ fontWeight: 600, color: "#23282A" }}>Convertir Receta</h1>
+      <p className="text-gray-600 mb-8">
         Pega la URL de cualquier receta de Thermomix y la convertiremos automáticamente a los ajustes de tu <strong>Mambo Cooking Total Gourmet</strong>.
       </p>
 
@@ -99,7 +99,7 @@ export default function ConvertPage() {
           value={url}
           onChange={(e) => setUrl(e.target.value)}
           placeholder="https://www.thermorecetas.com/receta-ejemplo/"
-          className="flex-1 rounded-lg border border-gray-300 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#00AC46]"
+          className="flex-1 rounded-lg border border-gray-400 bg-white px-4 py-3 text-gray-900 placeholder:text-gray-500 focus:outline-none focus:ring-2 focus:ring-[#00AC46]"
         />
         <button
           type="submit"

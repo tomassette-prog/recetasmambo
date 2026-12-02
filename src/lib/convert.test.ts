@@ -623,7 +623,8 @@ describe("incomplete recipes (source hides the steps)", () => {
       ingredients: ["250 g de azúcar"],
       instructions: ["Mezclar todo."],
     });
-    expect(sinFuente.nutricion).toBeUndefined();
+    // No source data → ingredient-based estimate, always flagged as such.
+    expect(sinFuente.nutricion?.estimada).toBe(true);
   });
 });
 

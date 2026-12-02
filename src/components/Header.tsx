@@ -37,7 +37,7 @@ export default function Header() {
             <span className="text-base sm:text-lg font-bold tracking-tight leading-tight" style={{ color: "#23282A" }}>
               Mambo Cooking Total Gourmet
             </span>
-            <span className="text-[10px] sm:text-xs text-gray-400 font-normal tracking-wide">
+            <span className="text-[10px] sm:text-xs text-gray-600 font-medium tracking-wide">
               Recetas Thermomix adaptadas
             </span>
           </Link>
