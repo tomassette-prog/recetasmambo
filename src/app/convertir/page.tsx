@@ -3,6 +3,8 @@
 import { useState } from "react";
 import Link from "next/link";
 import { formatTiempo } from "@/lib/convert";
+import { saveMiReceta } from "@/lib/mis-recetas";
+import type { Recipe } from "@/lib/types";
 
 type MamboStep = {
   paso_numero: number;
@@ -69,6 +71,11 @@ export default function ConvertPage() {
       setResult(json.result);
       setWarnings(Array.isArray(json.warnings) ? json.warnings : []);
       setNeedsSteps(Boolean(json.needs_steps));
+      // Converted recipes have no public /recetas page (catalog pages are
+      // built at deploy time), so they live in "Mis recetas" in the browser.
+      if (!json.needs_steps && json.result?.slug) {
+        saveMiReceta(json.result as Recipe);
+      }
     } catch (err: unknown) {
       setError(err instanceof Error ? err.message : "Error desconocido");
     } finally {
@@ -168,10 +175,10 @@ export default function ConvertPage() {
                   📥 Descargar JSON
                 </button>
                 <Link
-                  href={`/recetas/${result.slug}`}
+                  href="/mis-recetas"
                   className="btn-primary rounded-lg px-4 py-2 text-sm"
                 >
-                  Ver Receta →
+                  Ver en Mis recetas →
                 </Link>
               </div>
             )}

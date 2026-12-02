@@ -23,6 +23,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/recetas`, changeFrequency: "daily", priority: 0.9 },
     { url: `${base}/libro-de-recetas`, changeFrequency: "weekly", priority: 0.8 },
     { url: `${base}/planificador`, changeFrequency: "weekly", priority: 0.8 },
+    { url: `${base}/crear-receta`, changeFrequency: "monthly", priority: 0.7 },
     { url: `${base}/batch-cooking`, changeFrequency: "weekly", priority: 0.7 },
     { url: `${base}/recetas-vegetarianas`, changeFrequency: "weekly", priority: 0.7 },
     { url: `${base}/guias`, changeFrequency: "weekly", priority: 0.7 },

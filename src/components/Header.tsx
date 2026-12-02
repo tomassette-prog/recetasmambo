@@ -7,7 +7,10 @@ const NAV_ITEMS = [
   { href: "/", label: "Inicio" },
   { href: "/recetas", label: "Recetas" },
   { href: "/categorias", label: "Categorías" },
+  { href: "/planificador", label: "Planificador de menús" },
   { href: "/convertir", label: "Convertir Receta" },
+  { href: "/crear-receta", label: "Creador de recetas" },
+  { href: "/mis-recetas", label: "Mis recetas" },
 ];
 
 export default function Header() {
@@ -42,10 +45,15 @@ export default function Header() {
             </span>
           </Link>
 
-          {/* Right: Convertir CTA */}
-          <Link href="/convertir" className="btn-primary text-xs sm:text-sm px-3 sm:px-5 py-2">
-            Convertir
-          </Link>
+          {/* Right: creator + converter CTAs */}
+          <div className="flex items-center gap-2">
+            <Link href="/convertir" className="hidden sm:inline-flex rounded-full border border-gray-300 text-xs sm:text-sm px-3 sm:px-4 py-2 font-semibold text-gray-800 hover:border-[#00AC46] hover:text-[#00AC46] transition-colors">
+              Convertir
+            </Link>
+            <Link href="/crear-receta" className="btn-primary text-xs sm:text-sm px-3 sm:px-5 py-2">
+              Crear receta
+            </Link>
+          </div>
         </div>
       </header>
 
@@ -84,11 +92,18 @@ export default function Header() {
                 </Link>
               ))}
             </div>
-            <div className="border-t border-gray-100 px-5 py-4">
+            <div className="border-t border-gray-100 px-5 py-4 space-y-2">
+              <Link
+                href="/crear-receta"
+                onClick={() => setMenuOpen(false)}
+                className="btn-primary block text-center text-sm py-2.5"
+              >
+                Creador de recetas
+              </Link>
               <Link
                 href="/convertir"
                 onClick={() => setMenuOpen(false)}
-                className="btn-primary block text-center text-sm py-2.5"
+                className="block text-center text-sm py-2.5 rounded-full border border-gray-300 text-gray-800 hover:border-[#00AC46] hover:text-[#00AC46] transition-colors"
               >
                 Convertir Receta Thermomix → Mambo
               </Link>
