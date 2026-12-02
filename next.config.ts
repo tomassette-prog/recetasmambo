@@ -3,7 +3,10 @@ import legacyRedirects from "./src/lib/legacy-redirects.json";
 
 const nextConfig: NextConfig = {
   async redirects() {
-    return legacyRedirects.map((r) => ({ ...r, permanent: true }));
+    // Self-redirects would loop forever (308 → itself) and shadow the real page.
+    return legacyRedirects
+      .filter((r) => r.source !== r.destination)
+      .map((r) => ({ ...r, permanent: true }));
   },
   images: {
     remotePatterns: [

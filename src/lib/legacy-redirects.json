@@ -8,10 +8,6 @@
     "destination": "/"
   },
   {
-    "source": "/aviso-legal",
-    "destination": "/aviso-legal"
-  },
-  {
     "source": "/bebida-y-coctel-con-mambo",
     "destination": "/categorias/bebidas"
   },
