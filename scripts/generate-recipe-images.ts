@@ -40,6 +40,15 @@ const CATEGORIES: Record<string, { nombre: string; color: string }> = {
 };
 
 const POSITIONS = ["centre", "top", "bottom", "left", "right", "attention", "entropy"] as const;
+const ZOOMS = [1, 1.4, 1.8];
+const ANCHORS: [number, number][] = [
+  [0.5, 0.5],
+  [0.2, 0.25],
+  [0.8, 0.25],
+  [0.2, 0.75],
+  [0.8, 0.75],
+];
+const SCRIMS = ["bottom", "band", "diagonal"] as const;
 
 type Recipe = {
   slug: string;
@@ -52,14 +61,36 @@ function hashBytes(slug: string, salt: string): Buffer {
   return createHash("sha256").update(`${slug}|${salt}`).digest();
 }
 
-function overlaySvg(categoryName: string, categoryColor: string): Buffer {
+function overlaySvg(
+  categoryName: string,
+  categoryColor: string,
+  scrim: (typeof SCRIMS)[number],
+  chipRight: boolean
+): Buffer {
+  const scrimDefs =
+    scrim === "diagonal"
+      ? `<linearGradient id="scrim" x1="0" y1="1" x2="1" y2="0">
+           <stop offset="0.25" stop-color="#000000" stop-opacity="0.6"/>
+           <stop offset="0.85" stop-color="#000000" stop-opacity="0"/>
+         </linearGradient>`
+      : scrim === "band"
+        ? `<linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+             <stop offset="0" stop-color="#000000" stop-opacity="0.3"/>
+             <stop offset="0.35" stop-color="#000000" stop-opacity="0"/>
+             <stop offset="0.6" stop-color="#000000" stop-opacity="0"/>
+             <stop offset="1" stop-color="#000000" stop-opacity="0.72"/>
+           </linearGradient>`
+        : `<linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+             <stop offset="0.55" stop-color="#000000" stop-opacity="0"/>
+             <stop offset="1" stop-color="#000000" stop-opacity="0.6"/>
+           </linearGradient>`;
+
+  const chipX = chipRight ? W - 40 - (categoryName.length * 14.5 + 64) : 40;
+
   return Buffer.from(`
     <svg width="${W}" height="${H}" xmlns="http://www.w3.org/2000/svg">
       <defs>
-        <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0.55" stop-color="#000000" stop-opacity="0"/>
-          <stop offset="1" stop-color="#000000" stop-opacity="0.55"/>
-        </linearGradient>
+        ${scrimDefs}
         <linearGradient id="topshade" x1="0" y1="0" x2="0" y2="1">
           <stop offset="0" stop-color="#000000" stop-opacity="0.28"/>
           <stop offset="1" stop-color="#000000" stop-opacity="0"/>
@@ -70,9 +101,9 @@ function overlaySvg(categoryName: string, categoryColor: string): Buffer {
 
       <!-- category chip -->
       <g>
-        <rect x="40" y="40" rx="22" ry="22" width="${categoryName.length * 14.5 + 64}" height="44"
+        <rect x="${chipX}" y="40" rx="22" ry="22" width="${categoryName.length * 14.5 + 64}" height="44"
               fill="${categoryColor}" fill-opacity="0.92"/>
-        <text x="${40 + 32}" y="${40 + 29}" font-family="Segoe UI, Arial, sans-serif" font-size="22"
+        <text x="${chipX + 32}" y="${40 + 29}" font-family="Segoe UI, Arial, sans-serif" font-size="22"
               font-weight="600" fill="#FFFFFF">${categoryName}</text>
       </g>
 
@@ -91,23 +122,46 @@ function overlaySvg(categoryName: string, categoryColor: string): Buffer {
 
 async function generateOne(r: Recipe): Promise<void> {
   const meta = CATEGORIES[r.categoria] ?? { nombre: "Recetas Mambo", color: "#00AC46" };
-  const artFile = path.join(ART_DIR, `${r.categoria in CATEGORIES ? r.categoria : "postres"}.jpg`);
+
+  // Three distinct dishes per category; the slug decides which one.
+  const variant = (hashBytes(r.slug, "art")[0] % 3) + 1;
+  const artFile =
+    variant === 1
+      ? path.join(ART_DIR, `${r.categoria in CATEGORIES ? r.categoria : "postres"}.jpg`)
+      : path.join(ART_DIR, `${r.categoria in CATEGORIES ? r.categoria : "postres"}-${variant}.jpg`);
   const art = fs.existsSync(artFile) ? artFile : path.join(ART_DIR, "postres.jpg");
 
-  const [h1, h2] = [hashBytes(r.slug, "variant"), hashBytes(r.slug, "tone")];
-  const position = POSITIONS[h1[0] % POSITIONS.length];
-  const saturation = 0.92 + (h2[0] / 255) * 0.16;
-  const brightness = 0.96 + (h2[1] / 255) * 0.08;
+  const [h1, h2, h3] = [
+    hashBytes(r.slug, "framing"),
+    hashBytes(r.slug, "tone"),
+    hashBytes(r.slug, "layout"),
+  ];
+  const zoom = ZOOMS[h1[0] % ZOOMS.length];
+  const [ax, ay] = ANCHORS[h1[1] % ANCHORS.length];
+  const saturation = 0.85 + (h2[0] / 255) * 0.35;
+  const brightness = 0.9 + (h2[1] / 255) * 0.2;
+  const scrim = SCRIMS[h3[0] % SCRIMS.length];
+  const chipRight = h3[1] % 2 === 1;
 
-  const background = await sharp(art)
-    .resize(W, H, { fit: "cover", position })
+  // Cover-fit into a zoomed box, then extract the W×H window at the anchor.
+  const zw = Math.round(W * zoom);
+  const zh = Math.round(H * zoom);
+  const filled = await sharp(art).resize(zw, zh, { fit: "cover", position: "centre" }).toBuffer();
+  const metaImg = await sharp(filled).metadata();
+  const left = Math.max(0, Math.min((metaImg.width ?? zw) - W, Math.round((zw - W) * ax)));
+  const top = Math.max(0, Math.min((metaImg.height ?? zh) - H, Math.round((zh - H) * ay)));
+
+  const background = await sharp(filled)
+    .extract({ left, top, width: W, height: H })
     .modulate({ saturation, brightness })
     .jpeg({ quality: 82 })
     .toBuffer();
 
   const outPath = path.join(OUT_DIR, `${r.slug}.jpg`);
   await sharp(background)
-    .composite([{ input: overlaySvg(meta.nombre, meta.color), top: 0, left: 0 }])
+    .composite([
+      { input: overlaySvg(meta.nombre, meta.color, scrim, chipRight), top: 0, left: 0 },
+    ])
     .jpeg({ quality: 82 })
     .toFile(outPath);
 }

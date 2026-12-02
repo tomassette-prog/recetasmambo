@@ -103,8 +103,8 @@ export default function Home() {
         }}
       >
         <div className="hero-banner-content mx-auto max-w-7xl">
-          <h1 className="text-4xl md:text-6xl text-white mb-3" style={{ fontWeight: 300, lineHeight: 1.15 }}>
-            Recetas para tu<br /><strong style={{ fontWeight: 600 }}>Mambo</strong>
+          <h1 className="text-4xl md:text-6xl text-white mb-3" style={{ fontWeight: 600, lineHeight: 1.15, textShadow: "0 2px 12px rgba(0,0,0,0.45)" }}>
+            Recetas para tu<br /><strong style={{ fontWeight: 800 }}>Mambo</strong>
           </h1>
           <p className="text-lg text-white/90 mb-6 max-w-lg" style={{ lineHeight: 1.5 }}>
             Miles de recetas Mambo y recetas Thermomix adaptadas a la Cecotec Mambo Cooking Total Gourmet
