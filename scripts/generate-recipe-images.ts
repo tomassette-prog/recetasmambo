@@ -18,6 +18,7 @@ import sharp from "sharp";
 import fs from "node:fs";
 import path from "node:path";
 import { createHash } from "node:crypto";
+import { seedRecipes } from "../src/lib/recipes-data";
 
 const RECIPES_PATH = path.join(process.cwd(), "data", "recipes.json");
 const ART_DIR = path.join(process.cwd(), "assets", "own-art");
@@ -41,6 +42,23 @@ const CATEGORIES: Record<string, { nombre: string; color: string }> = {
 
 const POSITIONS = ["centre", "top", "bottom", "left", "right", "attention", "entropy"] as const;
 const ZOOMS = [1, 1.4, 1.8];
+
+// Featured seed recipes get a dedicated dish illustration instead of a
+// category variant — they live on the front page.
+const SLUG_ART: Record<string, string> = {
+  "sofrito-base-mambo": "seed-sofrito-base-mambo.jpg",
+  "arroz-con-leche-mambo": "seed-arroz-con-leche-mambo.jpg",
+  "pure-de-patatas-mambo": "seed-pure-de-patatas-mambo.jpg",
+  "cocido-madrileno-mambo": "seed-cocido-madrileno-mambo.jpg",
+  "bizcocho-de-yogur-mambo": "seed-bizcocho-de-yogur-mambo.jpg",
+  "guiso-de-carne-con-garbanzos-mambo": "seed-guiso-de-carne-con-garbanzos-mambo.jpg",
+  "merluza-al-vapor-mambo": "seed-merluza-al-vapor-mambo.jpg",
+  "sopa-de-ajo-mambo": "seed-sopa-de-ajo-mambo.jpg",
+  "pesto-casero-mambo": "seed-pesto-casero-mambo.jpg",
+  "lentejas-mambo": "seed-lentejas-mambo.jpg",
+  "smoothie-de-frutas-rojas-mambo": "seed-smoothie-de-frutas-rojas-mambo.jpg",
+  "pan-de-molde-mambo": "seed-pan-de-molde-mambo.jpg",
+};
 const ANCHORS: [number, number][] = [
   [0.5, 0.5],
   [0.2, 0.25],
@@ -123,12 +141,20 @@ function overlaySvg(
 async function generateOne(r: Recipe): Promise<void> {
   const meta = CATEGORIES[r.categoria] ?? { nombre: "Recetas Mambo", color: "#00AC46" };
 
-  // Three distinct dishes per category; the slug decides which one.
-  const variant = (hashBytes(r.slug, "art")[0] % 3) + 1;
-  const artFile =
-    variant === 1
-      ? path.join(ART_DIR, `${r.categoria in CATEGORIES ? r.categoria : "postres"}.jpg`)
-      : path.join(ART_DIR, `${r.categoria in CATEGORIES ? r.categoria : "postres"}-${variant}.jpg`);
+  // Seed recipes use their dedicated dish art; the rest pick one of the
+  // three category dishes by slug.
+  const override = SLUG_ART[r.slug];
+  let artFile: string;
+  if (override) {
+    artFile = path.join(ART_DIR, override);
+  } else {
+    const variant = (hashBytes(r.slug, "art")[0] % 3) + 1;
+    const base = r.categoria in CATEGORIES ? r.categoria : "postres";
+    artFile =
+      variant === 1
+        ? path.join(ART_DIR, `${base}.jpg`)
+        : path.join(ART_DIR, `${base}-${variant}.jpg`);
+  }
   const art = fs.existsSync(artFile) ? artFile : path.join(ART_DIR, "postres.jpg");
 
   const [h1, h2, h3] = [
@@ -181,9 +207,17 @@ async function main() {
   const force = argPresent("--force");
   const limit = argValue("--limit") ?? Number.POSITIVE_INFINITY;
   const recipes = JSON.parse(fs.readFileSync(RECIPES_PATH, "utf8")) as Recipe[];
+  // Seed recipes live in source code, not in the JSON store.
+  const seeds: Recipe[] = seedRecipes.map((s) => ({
+    slug: s.slug,
+    titulo: s.titulo,
+    categoria: s.categoria,
+    imagen: s.imagen,
+  }));
+  const worklist = [...recipes, ...seeds];
   fs.mkdirSync(OUT_DIR, { recursive: true });
 
-  const pending = recipes.filter(
+  const pending = worklist.filter(
     (r) => force || !fs.existsSync(path.join(OUT_DIR, `${r.slug}.jpg`))
   );
   const batch = pending.slice(0, limit);
