@@ -67,6 +67,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               <div className="text-white font-semibold mb-3">Herramientas</div>
               <ul className="space-y-2">
                 <li><Link href="/convertir" className="text-gray-400 hover:text-white transition-colors">Convertir Receta</Link></li>
+                <li><Link href="/planificador" className="text-gray-400 hover:text-white transition-colors">Planificador de Menús</Link></li>
                 <li><Link href="/recetas" className="text-gray-400 hover:text-white transition-colors">Todas las Recetas</Link></li>
                 <li><Link href="/libro-de-recetas" className="text-gray-400 hover:text-white transition-colors">Libro de Recetas</Link></li>
                 <li><Link href="/batch-cooking" className="text-gray-400 hover:text-white transition-colors">Batch Cooking</Link></li>
