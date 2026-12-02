@@ -39,9 +39,15 @@ jobs:
       - name: Fix categories, encoding, conversion rules
         run: npx tsx scripts/fix-recipes.ts
 
+      - name: Repair missing recipe images
+        run: npx tsx scripts/fix-recipe-images.ts
+
       - name: Generate social media posts
         run: npx tsx scripts/social-media.ts
         continue-on-error: true
+
+      - name: Content quality gate
+        run: node scripts/check-content.mjs
 
       - name: Commit and push
         run: |
@@ -50,6 +56,14 @@ jobs:
           git add -A
           git diff --cached --quiet || git commit -m "chore: daily scrape — new recipes, images, social posts"
           git push
+
+      # The checkout folder is named after the repo ("recetasmambo"), and an
+      # unlinked `vercel` CLI auto-links by folder name — to the WRONG project
+      # (no domain). Link explicitly to the project that owns recetasmambo.com.
+      - name: Link Vercel project (domain owner)
+        run: npx vercel link --yes --project thermomix-a-mambo --scope tomassette-progs-projects
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
 
       - name: Deploy to Vercel
         run: npx vercel --prod --yes
