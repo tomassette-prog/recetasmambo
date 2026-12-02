@@ -94517,5 +94517,422 @@
     ],
     "fuente_url": "https://www.thermorecetas.com/setas-al-ajillo/",
     "creado_en": "2026-12-02"
+  },
+  {
+    "id": "98afbca8-d139-4cd9-8ac0-53740ff0b003",
+    "slug": "tallarines-orientales-de-verduras",
+    "titulo": "Tallarines orientales de verduras",
+    "descripcion": "Tallarines orientales de verduras: receta de verduras para 4 personas con un tiempo total de 34 min. Ingredientes principales: agua, sal, tallarines. Los 10 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/recipes/tallarines-orientales-de-verduras.jpg",
+    "categoria": "verduras",
+    "tiempo_total_min": 34,
+    "comensales": 4,
+    "dificultad": "Difícil",
+    "ingredientes": [
+      "1.200 g de agua",
+      "sal",
+      "300 g de tallarines",
+      "40 g de aceite de girasol",
+      "50 g de pimiento rojo cortado en juliana",
+      "50 g de pimiento verde cortado en juliana",
+      "100 g de cebolla cortada en juliana",
+      "100 g de setas tipo cardo cortadas en juliana",
+      "100 g de maíz dulce cocido",
+      "4 huevos hechos tortilla francesa y cortados en tiras",
+      "50 g de brotes de soja",
+      "20 g de salsa de soja",
+      "60 g de salsa teriyakki",
+      "1 cucharadita de harina fina de maiz (Maizena), diluida en 50 g (½ cubilete) de agua fría"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Ponemos el agua (1.200 g) en la jarra y programamos 10 minutos, 120 °C con la Vaporera de dos niveles y velocidad 1.",
+        "accesorio": "Vaporera",
+        "velocidad": 1,
+        "temperatura_c": 120,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 10,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "«Temperatura Varoma» de Thermomix ≈ 120 °C (equivalencia NO VERIFICADA; el texto reescrito no permite distinguirla de un 120 °C explícito).",
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "A través del abertura de la tapa, añadimos los tallarines. Programamos el tiempo indicado en el paquete de tallarines, 120 °C con la Vaporera de dos niveles, con la Cuchara MamboMix (función SlowMambo) y Cuchara MamboMix, velocidad 1. Escurrimos los tallarines usando el cestillo y reservamos calientes.",
+        "accesorio": "Cestillo de hervir",
+        "velocidad": 1,
+        "temperatura_c": 120,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "baja",
+        "sin_convertir": true,
+        "notas_conversion": [
+          "«Giro a la izquierda» de Thermomix: con la Cuchara MamboMix (función SlowMambo). El manual de la Mambo no documenta un giro inverso como tal (NO VERIFICADO).",
+          "El tiempo de programación depende del paquete del ingrediente: revisar manualmente.",
+          "«Temperatura Varoma» de Thermomix ≈ 120 °C (equivalencia NO VERIFICADA; el texto reescrito no permite distinguirla de un 120 °C explícito).",
+          "«Velocidad cuchara» de Thermomix: Cuchara MamboMix a velocidad 1 (equivalencia conservadora, sin cifra oficial).",
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Sin lavar la jarra, ponemos el aceite y programamos 4 minutos, 120 °C con la Vaporera de dos niveles, con la Cuchara MamboMix (función SlowMambo) y Cuchara MamboMix, velocidad 1, sin poner el cubilete.",
+        "accesorio": "Vaporera",
+        "velocidad": 1,
+        "temperatura_c": 120,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 4,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "«Giro a la izquierda» de Thermomix: con la Cuchara MamboMix (función SlowMambo). El manual de la Mambo no documenta un giro inverso como tal (NO VERIFICADO).",
+          "«Temperatura Varoma» de Thermomix ≈ 120 °C (equivalencia NO VERIFICADA; el texto reescrito no permite distinguirla de un 120 °C explícito).",
+          "«Velocidad cuchara» de Thermomix: Cuchara MamboMix a velocidad 1 (equivalencia conservadora, sin cifra oficial).",
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "Agregamos los pimientos y la cebolla. Sofreímos durante 10 minutos, 120 °C con la Vaporera de dos niveles, con la Cuchara MamboMix (función SlowMambo) y Cuchara MamboMix, velocidad 1, sin poner el cubilete.",
+        "accesorio": "Vaporera",
+        "velocidad": 1,
+        "temperatura_c": 120,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 10,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "«Giro a la izquierda» de Thermomix: con la Cuchara MamboMix (función SlowMambo). El manual de la Mambo no documenta un giro inverso como tal (NO VERIFICADO).",
+          "«Temperatura Varoma» de Thermomix ≈ 120 °C (equivalencia NO VERIFICADA; el texto reescrito no permite distinguirla de un 120 °C explícito).",
+          "«Velocidad cuchara» de Thermomix: Cuchara MamboMix a velocidad 1 (equivalencia conservadora, sin cifra oficial).",
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 5,
+        "instruccion": "Añadimos las setas, los brotes de soja y el maíz. Programamos 6 minutos, 120 °C con la Vaporera de dos niveles, con la Cuchara MamboMix (función SlowMambo) y Cuchara MamboMix, velocidad 1, sin poner el cubilete.",
+        "accesorio": "Vaporera",
+        "velocidad": 1,
+        "temperatura_c": 120,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 6,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "«Giro a la izquierda» de Thermomix: con la Cuchara MamboMix (función SlowMambo). El manual de la Mambo no documenta un giro inverso como tal (NO VERIFICADO).",
+          "«Temperatura Varoma» de Thermomix ≈ 120 °C (equivalencia NO VERIFICADA; el texto reescrito no permite distinguirla de un 120 °C explícito).",
+          "«Velocidad cuchara» de Thermomix: Cuchara MamboMix a velocidad 1 (equivalencia conservadora, sin cifra oficial).",
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 6,
+        "instruccion": "Después incorporamos la salsa de soja y la salsa teriyakki y programamos 3 minutos, 120 °C con la Vaporera de dos niveles, con la Cuchara MamboMix (función SlowMambo) y Cuchara MamboMix, velocidad 1.",
+        "accesorio": "Vaporera",
+        "velocidad": 1,
+        "temperatura_c": 120,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 3,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "«Giro a la izquierda» de Thermomix: con la Cuchara MamboMix (función SlowMambo). El manual de la Mambo no documenta un giro inverso como tal (NO VERIFICADO).",
+          "«Temperatura Varoma» de Thermomix ≈ 120 °C (equivalencia NO VERIFICADA; el texto reescrito no permite distinguirla de un 120 °C explícito).",
+          "«Velocidad cuchara» de Thermomix: Cuchara MamboMix a velocidad 1 (equivalencia conservadora, sin cifra oficial).",
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 7,
+        "instruccion": "Mientras tanto, ponemos un poco de aceite en una cazuela y sofreímos los tallarines. Añadimos la tortilla francesa.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 8,
+        "instruccion": "Terminado el tiempo de la Thermomix, llenamos el cubilete con parte de la salsa. El contenido de la jarra lo vertemos en la cazuela, sobre los tallarines.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 9,
+        "instruccion": "Ponemos en la jarra, el líquido que hemos echado en el cubilete y la maizena diluida en agua fría. Programamos 40 segundos, 100 °C y velocidad 2.",
+        "accesorio": "Cuchillas",
+        "velocidad": 2,
+        "temperatura_c": 100,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.67,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 10,
+        "instruccion": "Lo echamos sobre los tallarines, mezclamos todo bien y servimos.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      }
+    ],
+    "fuente_url": "https://www.thermorecetas.com/tallarines-orientales-de-verduras/",
+    "creado_en": "2026-12-02"
+  },
+  {
+    "id": "05af7fb4-fe6a-48df-8628-3f5fdafff818",
+    "slug": "rosas-del-desierto",
+    "titulo": "Rosas del desierto",
+    "descripcion": "Rosas del desierto: receta de postre para 20 personas con un tiempo total de 64 min. Ingredientes principales: chocolate fondant, mantequilla, azúcar glas o pulverizado. Los 6 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/recipes/rosas-del-desierto.jpg",
+    "categoria": "postres",
+    "tiempo_total_min": 64,
+    "comensales": 20,
+    "dificultad": "Media",
+    "ingredientes": [
+      "200 g de chocolate fondant",
+      "25 g de mantequilla",
+      "20 g de azúcar glas o pulverizado",
+      "100 g de copos de maíz tostados"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Poner los copos en un cuenco amplio. Reservar.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Rallar el chocolate programando 10 segundos, subiendo la velocidad de forma progresiva 5, 7 y 9 (ajústala a mano: la Mambo no tiene velocidad progresiva). Con la espátula bajar todo el chocolate hacia las cuchillas. Incorporar la mantequilla, programar 4 minutos, 37 °C, velocidad 3.",
+        "accesorio": "Cuchillas",
+        "velocidad": 9,
+        "temperatura_c": 37,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 4.17,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Velocidad progresiva 5-7-9: la Mambo no la programa; ajusta la velocidad a mano en 3 tramos.",
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ],
+        "velocidad_progresiva": [
+          5,
+          7,
+          9
+        ]
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Transcurrido el tiempo, retirar la tapa, agregar el azúcar y remover con la espátula. Verter el chocolate sobre los copos y mezclar bien hasta que estén completamente chocolateados.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "Con dos cucharas, retirar porciones de tamaño similar. Colocarlas separadas en una bandeja forrada con papel sulfurizado o de hornear. Repetir hasta terminar con la mezcla.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 5,
+        "instruccion": "Introducir en la nevera y dejar reposar al menos durante 1 hora para que el chocolate se endurezca.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 60,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 6,
+        "instruccion": "A la hora de servir, colocar las rosas del desierto en una fuente espolvoreada con cacao en polvo. También se puede presentar en un cuenco o una caja metálica.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "baja",
+        "sin_convertir": true,
+        "notas_conversion": [
+          "El texto menciona un tiempo que no se ha podido convertir; revisar manualmente."
+        ]
+      }
+    ],
+    "fuente_url": "https://www.thermorecetas.com/rosas-del-desierto/",
+    "creado_en": "2026-12-02"
+  },
+  {
+    "id": "57540b4d-ba2d-4552-a349-b5c963ad2981",
+    "slug": "mini-croissants-con-crema-de-pistachos",
+    "titulo": "Mini-croissants con crema de pistachos",
+    "descripcion": "Mini-croissants con crema de pistachos: receta de postre para 20 personas con un tiempo total de 9 min. Ingredientes principales: ámina de hojaldre redonda, pistachos no salados, chocolate blanco. Los 5 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/recipes/mini-croissants-con-crema-de-pistachos.jpg",
+    "categoria": "postres",
+    "tiempo_total_min": 9,
+    "comensales": 20,
+    "dificultad": "Media",
+    "ingredientes": [
+      "1 lámina de hojaldre redonda",
+      "100 g de pistachos no salados",
+      "100 g de chocolate blanco",
+      "100 g de leche entera",
+      "50 g de leche condensada",
+      "50 g de mantequilla",
+      "1 huevo batido para pincelarlos antes de hornearlos",
+      "Azúcar glass (opcional)"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Pulverizamos los pistachos programando 30 segundos, velocidad 10. Añadimos el chocolate blanco y trituramos con unos golpes de turbo. Incorporamos la leche y la mantequilla y programamos 8 minutos, 50 °C, velocidad 3.",
+        "accesorio": "Cuchillas",
+        "velocidad": "Turbo",
+        "temperatura_c": 50,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 8.5,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "El Turbo de la Mambo está limitado a 5 s por pulsación y solo funciona con cuchillas: repite en pulsos.",
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Cuando enfríe la crema podemos rellenar con ella los croissants (al enfriar espesa), poniendo un poquito en cada porción. Lo que sobre (que sobrará porque sale más cantidad de la que se necesita para esa cantidad de masa) podéis guardarlo en un bote de cristal hermético y conservarlo en la nevera durante unos días. Os puede servir como acompañamiento de otro postre o incluso para untar en pan o galletas.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Para aprovechar al máximo una plancha de hojaldre y hacer bollitos como éstos, lo mejor es que os fijéis en las fotos que os pongo a continuación. Los de la foto están rellenos de chocolate, pero solo os la pongo para que veáis el corte y la manera de enrollarlos.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "Los pincelamos con huevo batido y horneamos siguiendo las indicaciones del fabricante del hojaldre.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "horno",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Paso de horno: se programa en el horno, no en la Mambo."
+        ]
+      },
+      {
+        "paso_numero": 5,
+        "instruccion": "Una vez fuera del horno, los dejamos enfriar un poco y los decoramos, por ejemplo, con azúcar glass (opcional).",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      }
+    ],
+    "fuente_url": "https://www.thermorecetas.com/mini-croissants-con-crema-de-pistachos/",
+    "creado_en": "2026-12-02"
   }
 ]
