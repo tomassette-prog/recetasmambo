@@ -6,6 +6,7 @@
 // presented as store prices. Real store prices need per-retail integration.
 
 import { resuelveIngrediente } from "./nutrition";
+import { cumplePreferencias, type PreferenciasDieta } from "./diet";
 
 // €/kg orientative averages (ES retail, main pantry items). Keys follow the
 // ALIMENTOS table in nutrition.ts so the same resolver feeds both.
@@ -267,14 +268,25 @@ function mulberry32(seed: number) {
  */
 export function generateWeeklyMenu(
   recipes: RecipeInput[],
-  opciones: { presupuestoSemanal: number; comensales: number; seed?: number }
+  opciones: {
+    presupuestoSemanal: number;
+    comensales: number;
+    seed?: number;
+    preferencias?: PreferenciasDieta;
+    nutricionPorSlug?: Record<string, { proteinas_g?: number }>;
+  }
 ): MenuSemanal {
-  const { presupuestoSemanal, comensales, seed = 42 } = opciones;
+  const { presupuestoSemanal, comensales, seed = 42, preferencias, nutricionPorSlug } = opciones;
   const rand = mulberry32(seed);
   const avisos: string[] = [];
 
   const candidates = recipes
     .filter((r) => r.comensales > 0 && r.ingredientes.length > 0)
+    .filter(
+      (r) =>
+        !preferencias ||
+        cumplePreferencias(r.ingredientes, nutricionPorSlug?.[r.slug], preferencias)
+    )
     .map((r) => {
       const c = estimateCoste(r.ingredientes);
       if (!c) return null;
