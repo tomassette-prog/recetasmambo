@@ -21,6 +21,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     { url: base, changeFrequency: "daily", priority: 1 },
     { url: `${base}/recetas`, changeFrequency: "daily", priority: 0.9 },
+    { url: `${base}/libro-de-recetas`, changeFrequency: "weekly", priority: 0.8 },
+    { url: `${base}/modelos`, changeFrequency: "weekly", priority: 0.7 },
+    { url: `${base}/modelos/mambo-touch`, changeFrequency: "weekly", priority: 0.7 },
+    { url: `${base}/modelos/mambo-12090`, changeFrequency: "weekly", priority: 0.7 },
+    { url: `${base}/modelos/mambo-11090`, changeFrequency: "weekly", priority: 0.7 },
+    { url: `${base}/modelos/mambo-clasica`, changeFrequency: "weekly", priority: 0.7 },
     { url: `${base}/categorias`, changeFrequency: "weekly", priority: 0.7 },
     { url: `${base}/convertir`, changeFrequency: "monthly", priority: 0.5 },
     { url: `${base}/privacidad`, changeFrequency: "yearly", priority: 0.2 },
