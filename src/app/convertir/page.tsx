@@ -31,6 +31,7 @@ type ConvertedRecipe = {
     proteinas_g?: number;
     grasas_g?: number;
     carbohidratos_g?: number;
+    estimada?: boolean;
   };
 };
 
@@ -185,7 +186,11 @@ export default function ConvertPage() {
             </ul>
             {result.nutricion && (
               <div className="mt-3 rounded bg-gray-50 p-3 text-xs text-gray-600">
-                <span className="font-semibold">Nutrición por ración (dato de la fuente):</span>{" "}
+                <span className="font-semibold">
+                  Nutrición por ración ({result.nutricion.estimada
+                    ? "estimado a partir de los ingredientes"
+                    : "dato de la fuente"}):
+                </span>{" "}
                 {result.nutricion.kcal !== undefined && `${result.nutricion.kcal} kcal`}
                 {result.nutricion.proteinas_g !== undefined && ` · Proteínas ${result.nutricion.proteinas_g} g`}
                 {result.nutricion.grasas_g !== undefined && ` · Grasas ${result.nutricion.grasas_g} g`}

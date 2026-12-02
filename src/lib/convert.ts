@@ -23,6 +23,7 @@ import type {
   Recipe,
   TipoPasoMambo,
 } from "./types";
+import { estimateNutrition } from "./nutrition";
 
 export type { MamboStep, NutricionRacion } from "./types";
 
@@ -1087,6 +1088,10 @@ export function convertScrapedRecipe(
   const tiempo =
     mambo.tiempo_total_min > 0 ? mambo.tiempo_total_min : parseDurationToMinutes(recipe.time) ?? 0;
   const incompleta = mambo.pasos_mambo.length === 0;
+  const comensales = parseComensales(recipe.servings);
+  // Source nutrition always wins; the ingredient-based estimate is flagged.
+  const nutricion =
+    recipe.nutrition ?? estimateNutrition(mambo.ingredientes, comensales);
 
   return {
     slug: slugify(recipe.title) || Math.random().toString(36).slice(2, 10),
@@ -1095,19 +1100,19 @@ export function convertScrapedRecipe(
       mambo.titulo,
       clasificarCategoria(mambo.titulo, mambo.ingredientes, recipe.instructions),
       tiempo,
-      parseComensales(recipe.servings),
+      comensales,
       mambo.ingredientes,
       mambo.pasos_mambo.length
     ),
     imagen: recipe.image ?? "",
     categoria: clasificarCategoria(mambo.titulo, mambo.ingredientes, recipe.instructions),
     tiempo_total_min: tiempo,
-    comensales: parseComensales(recipe.servings),
+    comensales,
     dificultad: dificultadPorPasos(mambo.pasos_mambo),
     ingredientes: mambo.ingredientes,
     pasos_mambo: mambo.pasos_mambo,
     ...(incompleta ? { incompleta: true } : {}),
-    ...(recipe.nutrition ? { nutricion: recipe.nutrition } : {}),
+    ...(nutricion ? { nutricion } : {}),
   };
 }
 

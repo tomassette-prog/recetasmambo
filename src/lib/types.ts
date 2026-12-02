@@ -1,13 +1,16 @@
 // Quality metadata for converted steps. See docs/CONVERSION-THERMOMIX-MAMBO.md
 export type ConfianzaConversion = "alta" | "media" | "baja";
 
-// Nutrition per serving, taken from the source's own published data
-// (e.g. Cookidoo JSON-LD) — never estimated. Missing values stay undefined.
+// Nutrition per serving. From the source's own published data (e.g. Cookidoo
+// JSON-LD) when available; otherwise estimated from ingredients and flagged
+// `estimada: true` so the UI can label it honestly. Never mixed silently.
 export type NutricionRacion = {
   kcal?: number;
   proteinas_g?: number;
   grasas_g?: number;
   carbohidratos_g?: number;
+  /** True when computed from ingredients instead of published by the source. */
+  estimada?: boolean;
 };
 
 // Where the step runs: in the robot, in the oven, or by hand.

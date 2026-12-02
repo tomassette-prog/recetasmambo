@@ -156,8 +156,17 @@ export default async function RecipePage({ params }: Props) {
                 <div className="bg-white rounded-xl border border-gray-200 p-5 shadow-sm mt-4">
                   <h3 className="text-sm mb-1" style={{ fontWeight: 500, color: "#23282A" }}>
                     Inf. nutricional por ración
+                    {recipe.nutricion.estimada && (
+                      <span className="ml-2 rounded bg-amber-100 px-1.5 py-0.5 text-[10px] font-semibold text-amber-800 align-middle">
+                        Estimado
+                      </span>
+                    )}
                   </h3>
-                  <p className="text-[11px] text-gray-400 mb-3">Datos publicados por la fuente original</p>
+                  <p className="text-[11px] text-gray-400 mb-3">
+                    {recipe.nutricion.estimada
+                      ? "Estimación a partir de los ingredientes"
+                      : "Datos publicados por la fuente original"}
+                  </p>
                   <div className="grid grid-cols-2 gap-2 text-sm">
                     {recipe.nutricion.kcal !== undefined && (
                       <div className="rounded bg-gray-50 p-2">

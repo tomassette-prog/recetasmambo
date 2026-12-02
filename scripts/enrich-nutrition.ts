@@ -10,13 +10,14 @@
 import fs from "node:fs";
 import path from "node:path";
 import { parseRecipeHtml } from "../src/lib/scrape";
+import type { NutricionRacion } from "../src/lib/types";
 
 const RECIPES_PATH = path.join(process.cwd(), "data", "recipes.json");
 
 type Recipe = {
   slug: string;
   fuente_url?: string;
-  nutricion?: Record<string, number | undefined>;
+  nutricion?: NutricionRacion;
 };
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
@@ -45,8 +46,9 @@ async function main() {
   const limit = argValue("--limit") ?? Number.POSITIVE_INFINITY;
   const recipes = JSON.parse(fs.readFileSync(RECIPES_PATH, "utf8")) as Recipe[];
 
+  // Source data upgrades recipes that have nothing or only an estimate.
   const pending = recipes.filter(
-    (r) => r.fuente_url && !r.nutricion && Object.keys(r.nutricion ?? {}).length === 0
+    (r) => r.fuente_url && (!r.nutricion || r.nutricion.estimada)
   );
   const batch = pending.slice(0, limit);
   console.log(`Recetas pendientes de nutrición: ${pending.length} · procesando ${batch.length}`);
