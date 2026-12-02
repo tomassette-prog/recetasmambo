@@ -223,6 +223,13 @@ export type RecipeInput = {
   categoria: string;
   ingredientes: string[];
   comensales: number;
+  imagen?: string;
+  tiempo_total_min?: number;
+};
+
+export type AlternativaSlot = {
+  slug: string;
+  titulo: string;
 };
 
 export type MenuSlot = {
@@ -232,22 +239,45 @@ export type MenuSlot = {
   titulo: string;
   categoria: string;
   coste: number;
+  /** Cost scaled to the requested diners, divided among them. */
+  costePorRacion: number;
+  imagen?: string;
+  tiempo_total_min?: number;
+  /** Other catalog recipes that also fit this slot — the planner as a recommender. */
+  alternativas: AlternativaSlot[];
 };
 
 export type ItemCompra = {
   ingrediente: string;
   gramos: number;
   coste: number;
+  seccion: string;
 };
 
 export type MenuSemanal = {
   menu: MenuSlot[];
   lista: ItemCompra[];
   costeEstimado: number;
+  costePorRacion: number;
   avisos: string[];
 };
 
 const DIAS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"];
+
+// Aisle sections for the shopping list (supermarket-style grouping).
+const SECCIONES: { seccion: string; claves: RegExp }[] = [
+  { seccion: "Frutas y verduras", claves: /tomate|cebolla|ajo|patata|zanahoria|calabac|pimiento|espinaca|acelga|berenjena|lechuga|pepino|coliflor|brócoli|brocoli|champiñ|seta|judía|judia|guisante|maíz|maiz|arveja|apio|puerro|remolacha|calabaza|col |coles|espárrag|esparrag|limón|limon|naranja|manzana|plátano|platano|pera|uva|fresa|fresón|freson|melocot|sandía|sandia|melón|melon|piña|pina|aguacate|lima|pomelo|arándano|arandano|mango|papaya|kiwi|frambuesa|mora|cereza|granada|higo|champiñón/i },
+  { seccion: "Carne y pescado", claves: /pollo|pavo|ternera|cerdo|cordero|jamón|jamon|bacón|bacon|salchicha|chorizo|morcilla|chistorra|lomo|costilla|carne|albóndiga|albondiga|merluza|salmón|salmon|atún|atun|bonito|bacalao|gamba|gambas|langostino|calamar|pulpo|mejillón|mejillon|vieira|sepia|anchoa|sardina|caballa|lubina|rodaballo|dorada|rape|pescado|marisco|mejillon/i },
+  { seccion: "Lácteos y huevos", claves: /leche|nata|yogur|yoghur|queso|requesón|requeson|mantequilla|ghee|huevo|huevos|kefir|nata|mozzarella|parmesano|gorgonzola|ricotta|mascarpone/i },
+  { seccion: "Panadería y cereales", claves: /harina|pan |pan$|pan rallado|pan de|azúcar|azucar|avena|copos|cereal|galleta|levadura|polvo de hornear|maicena|fécula|fecula|pasta|espaguet|macarr|ñudo|nudo|fideo|arroz|cuscús|cuscus|quinoa|centeno|tortilla de|cous/i },
+];
+
+export function seccionCompra(clave: string): string {
+  for (const s of SECCIONES) {
+    if (s.claves.test(clave)) return s.seccion;
+  }
+  return "Despensa";
+}
 
 // Deterministic PRNG so the same seed yields the same menu.
 function mulberry32(seed: number) {
@@ -274,14 +304,29 @@ export function generateWeeklyMenu(
     seed?: number;
     preferencias?: PreferenciasDieta;
     nutricionPorSlug?: Record<string, { proteinas_g?: number }>;
+    /** Exclude recipes whose total time exceeds this (minutes). */
+    tiempoMaxMin?: number;
+    /** Which meals to plan. Defaults to lunch + dinner. */
+    momentos?: ("comida" | "cena")[];
   }
 ): MenuSemanal {
-  const { presupuestoSemanal, comensales, seed = 42, preferencias, nutricionPorSlug } = opciones;
+  const {
+    presupuestoSemanal,
+    comensales,
+    seed = 42,
+    preferencias,
+    nutricionPorSlug,
+    tiempoMaxMin,
+    momentos = ["comida", "cena"],
+  } = opciones;
   const rand = mulberry32(seed);
   const avisos: string[] = [];
 
+  const totalPlatos = DIAS.length * momentos.length;
+
   const candidates = recipes
     .filter((r) => r.comensales > 0 && r.ingredientes.length > 0)
+    .filter((r) => !tiempoMaxMin || !r.tiempo_total_min || r.tiempo_total_min <= tiempoMaxMin)
     .filter(
       (r) =>
         !preferencias ||
@@ -295,9 +340,9 @@ export function generateWeeklyMenu(
     })
     .filter((r): r is RecipeInput & { coste: number } => r !== null);
 
-  if (candidates.length < 14) {
-    avisos.push("Catálogo insuficiente para un menú de 14 platos con coste estimable.");
-    return { menu: [], lista: [], costeEstimado: 0, avisos };
+  if (candidates.length < totalPlatos) {
+    avisos.push(`Catálogo insuficiente para un menú de ${totalPlatos} platos con coste estimable.`);
+    return { menu: [], lista: [], costeEstimado: 0, costePorRacion: 0, avisos };
   }
 
   const shuffled = [...candidates].sort(() => rand() - 0.5);
@@ -306,8 +351,8 @@ export function generateWeeklyMenu(
   let gasto = 0;
 
   for (let dia = 0; dia < DIAS.length; dia++) {
-    for (const momento of ["comida", "cena"] as const) {
-      const restantes = 14 - menu.length;
+    for (const momento of momentos) {
+      const restantes = totalPlatos - menu.length;
       const porPlato = (presupuestoSemanal - gasto) / restantes;
       const previa = menu[menu.length - 1]?.categoria;
 
@@ -316,11 +361,14 @@ export function generateWeeklyMenu(
         .sort((a, b) => Math.abs(a.coste - porPlato) - Math.abs(b.coste - porPlato));
 
       let elegido = validos[0];
+      const alternativas = validos.slice(1, 3).map((r) => ({ slug: r.slug, titulo: r.titulo }));
       if (!elegido) {
         // Tight budget: cheapest unused recipe, any category.
-        elegido = shuffled
+        const baratos = shuffled
           .filter((r) => !usados.has(r.slug))
-          .sort((a, b) => a.coste - b.coste)[0];
+          .sort((a, b) => a.coste - b.coste);
+        elegido = baratos[0];
+        alternativas.push(...baratos.slice(1, 3).map((r) => ({ slug: r.slug, titulo: r.titulo })));
         if (elegido) {
           avisos.push(
             `Presupuesto ajustado: "${elegido.titulo}" (${elegido.coste.toFixed(2)} €) se sale de lo previsto para ${DIAS[dia]} ${momento}.`
@@ -338,6 +386,10 @@ export function generateWeeklyMenu(
         titulo: elegido.titulo,
         categoria: elegido.categoria,
         coste: elegido.coste,
+        costePorRacion: Math.round((elegido.coste / comensales) * 100) / 100,
+        imagen: elegido.imagen,
+        tiempo_total_min: elegido.tiempo_total_min,
+        alternativas,
       });
     }
   }
@@ -351,6 +403,7 @@ export function generateWeeklyMenu(
     menu,
     lista,
     costeEstimado: Math.round(coste * 100) / 100,
+    costePorRacion: Math.round((coste / comensales) * 100) / 100,
     avisos,
   };
 }
@@ -382,8 +435,9 @@ export function buildListaCompra(
       ingrediente: i.ingrediente,
       gramos: Math.round(i.gramos),
       coste: Math.round(i.coste * 100) / 100,
+      seccion: seccionCompra(i.ingrediente),
     }))
-    .sort((a, b) => b.coste - a.coste);
+    .sort((a, b) => a.seccion.localeCompare(b.seccion) || b.coste - a.coste);
 
   return {
     lista,

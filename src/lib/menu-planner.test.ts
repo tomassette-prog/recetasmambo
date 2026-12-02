@@ -14,6 +14,8 @@ function syntheticRecipes(n: number): RecipeInput[] {
     categoria: cats[i % cats.length],
     ingredientes: ["250 g de harina", "3 huevos", "100 g de azúcar"],
     comensales: 4,
+    imagen: `/images/own/receta-${i}.jpg`,
+    tiempo_total_min: (i % 3) * 30,
   }));
 }
 
@@ -65,6 +67,46 @@ describe("generateWeeklyMenu", () => {
     const m = generateWeeklyMenu(recipes, { presupuestoSemanal: 1, comensales: 4, seed: 1 });
     expect(m.avisos.length).toBeGreaterThan(0);
   });
+
+  it("recommends real recipes with image, time, per-serving cost and alternatives", () => {
+    const recipes = syntheticRecipes(20);
+    const m = generateWeeklyMenu(recipes, { presupuestoSemanal: 60, comensales: 4, seed: 7 });
+
+    for (const slot of m.menu) {
+      expect(slot.imagen).toContain("/images/");
+      expect(slot.costePorRacion).toBeCloseTo(slot.coste / 4, 1);
+      expect(slot.alternativas.length).toBeGreaterThan(0);
+      expect(slot.alternativas.map((a) => a.slug)).not.toContain(slot.slug);
+    }
+    expect(m.costePorRacion).toBeCloseTo(m.costeEstimado / 4, 1);
+  });
+
+  it("excludes recipes over the time limit", () => {
+    const recipes = syntheticRecipes(20);
+    const lentos = new Set(recipes.filter((r) => (r.tiempo_total_min ?? 0) > 30).map((r) => r.slug));
+    const m = generateWeeklyMenu(recipes, {
+      presupuestoSemanal: 60,
+      comensales: 4,
+      seed: 7,
+      tiempoMaxMin: 30,
+    });
+    expect(m.menu).toHaveLength(14);
+    for (const slot of m.menu) {
+      expect(lentos.has(slot.slug)).toBe(false);
+    }
+  });
+
+  it("plans only dinners when momentos is ['cena']", () => {
+    const recipes = syntheticRecipes(20);
+    const m = generateWeeklyMenu(recipes, {
+      presupuestoSemanal: 30,
+      comensales: 4,
+      seed: 7,
+      momentos: ["cena"],
+    });
+    expect(m.menu).toHaveLength(7);
+    expect(m.menu.every((s) => s.momento === "cena")).toBe(true);
+  });
 });
 
 describe("buildListaCompra", () => {
@@ -80,5 +122,6 @@ describe("buildListaCompra", () => {
     // Both recipes share 250 g harina → 500 g aggregated
     const harina = lista.find((i) => i.ingrediente === "harina")!;
     expect(harina.gramos).toBe(500);
+    expect(harina.seccion).toBe("Panadería y cereales");
   });
 });
