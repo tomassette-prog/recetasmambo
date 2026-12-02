@@ -19,11 +19,12 @@ import type {
   AccesorioMambo,
   ConfianzaConversion,
   MamboStep,
+  NutricionRacion,
   Recipe,
   TipoPasoMambo,
 } from "./types";
 
-export type { MamboStep } from "./types";
+export type { MamboStep, NutricionRacion } from "./types";
 
 export const MODELO_DESTINO = "Mambo Cooking Total Gourmet";
 
@@ -71,6 +72,8 @@ export type ScrapedRecipe = {
   time?: string;
   instructions: string[];
   image?: string;
+  /** Per-serving nutrition from the source's JSON-LD, when published. */
+  nutrition?: NutricionRacion;
 };
 
 // ---------------------------------------------------------------------------
@@ -1104,6 +1107,7 @@ export function convertScrapedRecipe(
     ingredientes: mambo.ingredientes,
     pasos_mambo: mambo.pasos_mambo,
     ...(incompleta ? { incompleta: true } : {}),
+    ...(recipe.nutrition ? { nutricion: recipe.nutrition } : {}),
   };
 }
 

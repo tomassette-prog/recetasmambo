@@ -1,4 +1,6 @@
 /* eslint-disable @typescript-eslint/no-explicit-any -- JSON-LD scraped from arbitrary external pages is inherently untyped */
+import type { NutricionRacion } from "./types";
+
 export type ScrapedRecipe = {
   title: string;
   ingredients: string[];
@@ -9,7 +11,15 @@ export type ScrapedRecipe = {
   image?: string;
   /** True when the source hides the steps behind a login/subscription wall. */
   stepsGated?: boolean;
+  /** Per-serving nutrition from the source's JSON-LD, when published. */
+  nutrition?: NutricionRacion;
 };
+
+/** Parse "399 kcal" / "6,5 g" style quantities; undefined when absent. */
+function numFrom(value: unknown): number | undefined {
+  const n = parseFloat(String(value ?? "").replace(",", "."));
+  return Number.isFinite(n) ? n : undefined;
+}
 
 function extractJsonLdBlocks(html: string): string[] {
   const regex = /<script[^>]+type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi;
@@ -85,7 +95,26 @@ function parseJsonLdRecipe(html: string): ScrapedRecipe | null {
               ? imageRaw.url
               : undefined;
 
-        return { title, ingredients, servings, time, instructions, image };
+        const nutritionRaw: any = recipe.nutrition;
+        const nutrition: NutricionRacion | undefined = nutritionRaw
+          ? {
+              kcal: numFrom(nutritionRaw.calories),
+              proteinas_g: numFrom(nutritionRaw.proteinContent),
+              grasas_g: numFrom(nutritionRaw.fatContent),
+              carbohidratos_g: numFrom(nutritionRaw.carbohydrateContent),
+            }
+          : undefined;
+        const hasNutrition = Object.values(nutrition ?? {}).some((v) => v !== undefined);
+
+        return {
+          title,
+          ingredients,
+          servings,
+          time,
+          instructions,
+          image,
+          ...(hasNutrition ? { nutrition } : {}),
+        };
       }
     } catch {
       // ignore malformed blocks
@@ -285,6 +314,7 @@ export function parseRecipeHtml(html: string): ScrapedRecipe {
     time: jsonLd?.time,
     instructions,
     image: jsonLd?.image,
+    nutrition: jsonLd?.nutrition,
     stepsGated: instructions.length === 0 && MURO_REGISTRO.test(html),
   };
 }

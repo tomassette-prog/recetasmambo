@@ -26,6 +26,12 @@ type ConvertedRecipe = {
   ingredientes: string[];
   pasos_mambo: MamboStep[];
   fuente_url?: string;
+  nutricion?: {
+    kcal?: number;
+    proteinas_g?: number;
+    grasas_g?: number;
+    carbohidratos_g?: number;
+  };
 };
 
 export default function ConvertPage() {
@@ -177,6 +183,15 @@ export default function ConvertPage() {
                 <li key={i} className="text-sm text-gray-600">• {ing}</li>
               ))}
             </ul>
+            {result.nutricion && (
+              <div className="mt-3 rounded bg-gray-50 p-3 text-xs text-gray-600">
+                <span className="font-semibold">Nutrición por ración (dato de la fuente):</span>{" "}
+                {result.nutricion.kcal !== undefined && `${result.nutricion.kcal} kcal`}
+                {result.nutricion.proteinas_g !== undefined && ` · Proteínas ${result.nutricion.proteinas_g} g`}
+                {result.nutricion.grasas_g !== undefined && ` · Grasas ${result.nutricion.grasas_g} g`}
+                {result.nutricion.carbohidratos_g !== undefined && ` · Carbohidratos ${result.nutricion.carbohidratos_g} g`}
+              </div>
+            )}
           </div>
 
           {result.pasos_mambo.length > 0 && (

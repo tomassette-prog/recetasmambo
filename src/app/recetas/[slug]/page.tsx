@@ -52,6 +52,25 @@ export default async function RecipePage({ params }: Props) {
       "@type": "HowToStep",
       text: s.instruccion,
     })),
+    ...(recipe.nutricion
+      ? {
+          nutrition: {
+            "@type": "NutritionInformation",
+            ...(recipe.nutricion.kcal !== undefined
+              ? { calories: `${recipe.nutricion.kcal} kcal` }
+              : {}),
+            ...(recipe.nutricion.proteinas_g !== undefined
+              ? { proteinContent: `${recipe.nutricion.proteinas_g} g` }
+              : {}),
+            ...(recipe.nutricion.grasas_g !== undefined
+              ? { fatContent: `${recipe.nutricion.grasas_g} g` }
+              : {}),
+            ...(recipe.nutricion.carbohidratos_g !== undefined
+              ? { carbohydrateContent: `${recipe.nutricion.carbohidratos_g} g` }
+              : {}),
+          },
+        }
+      : {}),
   };
 
   return (
@@ -132,6 +151,41 @@ export default async function RecipePage({ params }: Props) {
                   ))}
                 </ul>
               </div>
+
+              {recipe.nutricion && (
+                <div className="bg-white rounded-xl border border-gray-200 p-5 shadow-sm mt-4">
+                  <h3 className="text-sm mb-1" style={{ fontWeight: 500, color: "#23282A" }}>
+                    Inf. nutricional por ración
+                  </h3>
+                  <p className="text-[11px] text-gray-400 mb-3">Datos publicados por la fuente original</p>
+                  <div className="grid grid-cols-2 gap-2 text-sm">
+                    {recipe.nutricion.kcal !== undefined && (
+                      <div className="rounded bg-gray-50 p-2">
+                        <div className="text-[11px] text-gray-400 uppercase tracking-wide">Calorías</div>
+                        <div className="font-medium" style={{ color: "#23282A" }}>{recipe.nutricion.kcal} kcal</div>
+                      </div>
+                    )}
+                    {recipe.nutricion.proteinas_g !== undefined && (
+                      <div className="rounded bg-gray-50 p-2">
+                        <div className="text-[11px] text-gray-400 uppercase tracking-wide">Proteínas</div>
+                        <div className="font-medium" style={{ color: "#23282A" }}>{recipe.nutricion.proteinas_g} g</div>
+                      </div>
+                    )}
+                    {recipe.nutricion.grasas_g !== undefined && (
+                      <div className="rounded bg-gray-50 p-2">
+                        <div className="text-[11px] text-gray-400 uppercase tracking-wide">Grasas</div>
+                        <div className="font-medium" style={{ color: "#23282A" }}>{recipe.nutricion.grasas_g} g</div>
+                      </div>
+                    )}
+                    {recipe.nutricion.carbohidratos_g !== undefined && (
+                      <div className="rounded bg-gray-50 p-2">
+                        <div className="text-[11px] text-gray-400 uppercase tracking-wide">Carbohidratos</div>
+                        <div className="font-medium" style={{ color: "#23282A" }}>{recipe.nutricion.carbohidratos_g} g</div>
+                      </div>
+                    )}
+                  </div>
+                </div>
+              )}
             </div>
           </div>
 

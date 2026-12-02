@@ -8,7 +8,7 @@ import { extractHtmlIngredients, mergeIngredients, parseRecipeHtml } from "./scr
 
 const COOKIDOO_HTML = `
 <html><head>
-<script type="application/ld+json">{"@context":"http://schema.org/","@type":"Recipe","name":"Bizcocho de naranja","image":"https://assets.tmecosys.com/img/recipe/abc.jpg","totalTime":"PT1H","recipeYield":"8 raciones","recipeIngredient":["250 g de azúcar","1 naranja de zumo","3 huevos","100 g de aceite de girasol","1 yogur natural","250 g de harina de repostería","1 sobre de polvo de hornear","1 pellizco de sal"]}</script>
+<script type="application/ld+json">{"@context":"http://schema.org/","@type":"Recipe","name":"Bizcocho de naranja","image":"https://assets.tmecosys.com/img/recipe/abc.jpg","totalTime":"PT1H","recipeYield":"8 raciones","recipeIngredient":["250 g de azúcar","1 naranja de zumo","3 huevos","100 g de aceite de girasol","1 yogur natural","250 g de harina de repostería","1 sobre de polvo de hornear","1 pellizco de sal"],"nutrition":{"@type":"NutritionInformation","calories":"399 kcal","carbohydrateContent":"59,5 g","fatContent":"15.8 g","proteinContent":"6.5 g"}}</script>
 </head><body>
 <nav><a href="#ingredients-section">Ingredientes</a> <a href="#difficulty-section">Dificultad</a></nav>
 <h1>Bizcocho de naranja</h1>
@@ -108,6 +108,15 @@ describe("parseRecipeHtml (Cookidoo, gated steps)", () => {
     );
   });
 
+  it("takes per-serving nutrition from the source data, never estimating", () => {
+    expect(parseRecipeHtml(COOKIDOO_HTML).nutrition).toEqual({
+      kcal: 399,
+      proteinas_g: 6.5,
+      grasas_g: 15.8,
+      carbohidratos_g: 59.5,
+    });
+  });
+
   it("flags the registration wall instead of pretending steps exist", () => {
     const parsed = parseRecipeHtml(COOKIDOO_HTML);
     expect(parsed.instructions).toEqual([]);
@@ -126,6 +135,7 @@ describe("parseRecipeHtml (blog with JSON-LD steps)", () => {
     expect(parsed.instructions).toHaveLength(2);
     expect(parsed.stepsGated).toBe(false);
     expect(parsed.ingredients).toEqual(["200 g de queso crema", "3 huevos"]);
+    expect(parsed.nutrition).toBeUndefined();
   });
 });
 

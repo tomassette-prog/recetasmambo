@@ -607,6 +607,24 @@ describe("incomplete recipes (source hides the steps)", () => {
     expect(out.incompleta).toBeUndefined();
     expect(out.pasos_mambo).toHaveLength(1);
   });
+
+  it("passes source nutrition through unchanged", () => {
+    const nutricion = { kcal: 399, proteinas_g: 6.5, grasas_g: 15.8, carbohidratos_g: 59.5 };
+    const out = convertScrapedRecipe({
+      title: "Bizcocho de naranja",
+      ingredients: ["250 g de azúcar"],
+      instructions: ["Mezclar todo 10 segundos a velocidad 5."],
+      nutrition: nutricion,
+    });
+    expect(out.nutricion).toEqual(nutricion);
+
+    const sinFuente = convertScrapedRecipe({
+      title: "Bizcocho",
+      ingredients: ["250 g de azúcar"],
+      instructions: ["Mezclar todo."],
+    });
+    expect(sinFuente.nutricion).toBeUndefined();
+  });
 });
 
 describe("splitPastedSteps", () => {
