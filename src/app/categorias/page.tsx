@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { categories } from "@/lib/recipes-data";
 import { getRecipesByCategory } from "@/lib/store";
 
@@ -33,10 +34,17 @@ export default function CategoriesPage() {
             <Link
               key={c.slug}
               href={`/categorias/${c.slug}`}
-              className="category-tile block"
+              className="category-tile block relative"
               style={{ width: "100%", height: 160 }}
             >
-              <div className="w-full h-full flex items-center justify-center text-4xl" style={{ background: categoryGradients[c.slug] ?? "#888" }} />
+              <div className="absolute inset-0" style={{ background: categoryGradients[c.slug] ?? "#888" }} />
+              <Image
+                src={`/images/categories/${c.slug}.jpg`}
+                alt={c.nombre}
+                fill
+                sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 20vw"
+                className="object-cover"
+              />
               <div className="category-tile-overlay">
                 <div>{c.icono} {c.nombre}</div>
                 <div className="text-xs font-normal text-white/70 mt-0.5">{count} {count === 1 ? "receta" : "recetas"}</div>
