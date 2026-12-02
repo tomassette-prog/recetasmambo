@@ -14,6 +14,7 @@ import {
   rewriteToMambo,
   splitPastedSteps,
   sumarTiempos,
+  normalizaMarcaRobot,
 } from "./convert";
 
 // Real broken examples from data/recipes.json ("Tarta brownie con crema de queso")
@@ -671,5 +672,40 @@ describe("splitPastedSteps", () => {
       "Precalienta el horno.",
       "Introduce la naranja.",
     ]);
+  });
+});
+
+describe("normalizaMarcaRobot", () => {
+  it("rewrites device mentions with their articles", () => {
+    expect(normalizaMarcaRobot("Ponemos la calabaza en la jarra de la thermomix")).toBe(
+      "Ponemos la calabaza en la jarra de la Mambo"
+    );
+    expect(normalizaMarcaRobot("Sin lavar la jarra de la Thermomix, añadimos la nata")).toBe(
+      "Sin lavar la jarra de la Mambo, añadimos la nata"
+    );
+  });
+
+  it("adds the article for bare en/con mentions", () => {
+    expect(normalizaMarcaRobot("Lubina con patatas en Thermomix")).toBe(
+      "Lubina con patatas en la Mambo"
+    );
+    expect(normalizaMarcaRobot("Yogur de limón con Thermomix y yogurtera")).toBe(
+      "Yogur de limón con la Mambo y yogurtera"
+    );
+  });
+
+  it("handles possessives and any leftover bare mention", () => {
+    expect(normalizaMarcaRobot("podéis prepararla con vuestra Thermomix")).toBe(
+      "podéis prepararla con vuestra Mambo"
+    );
+    expect(normalizaMarcaRobot("receta hecha en Thermomix, probada con Thermomix")).toBe(
+      "receta hecha en la Mambo, probada con la Mambo"
+    );
+    expect(normalizaMarcaRobot("Tarta Thermomix express")).toBe("Tarta Mambo express");
+  });
+
+  it("is idempotent", () => {
+    const once = normalizaMarcaRobot("Trituramos en la thermomix 20 segundos");
+    expect(normalizaMarcaRobot(once)).toBe(once);
   });
 });

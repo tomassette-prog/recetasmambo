@@ -15,6 +15,7 @@ const raw = JSON.parse(fs.readFileSync("data/recipes.json", "utf8"));
 const list = Array.isArray(raw) ? raw : raw.recipes;
 
 const TEMPLATE = /^Receta de .* adaptada de Thermomix a la Cecotec Mambo Cooking Total Gourmet\.$/;
+const RE_MARCA = /\bthermomix\b/i;
 const violations = [];
 const seen = new Map();
 const seenSlugs = new Map();
@@ -29,6 +30,14 @@ for (const r of list) {
   const d = (r.descripcion || "").trim();
   if (TEMPLATE.test(d)) {
     violations.push({ rule: "legacy template description", slug: r.slug });
+  }
+  // Display fields must say Mambo, never Thermomix (convert.ts normalizes at ingest).
+  const displayTexts = [r.titulo, r.descripcion || "", ...(r.ingredientes ?? []), (r.pasos_mambo ?? []).map((p) => p.instruccion).join(" ")];
+  for (const t of displayTexts) {
+    if (typeof t === "string" && RE_MARCA.test(t)) {
+      violations.push({ rule: "thermomix mention in display text", slug: r.slug });
+      break;
+    }
   }
   if (d.length < 80) {
     violations.push({ rule: `description too short (${d.length})`, slug: r.slug });

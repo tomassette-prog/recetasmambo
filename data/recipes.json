@@ -1064,7 +1064,7 @@
       },
       {
         "paso_numero": 3,
-        "instruccion": "Ponemos la calabaza troceada en la jarra de la thermomix y trituramos durante 20 segundos subiendo la velocidad de forma progresiva 5 y 10 (ajústala a mano: la Mambo no tiene velocidad progresiva). Bajamos con la espátula, los restos que hayan quedado en las paredes y programamos otros 15 segundos subiendo la velocidad de forma progresiva 5 y 10 (ajústala a mano: la Mambo no tiene velocidad progresiva). Reservamos en otro bol.",
+        "instruccion": "Ponemos la calabaza troceada en la jarra de la Mambo y trituramos durante 20 segundos subiendo la velocidad de forma progresiva 5 y 10 (ajústala a mano: la Mambo no tiene velocidad progresiva). Bajamos con la espátula, los restos que hayan quedado en las paredes y programamos otros 15 segundos subiendo la velocidad de forma progresiva 5 y 10 (ajústala a mano: la Mambo no tiene velocidad progresiva). Reservamos en otro bol.",
         "accesorio": "Cuchillas",
         "velocidad": 10,
         "temperatura_c": null,
@@ -1326,7 +1326,7 @@
       },
       {
         "paso_numero": 6,
-        "instruccion": "Sin lavar la jarra de la thermomix, añadimos la nata, sal, pimienta y nuez moscada. Ponemos a calentar 5 minutos, 90 °C, velocidad 1. Añadimos el queso y programamos 2 minutos, 90 °C, velocidad 3. Comprobad que se ha deshecho bien el queso, si no, programad uno minuto más.",
+        "instruccion": "Sin lavar la jarra de la Mambo, añadimos la nata, sal, pimienta y nuez moscada. Ponemos a calentar 5 minutos, 90 °C, velocidad 1. Añadimos el queso y programamos 2 minutos, 90 °C, velocidad 3. Comprobad que se ha deshecho bien el queso, si no, programad uno minuto más.",
         "accesorio": "Cuchillas",
         "velocidad": 1,
         "temperatura_c": 90,
@@ -1405,7 +1405,7 @@
       },
       {
         "paso_numero": 2,
-        "instruccion": "Añadimos a la jarra de la thermomix las nueces y programamos 3 segundos, velocidad 4. Sacamos a un bol y reservamos.",
+        "instruccion": "Añadimos a la jarra de la Mambo las nueces y programamos 3 segundos, velocidad 4. Sacamos a un bol y reservamos.",
         "accesorio": "Cuchillas",
         "velocidad": 4,
         "temperatura_c": null,
@@ -1978,7 +1978,7 @@
       },
       {
         "paso_numero": 3,
-        "instruccion": "Vertemos en la jarra de la thermomix, la leche, el agua, la mantequilla, la sal y el azúcar. Programamos 5 minutos a 90 °C y velocidad 2.",
+        "instruccion": "Vertemos en la jarra de la Mambo, la leche, el agua, la mantequilla, la sal y el azúcar. Programamos 5 minutos a 90 °C y velocidad 2.",
         "accesorio": "Cuchillas",
         "velocidad": 2,
         "temperatura_c": 90,
@@ -4039,7 +4039,7 @@
       },
       {
         "paso_numero": 5,
-        "instruccion": "Ponemos la Mariposa en la thermomix, añadimos los champiñones, la sal, la pimienta y la nuez moscada y programamos 10 minutos, con la Cuchara MamboMix (función SlowMambo), velocidad 1, 120 °C con la Vaporera de dos niveles, sin el cubilete puesto, así conseguiremos que evapore el agua que van soltando los champiñones. Miramos que no haya “aguilla”, si no, programamos 2 minutos más.",
+        "instruccion": "Ponemos la Mariposa en la Mambo, añadimos los champiñones, la sal, la pimienta y la nuez moscada y programamos 10 minutos, con la Cuchara MamboMix (función SlowMambo), velocidad 1, 120 °C con la Vaporera de dos niveles, sin el cubilete puesto, así conseguiremos que evapore el agua que van soltando los champiñones. Miramos que no haya “aguilla”, si no, programamos 2 minutos más.",
         "accesorio": "Vaporera",
         "velocidad": 1,
         "temperatura_c": 120,
@@ -5661,7 +5661,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "Echamos en la jarra de la Thermomix las cáscaras, las cabezas de las gambas, 1 puerro troceado y el aceite y programamos 5 minutos, 120 °C con la Vaporera de dos niveles, velocidad 4.",
+        "instruccion": "Echamos en la jarra de la Mambo las cáscaras, las cabezas de las gambas, 1 puerro troceado y el aceite y programamos 5 minutos, 120 °C con la Vaporera de dos niveles, velocidad 4.",
         "accesorio": "Vaporera",
         "velocidad": 4,
         "temperatura_c": 120,
@@ -6676,7 +6676,7 @@
       },
       {
         "paso_numero": 4,
-        "instruccion": "Pelar la cebolla y el diente de ajo. Introducirlo todo en la jarra de la Thermomix y picarlo todo durante 5 segundos a velocidad 5.",
+        "instruccion": "Pelar la cebolla y el diente de ajo. Introducirlo todo en la jarra de la Mambo y picarlo todo durante 5 segundos a velocidad 5.",
         "accesorio": "Cuchillas",
         "velocidad": 5,
         "temperatura_c": null,
@@ -8729,7 +8729,7 @@
       },
       {
         "paso_numero": 3,
-        "instruccion": "En la jarra de la thermomix echamos la lata de atún y el queso philadelphia, trituramos 5 segundos, velocidad 1. No queremos que se triture en exceso, así que mirad cómo ha quedado, y si no está bien integrado le ponemos unos segundos más.",
+        "instruccion": "En la jarra de la Mambo echamos la lata de atún y el queso philadelphia, trituramos 5 segundos, velocidad 1. No queremos que se triture en exceso, así que mirad cómo ha quedado, y si no está bien integrado le ponemos unos segundos más.",
         "accesorio": "Cuchillas",
         "velocidad": 1,
         "temperatura_c": null,
@@ -9795,7 +9795,7 @@
       },
       {
         "paso_numero": 8,
-        "instruccion": "Ponga en una fuente el arroz, incorpore la mantequilla y el queso (reservando un poco para espolvorear al final). Es importante que esto lo hagáis en una fuente y no en la jarra de la thermomix porque si no, se os enredará todo el queso fundido entre las cuchillas (como me pasó a mí).",
+        "instruccion": "Ponga en una fuente el arroz, incorpore la mantequilla y el queso (reservando un poco para espolvorear al final). Es importante que esto lo hagáis en una fuente y no en la jarra de la Mambo porque si no, se os enredará todo el queso fundido entre las cuchillas (como me pasó a mí).",
         "accesorio": "Ninguno",
         "velocidad": null,
         "temperatura_c": null,
@@ -9956,7 +9956,7 @@
       },
       {
         "paso_numero": 2,
-        "instruccion": "Echamos en la jarra de la thermomix los ajos, la sal, la pimienta, la canela, los cominos, las hojas de menta y de perejil. Programamos 10 segundos, subiendo la velocidad de forma progresiva 5, 7 y 10 (ajústala a mano: la Mambo no tiene velocidad progresiva). Debe estar bien picado, si no, repetimos la operación unos segundos.",
+        "instruccion": "Echamos en la jarra de la Mambo los ajos, la sal, la pimienta, la canela, los cominos, las hojas de menta y de perejil. Programamos 10 segundos, subiendo la velocidad de forma progresiva 5, 7 y 10 (ajústala a mano: la Mambo no tiene velocidad progresiva). Debe estar bien picado, si no, repetimos la operación unos segundos.",
         "accesorio": "Cuchillas",
         "velocidad": 10,
         "temperatura_c": null,
@@ -10235,7 +10235,7 @@
       },
       {
         "paso_numero": 11,
-        "instruccion": "Cuando la Thermomix termine, triturar las verduras durante 30 segundos, pasando de velocidad 5 a 9. Repartir la crema en los platos o boles individuales. Adornar con la crema de queso y las pipas tostadas.",
+        "instruccion": "Cuando la Mambo termine, triturar las verduras durante 30 segundos, pasando de velocidad 5 a 9. Repartir la crema en los platos o boles individuales. Adornar con la crema de queso y las pipas tostadas.",
         "accesorio": "Cuchillas",
         "velocidad": 5,
         "temperatura_c": null,
@@ -13912,7 +13912,7 @@
       },
       {
         "paso_numero": 8,
-        "instruccion": "Mientras se nos cocina la merluza en el horno, podemos aprovechar para hacer nuestra rica salsa. Os lo dejo para hacer con la thermomix, pero si alguien quiere que se la adapte que me lo diga.",
+        "instruccion": "Mientras se nos cocina la merluza en el horno, podemos aprovechar para hacer nuestra rica salsa. Os lo dejo para hacer con la Mambo, pero si alguien quiere que se la adapte que me lo diga.",
         "accesorio": "Ninguno",
         "velocidad": null,
         "temperatura_c": null,
@@ -14869,7 +14869,7 @@
       },
       {
         "paso_numero": 2,
-        "instruccion": "En la jarra de la thermomix echamos el perejil y el cilantro (muy secos, esto es importante) y lo trituramos velocidad turbo 3 segundos. Lo añadimos a la carne.",
+        "instruccion": "En la jarra de la Mambo echamos el perejil y el cilantro (muy secos, esto es importante) y lo trituramos velocidad turbo 3 segundos. Lo añadimos a la carne.",
         "accesorio": "Cuchillas",
         "velocidad": "Turbo",
         "temperatura_c": null,
@@ -19490,7 +19490,7 @@
       },
       {
         "paso_numero": 3,
-        "instruccion": "Mientras podemos comenzar con la salsa. Para ello hay que lavar el puerro trocearlo junto con la cebolla y añadir estas verduras a la jarra de la Thermomix. Agregar los 20 g de aceite y picar programando 5 segundos velocidad 5.",
+        "instruccion": "Mientras podemos comenzar con la salsa. Para ello hay que lavar el puerro trocearlo junto con la cebolla y añadir estas verduras a la jarra de la Mambo. Agregar los 20 g de aceite y picar programando 5 segundos velocidad 5.",
         "accesorio": "Cuchillas",
         "velocidad": 5,
         "temperatura_c": null,
@@ -21816,7 +21816,7 @@
       },
       {
         "paso_numero": 3,
-        "instruccion": "Rallar el queso en Thermomix, 20 segundos, turbo. Reservar en un plato.",
+        "instruccion": "Rallar el queso en la Mambo, 20 segundos, turbo. Reservar en un plato.",
         "accesorio": "Cuchillas",
         "velocidad": "Turbo",
         "temperatura_c": null,
@@ -21924,7 +21924,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "Ponemos en la jarra de la thermomix los 800 g de agua, con una cucharada de sal, y lo calentamos durante 8 minutos, 120 °C con la Vaporera de dos niveles, velocidad 1.",
+        "instruccion": "Ponemos en la jarra de la Mambo los 800 g de agua, con una cucharada de sal, y lo calentamos durante 8 minutos, 120 °C con la Vaporera de dos niveles, velocidad 1.",
         "accesorio": "Vaporera",
         "velocidad": 1,
         "temperatura_c": 120,
@@ -22771,7 +22771,7 @@
       },
       {
         "paso_numero": 2,
-        "instruccion": "Después vamos a cortar con un cuchillo el queso de cabra. No lo podemos meter en la thermomix porque es tan blandito que se nos haría una pasta. Lo cortamos en trozos pequeñitos.",
+        "instruccion": "Después vamos a cortar con un cuchillo el queso de cabra. No lo podemos meter en la Mambo porque es tan blandito que se nos haría una pasta. Lo cortamos en trozos pequeñitos.",
         "accesorio": "Ninguno",
         "velocidad": null,
         "temperatura_c": null,
@@ -23387,7 +23387,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "Lavamos muy bien los calabacines ya que usaremos su piel. Los partimos en rodajas de medio centímetro aproximadamente, le damos al botón de peso en Thermomix y los metemos en la jarra.",
+        "instruccion": "Lavamos muy bien los calabacines ya que usaremos su piel. Los partimos en rodajas de medio centímetro aproximadamente, le damos al botón de peso en la Mambo y los metemos en la jarra.",
         "accesorio": "Ninguno",
         "velocidad": null,
         "temperatura_c": null,
@@ -23834,7 +23834,7 @@
       },
       {
         "paso_numero": 3,
-        "instruccion": "En la jarra de la thermomix, echamos las hojas de perejil fresco y trituramos 5 segundos, velocidad 5. Sacamos el perejil de la jarra y lo reservamos ya que lo utilizaremos al final.",
+        "instruccion": "En la jarra de la Mambo, echamos las hojas de perejil fresco y trituramos 5 segundos, velocidad 5. Sacamos el perejil de la jarra y lo reservamos ya que lo utilizaremos al final.",
         "accesorio": "Cuchillas",
         "velocidad": 5,
         "temperatura_c": null,
@@ -24423,7 +24423,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "Lo primero que debemos hacer es preparar el aceite ya pesado y para ello, ponemos una jarra encima de la tapa de thermomix, pulsamos la función balanza y pesamos el aceite, lo retiramos y reservamos.",
+        "instruccion": "Lo primero que debemos hacer es preparar el aceite ya pesado y para ello, ponemos una jarra encima de la tapa de Mambo, pulsamos la función balanza y pesamos el aceite, lo retiramos y reservamos.",
         "accesorio": "Ninguno",
         "velocidad": null,
         "temperatura_c": null,
@@ -25221,7 +25221,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "Lo primero que tenemos que hacer es preparar nuestra Thermomix con el recipiente Vaporera de dos niveles, y encima ponemos los dos lomos de bacalao. En la jarra previamente hemos puesto los 1.000 g de agua, cerramos, ponemos el recipiente Vaporera de dos niveles. Programamos 15 minutos, 120 °C con la Vaporera de dos niveles, velocidad 2.",
+        "instruccion": "Lo primero que tenemos que hacer es preparar nuestra Mambo con el recipiente Vaporera de dos niveles, y encima ponemos los dos lomos de bacalao. En la jarra previamente hemos puesto los 1.000 g de agua, cerramos, ponemos el recipiente Vaporera de dos niveles. Programamos 15 minutos, 120 °C con la Vaporera de dos niveles, velocidad 2.",
         "accesorio": "Vaporera",
         "velocidad": 2,
         "temperatura_c": 120,
@@ -25304,7 +25304,7 @@
       },
       {
         "paso_numero": 6,
-        "instruccion": "Por último la salsa mayonesa al toque de naranja. Ponemos una jarra encima de la tapa de thermomix, pulsamos la función balanza y pesamos el aceite: 100 g de oliva y 100 g de girasol. Retiramos y reservamos.",
+        "instruccion": "Por último la salsa mayonesa al toque de naranja. Ponemos una jarra encima de la tapa de Mambo, pulsamos la función balanza y pesamos el aceite: 100 g de oliva y 100 g de girasol. Retiramos y reservamos.",
         "accesorio": "Ninguno",
         "velocidad": null,
         "temperatura_c": null,
@@ -26905,7 +26905,7 @@
     "id": "751f4d7e-b00a-41e3-adc3-fb90eeff14ab",
     "slug": "fondant-de-nubes",
     "titulo": "Fondant de nubes",
-    "descripcion": "Fondant de nubes: receta de postre para 8 personas con un tiempo total de 2885 min. Ingredientes principales: nubes blancas, azúcar glas (comprada, no hecha en Thermomix), agua. Los 8 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "descripcion": "Fondant de nubes: receta de postre para 8 personas con un tiempo total de 2885 min. Ingredientes principales: nubes blancas, azúcar glas (comprada, no hecha en la Mambo), agua. Los 8 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
     "imagen": "/images/own/fondant-de-nubes.jpg",
     "categoria": "postres",
     "tiempo_total_min": 2885,
@@ -26913,7 +26913,7 @@
     "dificultad": "Difícil",
     "ingredientes": [
       "250 g de nubes blancas",
-      "500 g de azúcar glas (comprada, no hecha en Thermomix)",
+      "500 g de azúcar glas (comprada, no hecha en la Mambo)",
       "2 cucharadas de agua",
       "Maicena",
       "Colorante alimentario"
@@ -28400,7 +28400,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "Lo primero que debemos hacer es pesar el aceite y para ello, ponemos una jarra encima de la tapa de la thermomix, pulsamos la función balanza y pesamos el aceite. Retiramos y reservamos.",
+        "instruccion": "Lo primero que debemos hacer es pesar el aceite y para ello, ponemos una jarra encima de la tapa de la Mambo, pulsamos la función balanza y pesamos el aceite. Retiramos y reservamos.",
         "accesorio": "Ninguno",
         "velocidad": null,
         "temperatura_c": null,
@@ -28414,7 +28414,7 @@
       },
       {
         "paso_numero": 2,
-        "instruccion": "Añadimos el huevo y mezclamos 10 segundos en velocidad 4. Con el cubilete de la Thermomix puesto en la tapadera, ponemos el selector velocidad en la posición 4 (sin programar ni tiempo ni temperatura) y vamos echando el aceite muy poco a poco sobre la tapa.",
+        "instruccion": "Añadimos el huevo y mezclamos 10 segundos en velocidad 4. Con el cubilete de la Mambo puesto en la tapadera, ponemos el selector velocidad en la posición 4 (sin programar ni tiempo ni temperatura) y vamos echando el aceite muy poco a poco sobre la tapa.",
         "accesorio": "Cuchillas",
         "velocidad": 4,
         "temperatura_c": null,
@@ -31266,7 +31266,7 @@
       },
       {
         "paso_numero": 5,
-        "instruccion": "Pelar y trocear en grande la cebolla. Picarla con Thermomix durante 3 segundos a velocidad 5.",
+        "instruccion": "Pelar y trocear en grande la cebolla. Picarla con la Mambo durante 3 segundos a velocidad 5.",
         "accesorio": "Cuchillas",
         "velocidad": 5,
         "temperatura_c": null,
@@ -31387,7 +31387,7 @@
       },
       {
         "paso_numero": 13,
-        "instruccion": "Llegados a este punto tenemos dos opciones; dejar la salsa tal cual está y que se vean los ingredientes o triturarla y darle ese punto tan profesional que Thermomix consigue con las cremas y las salsas. Si optáis por la segunda opción, retirar la hoja de laurel y unos cuantos piñones enteros, después programar 15 segundos a velocidad 5.",
+        "instruccion": "Llegados a este punto tenemos dos opciones; dejar la salsa tal cual está y que se vean los ingredientes o triturarla y darle ese punto tan profesional que Mambo consigue con las cremas y las salsas. Si optáis por la segunda opción, retirar la hoja de laurel y unos cuantos piñones enteros, después programar 15 segundos a velocidad 5.",
         "accesorio": "Cuchillas",
         "velocidad": 5,
         "temperatura_c": null,
@@ -31750,7 +31750,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "Pelar la cebolla, cortarla en 3 o 4 trozos grandes. Añadir el ajo pelado y picarlo todo con la Thermomix programando 4 segundos, velocidad 5. Bajar con la espátula los trocitos hacia las cuchillas.",
+        "instruccion": "Pelar la cebolla, cortarla en 3 o 4 trozos grandes. Añadir el ajo pelado y picarlo todo con la Mambo programando 4 segundos, velocidad 5. Bajar con la espátula los trocitos hacia las cuchillas.",
         "accesorio": "Cuchillas",
         "velocidad": 5,
         "temperatura_c": null,
@@ -32171,7 +32171,7 @@
       },
       {
         "paso_numero": 10,
-        "instruccion": "Empezamos pulverizando el azúcar para hacerla glass (subiendo la velocidad de forma progresiva 5 y 10 (ajústala a mano: la Mambo no tiene velocidad progresiva) durante 30 segundos). Ahora enfriamos la jarra picando unos cubitos de hielo que luego tiraremos (para montar la nata tanto la jarra como nuestra nata tienen que estar muy fríos). Ponemos la Mariposa en las cuchillas. Agitamos bien el envase de nata y echamos su contenido en la jarra. Añadimos también una cucharada de queso Philadelphia que dará más consistencia a nuestra nata. Ponemos a funcionar la Thermomix en velocidad 4, sin programar tiempo. Cuando esté lista paramos la máquina y añadimos a la nata montada el azúcar glass. Integramos azúcar y nata ayudándonos con la espátula y con movimientos envolventes. Reservamos en la nevera.",
+        "instruccion": "Empezamos pulverizando el azúcar para hacerla glass (subiendo la velocidad de forma progresiva 5 y 10 (ajústala a mano: la Mambo no tiene velocidad progresiva) durante 30 segundos). Ahora enfriamos la jarra picando unos cubitos de hielo que luego tiraremos (para montar la nata tanto la jarra como nuestra nata tienen que estar muy fríos). Ponemos la Mariposa en las cuchillas. Agitamos bien el envase de nata y echamos su contenido en la jarra. Añadimos también una cucharada de queso Philadelphia que dará más consistencia a nuestra nata. Ponemos a funcionar la Mambo en velocidad 4, sin programar tiempo. Cuando esté lista paramos la máquina y añadimos a la nata montada el azúcar glass. Integramos azúcar y nata ayudándonos con la espátula y con movimientos envolventes. Reservamos en la nevera.",
         "accesorio": "Mariposa",
         "velocidad": 10,
         "temperatura_c": null,
@@ -33772,7 +33772,7 @@
       },
       {
         "paso_numero": 8,
-        "instruccion": "Colocamos el cestillo dentro de la jarra, y volvemos pasar nuestro té a la jarra de la thermomix (sin lavar aún) a través del cestillo a modo de colador. Ya lo tenemos listo. Ahora sólo queda que paséis el té al bote de antes o donde queráis conservarlo.",
+        "instruccion": "Colocamos el cestillo dentro de la jarra, y volvemos pasar nuestro té a la jarra de la Mambo (sin lavar aún) a través del cestillo a modo de colador. Ya lo tenemos listo. Ahora sólo queda que paséis el té al bote de antes o donde queráis conservarlo.",
         "accesorio": "Cestillo de hervir",
         "velocidad": null,
         "temperatura_c": null,
@@ -34574,7 +34574,7 @@
       },
       {
         "paso_numero": 3,
-        "instruccion": "Ponemos en la jarra de Thermomix el agua, la mantequilla, el azúcar (no el que acabamos de hacer glass sino que que indica en los ingredientes de la masa), la levadura y los huevos. Programamos 10 segundos, velocidad 6.",
+        "instruccion": "Ponemos en la jarra de Mambo el agua, la mantequilla, el azúcar (no el que acabamos de hacer glass sino que que indica en los ingredientes de la masa), la levadura y los huevos. Programamos 10 segundos, velocidad 6.",
         "accesorio": "Cuchillas",
         "velocidad": 6,
         "temperatura_c": null,
@@ -35220,7 +35220,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "El paso de cocer la pasta puede se el primero o el último, como prefiráis. Se trata de añadirla después, cuando la sopa esté fría y vayamos a consumirla. Os dejo aquí el link de como cocer pasta en Thermomix.",
+        "instruccion": "El paso de cocer la pasta puede se el primero o el último, como prefiráis. Se trata de añadirla después, cuando la sopa esté fría y vayamos a consumirla. Os dejo aquí el link de como cocer pasta en la Mambo.",
         "accesorio": "Ninguno",
         "velocidad": null,
         "temperatura_c": null,
@@ -35903,7 +35903,7 @@
       },
       {
         "paso_numero": 10,
-        "instruccion": "Metemos en la jarra de Thermomix unos cubitos de hielo y los picamos para enfriar la jarra. Los tiramos.",
+        "instruccion": "Metemos en la jarra de Mambo unos cubitos de hielo y los picamos para enfriar la jarra. Los tiramos.",
         "accesorio": "Cuchillas",
         "velocidad": null,
         "temperatura_c": null,
@@ -36416,7 +36416,7 @@
       },
       {
         "paso_numero": 2,
-        "instruccion": "Pesamos el aceite y la leche y reservamos. Lo pesamos utilizando la función de peso de la Thermomix, echándolo a un recipiente colocado sobre la tapa.",
+        "instruccion": "Pesamos el aceite y la leche y reservamos. Lo pesamos utilizando la función de peso de la Mambo, echándolo a un recipiente colocado sobre la tapa.",
         "accesorio": "Ninguno",
         "velocidad": null,
         "temperatura_c": null,
@@ -37118,7 +37118,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "En la jarra de la Thermomix, echamos el aceite y programamos 3 minutos, 120 °C con la Vaporera de dos niveles, velocidad 1.",
+        "instruccion": "En la jarra de la Mambo, echamos el aceite y programamos 3 minutos, 120 °C con la Vaporera de dos niveles, velocidad 1.",
         "accesorio": "Vaporera",
         "velocidad": 1,
         "temperatura_c": 120,
@@ -38161,7 +38161,7 @@
       },
       {
         "paso_numero": 2,
-        "instruccion": "Pesamos el aceite y la leche y reservamos. Lo pesamos utilizando la función de peso de la Thermomix, echándolo a un recipiente colocado sobre la tapa.",
+        "instruccion": "Pesamos el aceite y la leche y reservamos. Lo pesamos utilizando la función de peso de la Mambo, echándolo a un recipiente colocado sobre la tapa.",
         "accesorio": "Ninguno",
         "velocidad": null,
         "temperatura_c": null,
@@ -40534,7 +40534,7 @@
       },
       {
         "paso_numero": 4,
-        "instruccion": "Ayudándonos con la espátula echamos en el molde la mitad de la masa que acabamos de hacer. Ojo, sólo la mitad porque se trata de hacer dos bizcochos, uno para la base y otro para la cobertura de la tarta. La otra mitad la reservamos en un bol y así podemos utilizar la Thermomix para seguir haciendo la tarta.",
+        "instruccion": "Ayudándonos con la espátula echamos en el molde la mitad de la masa que acabamos de hacer. Ojo, sólo la mitad porque se trata de hacer dos bizcochos, uno para la base y otro para la cobertura de la tarta. La otra mitad la reservamos en un bol y así podemos utilizar la Mambo para seguir haciendo la tarta.",
         "accesorio": "Ninguno",
         "velocidad": null,
         "temperatura_c": null,
@@ -40882,7 +40882,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "Colocamos una jarra o recipiente con capacidad superior a 300 ml sobre la tapa de la Thermomix, pulsamos la función “balanza” y pesamos el aceite. Reservamos.",
+        "instruccion": "Colocamos una jarra o recipiente con capacidad superior a 300 ml sobre la tapa de la Mambo, pulsamos la función “balanza” y pesamos el aceite. Reservamos.",
         "accesorio": "Ninguno",
         "velocidad": null,
         "temperatura_c": null,
@@ -40910,7 +40910,7 @@
       },
       {
         "paso_numero": 3,
-        "instruccion": "Con el cubilete puesto en la tapa, programamos a velocidad 4, sin tiempo y vertemos poco a poco el aceite sobre la tapa de la Thermomix. Seguimos hasta que hayamos echado todo el aceite.",
+        "instruccion": "Con el cubilete puesto en la tapa, programamos a velocidad 4, sin tiempo y vertemos poco a poco el aceite sobre la tapa de la Mambo. Seguimos hasta que hayamos echado todo el aceite.",
         "accesorio": "Cuchillas",
         "velocidad": 4,
         "temperatura_c": null,
@@ -42499,7 +42499,7 @@
       },
       {
         "paso_numero": 13,
-        "instruccion": "Precalienta el horno a 180 °C, con calor arriba y abajo. Pon agua en la bandeja de horno, coloca el molde o los moldes sobre la misma, y necesitará entre 25 y 40 minutos, según la opción de molde elegida. En cualquier caso, comprueba si está ya cuajado con la misma técnica indicada para el microondas porque cada horno es un mundo (por eso, me gusta tanto la thermomix, sus parámetros son iguales para todos, ¿verdad?).",
+        "instruccion": "Precalienta el horno a 180 °C, con calor arriba y abajo. Pon agua en la bandeja de horno, coloca el molde o los moldes sobre la misma, y necesitará entre 25 y 40 minutos, según la opción de molde elegida. En cualquier caso, comprueba si está ya cuajado con la misma técnica indicada para el microondas porque cada horno es un mundo (por eso, me gusta tanto la Mambo, sus parámetros son iguales para todos, ¿verdad?).",
         "accesorio": "Ninguno",
         "velocidad": null,
         "temperatura_c": null,
@@ -43164,7 +43164,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "Poner en la jarra de la Thermomix el vino, el agua y la piel de limón. Calentar durante 5 minutos, 100 °C y velocidad 1.",
+        "instruccion": "Poner en la jarra de la Mambo el vino, el agua y la piel de limón. Calentar durante 5 minutos, 100 °C y velocidad 1.",
         "accesorio": "Cuchillas",
         "velocidad": 1,
         "temperatura_c": 100,
@@ -43668,7 +43668,7 @@
       },
       {
         "paso_numero": 2,
-        "instruccion": "En una sartén ponemos los 50 gr de aceite de oliva (que habremos pesado en nuestra thermomix) y doramos a fuego medio-alto por ambas caras. Se trata sólo de que la pieza se selle, así que no debemos tenerlos más de 3-4 minutos por cada lado. Estará dorado por fuera y crudo por dentro.",
+        "instruccion": "En una sartén ponemos los 50 gr de aceite de oliva (que habremos pesado en nuestra Mambo) y doramos a fuego medio-alto por ambas caras. Se trata sólo de que la pieza se selle, así que no debemos tenerlos más de 3-4 minutos por cada lado. Estará dorado por fuera y crudo por dentro.",
         "accesorio": "Ninguno",
         "velocidad": null,
         "temperatura_c": null,
@@ -43682,7 +43682,7 @@
       },
       {
         "paso_numero": 3,
-        "instruccion": "Cuando ya esté dorado, sacamos el ossobuco a un plato y echamos el aceite donde lo hemos frito a la jarra de la thermomix (así tendrá todo el jugo y el sabor de la carne).",
+        "instruccion": "Cuando ya esté dorado, sacamos el ossobuco a un plato y echamos el aceite donde lo hemos frito a la jarra de la Mambo (así tendrá todo el jugo y el sabor de la carne).",
         "accesorio": "Ninguno",
         "velocidad": null,
         "temperatura_c": null,
@@ -43872,7 +43872,7 @@
       },
       {
         "paso_numero": 2,
-        "instruccion": "No os recomiendo que pongáis más velocidad porque como lleva el palo de canela la Thermomix se pondría a dar saltos.",
+        "instruccion": "No os recomiendo que pongáis más velocidad porque como lleva el palo de canela la Mambo se pondría a dar saltos.",
         "accesorio": "Ninguno",
         "velocidad": null,
         "temperatura_c": null,
@@ -44254,7 +44254,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "Echamos en la jarra de la thermomix la cebolla en cuartos, los ajos, la sal, la pimienta y las hojas de perejil. Programamos 10 segundos, subiendo la velocidad de forma progresiva 5 y 8 (ajústala a mano: la Mambo no tiene velocidad progresiva). Debe estar bien picado, si no, repetimos la operación unos segundos.",
+        "instruccion": "Echamos en la jarra de la Mambo la cebolla en cuartos, los ajos, la sal, la pimienta y las hojas de perejil. Programamos 10 segundos, subiendo la velocidad de forma progresiva 5 y 8 (ajústala a mano: la Mambo no tiene velocidad progresiva). Debe estar bien picado, si no, repetimos la operación unos segundos.",
         "accesorio": "Cuchillas",
         "velocidad": 8,
         "temperatura_c": null,
@@ -44735,7 +44735,7 @@
       },
       {
         "paso_numero": 11,
-        "instruccion": "Ponemos la Mariposa en las cuchillas y la nata en la jarra -si añadimos 1 cucharada de queso Philadelphia nuestra nata será aún más consistente-. Ponemos a funcionar la Thermomix en velocidad 4 sin programar tiempo. Cuando esté lista paramos la máquina y añadimos el azúcar glass. Integramos el azúcar con la nata ayudándonos con la espátula, con movimientos envolventes.",
+        "instruccion": "Ponemos la Mariposa en las cuchillas y la nata en la jarra -si añadimos 1 cucharada de queso Philadelphia nuestra nata será aún más consistente-. Ponemos a funcionar la Mambo en velocidad 4 sin programar tiempo. Cuando esté lista paramos la máquina y añadimos el azúcar glass. Integramos el azúcar con la nata ayudándonos con la espátula, con movimientos envolventes.",
         "accesorio": "Mariposa",
         "velocidad": 4,
         "temperatura_c": null,
@@ -44936,7 +44936,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "En primer lugar, picamos la cebolleta en la Thermomix programando 10 segundos, velocidad 5. Retiramos y reservamos.",
+        "instruccion": "En primer lugar, picamos la cebolleta en la Mambo programando 10 segundos, velocidad 5. Retiramos y reservamos.",
         "accesorio": "Cuchillas",
         "velocidad": 5,
         "temperatura_c": null,
@@ -44981,7 +44981,7 @@
       },
       {
         "paso_numero": 4,
-        "instruccion": "Pelamos los huevos y los partimos por la mitad a lo largo. Separamos las yemas, poniéndolas en la jarra de la thermomix y rallamos 2 segundos, velocidad 3.",
+        "instruccion": "Pelamos los huevos y los partimos por la mitad a lo largo. Separamos las yemas, poniéndolas en la jarra de la Mambo y rallamos 2 segundos, velocidad 3.",
         "accesorio": "Cuchillas",
         "velocidad": 3,
         "temperatura_c": null,
@@ -45309,7 +45309,7 @@
       },
       {
         "paso_numero": 2,
-        "instruccion": "Si no tenemos azúcar glas podemos comenzar la receta haciéndolo en la Thermomix. Para ello ponemos en la jarra seco 120 g de azúcar y trituramos unos segundos en subiendo la velocidad de forma progresiva 7 y 10 (ajústala a mano: la Mambo no tiene velocidad progresiva).",
+        "instruccion": "Si no tenemos azúcar glas podemos comenzar la receta haciéndolo en la Mambo. Para ello ponemos en la jarra seco 120 g de azúcar y trituramos unos segundos en subiendo la velocidad de forma progresiva 7 y 10 (ajústala a mano: la Mambo no tiene velocidad progresiva).",
         "accesorio": "Cuchillas",
         "velocidad": 10,
         "temperatura_c": null,
@@ -45330,7 +45330,7 @@
       },
       {
         "paso_numero": 3,
-        "instruccion": "Ponemos todos los ingredientes de la masa en la jarra y programamos 20 segundos, velocidad 6. Sacamos un poco más de la mitad de la masa de la jarra. A la mitad que hemos dejado en la jarra de la Thermomix es a la que vamos a añadir el cacao. Echamos entonces en la jarra 25 g de cacao puro en polvo y volveos a mezclar unos segundos en velocidad 6.",
+        "instruccion": "Ponemos todos los ingredientes de la masa en la jarra y programamos 20 segundos, velocidad 6. Sacamos un poco más de la mitad de la masa de la jarra. A la mitad que hemos dejado en la jarra de la Mambo es a la que vamos a añadir el cacao. Echamos entonces en la jarra 25 g de cacao puro en polvo y volveos a mezclar unos segundos en velocidad 6.",
         "accesorio": "Cuchillas",
         "velocidad": 6,
         "temperatura_c": null,
@@ -45386,7 +45386,7 @@
       },
       {
         "paso_numero": 7,
-        "instruccion": "Ahora trabajaremos la otra masa. Separamos y reservamos una parte para lo que serán los rabitos. El resto lo vamos a utilizar para hacer la parte visible de las calabazas. Si tenéis colorante/s y os apetece, podéis teñirla de naranja. Ahora cogemos bolitas (como hicimos antes con la de choco) colocamos cada bolita sobre el círculo de chocolate y aplastamos suavemente. Luego cortamos con el cubilete de la Thermomix, así quedará perfectamente integrado y todas nuestras calabazas tendrán el mismo tamaño.",
+        "instruccion": "Ahora trabajaremos la otra masa. Separamos y reservamos una parte para lo que serán los rabitos. El resto lo vamos a utilizar para hacer la parte visible de las calabazas. Si tenéis colorante/s y os apetece, podéis teñirla de naranja. Ahora cogemos bolitas (como hicimos antes con la de choco) colocamos cada bolita sobre el círculo de chocolate y aplastamos suavemente. Luego cortamos con el cubilete de la Mambo, así quedará perfectamente integrado y todas nuestras calabazas tendrán el mismo tamaño.",
         "accesorio": "Ninguno",
         "velocidad": null,
         "temperatura_c": null,
@@ -45911,7 +45911,7 @@
       },
       {
         "paso_numero": 5,
-        "instruccion": "Poner en la jarra de la Thermomix la leche y las nubes. Derretirlas programando 2 minutos, 60 °C y velocidad 3. Bajar la jarra de la máquina y dejar enfriar completamente.",
+        "instruccion": "Poner en la jarra de la Mambo la leche y las nubes. Derretirlas programando 2 minutos, 60 °C y velocidad 3. Bajar la jarra de la máquina y dejar enfriar completamente.",
         "accesorio": "Cuchillas",
         "velocidad": 3,
         "temperatura_c": 60,
@@ -46660,7 +46660,7 @@
       },
       {
         "paso_numero": 6,
-        "instruccion": "Ponemos el cestillo de la Thermomix sobre otro bol y echamos en él los frutos rojos con el fin de colarlos aprovechando el líquido de hayan soltado.",
+        "instruccion": "Ponemos el cestillo de la Mambo sobre otro bol y echamos en él los frutos rojos con el fin de colarlos aprovechando el líquido de hayan soltado.",
         "accesorio": "Cestillo de hervir",
         "velocidad": null,
         "temperatura_c": null,
@@ -46704,7 +46704,7 @@
       },
       {
         "paso_numero": 9,
-        "instruccion": "Ponemos los frutos rojos escurridos en el bol donde antes teníamos el líquido. Ahora añadimos el líquido que tenemos en la jarra de la Thermomix a los frutos rojos, es decir, echamos el líquido en el bol.",
+        "instruccion": "Ponemos los frutos rojos escurridos en el bol donde antes teníamos el líquido. Ahora añadimos el líquido que tenemos en la jarra de la Mambo a los frutos rojos, es decir, echamos el líquido en el bol.",
         "accesorio": "Ninguno",
         "velocidad": null,
         "temperatura_c": null,
@@ -46917,7 +46917,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "En primer lugar, vamos a preparar el relleno del sándwich. Dejamos escurriendo el aceite mientras echamos en nuestra thermomix el pimiento y la cebolleta. Programamos 4 segundos, velocidad 4. Retiramos a un bol.",
+        "instruccion": "En primer lugar, vamos a preparar el relleno del sándwich. Dejamos escurriendo el aceite mientras echamos en nuestra Mambo el pimiento y la cebolleta. Programamos 4 segundos, velocidad 4. Retiramos a un bol.",
         "accesorio": "Cuchillas",
         "velocidad": 4,
         "temperatura_c": null,
@@ -47761,7 +47761,7 @@
       },
       {
         "paso_numero": 10,
-        "instruccion": "Mientras en un cuenco batir la yema de huevo y mezclarla con la nata. Agregar la mezcla a la jarra de la Thermomix y programar 3 minutos, 90 °C, velocidad 1.",
+        "instruccion": "Mientras en un cuenco batir la yema de huevo y mezclarla con la nata. Agregar la mezcla a la jarra de la Mambo y programar 3 minutos, 90 °C, velocidad 1.",
         "accesorio": "Cuchillas",
         "velocidad": 1,
         "temperatura_c": 90,
@@ -49382,7 +49382,7 @@
       },
       {
         "paso_numero": 5,
-        "instruccion": "Ahora hacemos la salsa. Ponemos todos los ingredientes de la salsa en la jarra y programamos 20 segundos, velocidad 5. Si tenéis una báscula más precisa que la de la Thermomix, en este punto conviene que la utilicéis ya que son cantidades muy pequeñas.",
+        "instruccion": "Ahora hacemos la salsa. Ponemos todos los ingredientes de la salsa en la jarra y programamos 20 segundos, velocidad 5. Si tenéis una báscula más precisa que la de la Mambo, en este punto conviene que la utilicéis ya que son cantidades muy pequeñas.",
         "accesorio": "Cuchillas",
         "velocidad": 5,
         "temperatura_c": null,
@@ -50092,7 +50092,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "Ponemos en la jarra de la thermomix la cebolleta y trituramos 4 segundos, velocidad 4.",
+        "instruccion": "Ponemos en la jarra de la Mambo la cebolleta y trituramos 4 segundos, velocidad 4.",
         "accesorio": "Cuchillas",
         "velocidad": 4,
         "temperatura_c": null,
@@ -50350,8 +50350,8 @@
   {
     "id": "4c3cbb7d-028f-43f3-a9f9-6c4faefff8a9",
     "slug": "lubina-con-patatas-en-thermomix",
-    "titulo": "Lubina con patatas en Thermomix",
-    "descripcion": "Lubina con patatas en Thermomix: receta de pescado para 4 personas con un tiempo total de 10 min. Ingredientes principales: ajo, 2 o 3 ramilletes de perejil, ubinas de unos 300 g cada una (o una grande que quepa en la bandeja del Varoma). Enteras pero limpias de escamas y tripas. Los 7 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "titulo": "Lubina con patatas en la Mambo",
+    "descripcion": "Lubina con patatas en la Mambo: receta de pescado para 4 personas con un tiempo total de 10 min. Ingredientes principales: ajo, 2 o 3 ramilletes de perejil, ubinas de unos 300 g cada una (o una grande que quepa en la bandeja del Varoma). Enteras pero limpias de escamas y tripas. Los 7 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
     "imagen": "/images/own/lubina-con-patatas-en-thermomix.jpg",
     "categoria": "pescados",
     "tiempo_total_min": 10,
@@ -50415,7 +50415,7 @@
       },
       {
         "paso_numero": 4,
-        "instruccion": "En la jarra de la Thermomix ponemos el agua, 30 g de aceite, la otra mitad de ajo y perejil que habíamos triturado, los tomatitos, sal y pimienta.",
+        "instruccion": "En la jarra de la Mambo ponemos el agua, 30 g de aceite, la otra mitad de ajo y perejil que habíamos triturado, los tomatitos, sal y pimienta.",
         "accesorio": "Cuchillas",
         "velocidad": null,
         "temperatura_c": null,
@@ -51078,7 +51078,7 @@
       },
       {
         "paso_numero": 7,
-        "instruccion": "Mientras vamos cociendo la pasta en una cacerola con abundante agua salada. La cocción de la pasta también la podéis hacer en vuestra Thermomix (os dejo el enlace para que veáis cómo hacerlo). En esta receta yo la he cocido aparte para poder servirlo todo en caliente.",
+        "instruccion": "Mientras vamos cociendo la pasta en una cacerola con abundante agua salada. La cocción de la pasta también la podéis hacer en vuestra Mambo (os dejo el enlace para que veáis cómo hacerlo). En esta receta yo la he cocido aparte para poder servirlo todo en caliente.",
         "accesorio": "Ninguno",
         "velocidad": null,
         "temperatura_c": null,
@@ -51684,7 +51684,7 @@
       },
       {
         "paso_numero": 5,
-        "instruccion": "Programamos 8 minutos, jarra cerrado, Cuchara MamboMix, velocidad 3. Ojo, cuidado con la Thermomix que se puede mover.",
+        "instruccion": "Programamos 8 minutos, jarra cerrado, Cuchara MamboMix, velocidad 3. Ojo, cuidado con la Mambo que se puede mover.",
         "accesorio": "Cuchara MamboMix",
         "velocidad": 3,
         "temperatura_c": null,
@@ -52607,7 +52607,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "Echamos en la jarra de la thermomix los cacahuetes y trituramos 4 segundos, velocidad 4 (deben quedar picados, pero no hechos polvo). Sacamos de la jarra y reservamos.",
+        "instruccion": "Echamos en la jarra de la Mambo los cacahuetes y trituramos 4 segundos, velocidad 4 (deben quedar picados, pero no hechos polvo). Sacamos de la jarra y reservamos.",
         "accesorio": "Cuchillas",
         "velocidad": 4,
         "temperatura_c": null,
@@ -52952,7 +52952,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "Ponemos la levadura y el agua en la Thermomix y mezclamos programando 15 segundos, velocidad 2. Añadimos la harina, las yemas y el azúcar. Mezclamos durante 20 segundos, velocidad 3. acabado este tiempo programamos 3 minutos, Cuchara MamboMix, velocidad 3.",
+        "instruccion": "Ponemos la levadura y el agua en la Mambo y mezclamos programando 15 segundos, velocidad 2. Añadimos la harina, las yemas y el azúcar. Mezclamos durante 20 segundos, velocidad 3. acabado este tiempo programamos 3 minutos, Cuchara MamboMix, velocidad 3.",
         "accesorio": "Cuchara MamboMix",
         "velocidad": 3,
         "temperatura_c": null,
@@ -55757,7 +55757,7 @@
       },
       {
         "paso_numero": 4,
-        "instruccion": "Cocemos la pasta, utilizando la Thermomix o en una cacerola, como prefiráis, siguiendo las instrucciones del fabricante. La escurrimos y la ponemos bajo el grifo de agua fría. Escurrimos bien. Si uitilizamos tagliolini y son muy largos podemos cortarlos por la mitad.",
+        "instruccion": "Cocemos la pasta, utilizando la Mambo o en una cacerola, como prefiráis, siguiendo las instrucciones del fabricante. La escurrimos y la ponemos bajo el grifo de agua fría. Escurrimos bien. Si uitilizamos tagliolini y son muy largos podemos cortarlos por la mitad.",
         "accesorio": "Ninguno",
         "velocidad": null,
         "temperatura_c": null,
@@ -56261,7 +56261,7 @@
       },
       {
         "paso_numero": 2,
-        "instruccion": "Picamos el pimiento a mano (a mí me gusta hacerlo a mano porque en la thermomix suelta un poco de líquido) en taquitos pequeñitos añadimos a las gambas que teníamos reservadas en el bol.",
+        "instruccion": "Picamos el pimiento a mano (a mí me gusta hacerlo a mano porque en la Mambo suelta un poco de líquido) en taquitos pequeñitos añadimos a las gambas que teníamos reservadas en el bol.",
         "accesorio": "Cuchillas",
         "velocidad": null,
         "temperatura_c": null,
@@ -56463,8 +56463,8 @@
   {
     "id": "b650e5d9-ae90-4eb8-bcb3-e56b59a0a87d",
     "slug": "yogur-de-limon-con-thermomix-y-yogurtera",
-    "titulo": "Yogur de limón con Thermomix y yogurtera",
-    "descripcion": "Yogur de limón con Thermomix y yogurtera: receta de sopa o crema para 7 personas con un tiempo total de 485 min. Ingredientes principales: leche entera (no fresca), azúcar, nata de cocina. Los 4 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "titulo": "Yogur de limón con la Mambo y yogurtera",
+    "descripcion": "Yogur de limón con la Mambo y yogurtera: receta de sopa o crema para 7 personas con un tiempo total de 485 min. Ingredientes principales: leche entera (no fresca), azúcar, nata de cocina. Los 4 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
     "imagen": "/images/own/yogur-de-limon-con-thermomix-y-yogurtera.jpg",
     "categoria": "sopas-y-cremas",
     "tiempo_total_min": 485,
@@ -58246,7 +58246,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "En primer lugar, hacemos los yogures naturales. Para ello, ponemos en la Thermomix el litro de leche y el yogur natural. Programamos 3 minutos, 37 °C, velocidad 2.",
+        "instruccion": "En primer lugar, hacemos los yogures naturales. Para ello, ponemos en la Mambo el litro de leche y el yogur natural. Programamos 3 minutos, 37 °C, velocidad 2.",
         "accesorio": "Cuchillas",
         "velocidad": 2,
         "temperatura_c": 37,
@@ -58290,7 +58290,7 @@
       },
       {
         "paso_numero": 4,
-        "instruccion": "Ahora vamos a convertir estos yogures naturales en yogures griegos. Cogemos el cestillo y lo cubrimos con filtros de café abiertos (yo utilizo 2 y medio: 2 abiertos para cubrir los laterales y la mitad de uno para el centro). Nuestro cestillo, así preparado, hará de colador, como veis en la foto. Por supuesto, si la tenéis, podéis sustituir los filtros por una estameña. Es importante colocar debajo del cestillo un bol o cualquier utensilio que tengáis en vuestra cocina que permita recoger el suero que irá cayendo y que, a la vez, mantenga el cestillo elevado, evitando el contacto de nuestro colador con el líquido. Yo utilizo una flanera. Podéis utilizar la jarra de la Thermomix pero tendréis que estar 4 horas sin utilizarla… Ahora volcamos en el cestillo los yogures que hemos preparado antes.",
+        "instruccion": "Ahora vamos a convertir estos yogures naturales en yogures griegos. Cogemos el cestillo y lo cubrimos con filtros de café abiertos (yo utilizo 2 y medio: 2 abiertos para cubrir los laterales y la mitad de uno para el centro). Nuestro cestillo, así preparado, hará de colador, como veis en la foto. Por supuesto, si la tenéis, podéis sustituir los filtros por una estameña. Es importante colocar debajo del cestillo un bol o cualquier utensilio que tengáis en vuestra cocina que permita recoger el suero que irá cayendo y que, a la vez, mantenga el cestillo elevado, evitando el contacto de nuestro colador con el líquido. Yo utilizo una flanera. Podéis utilizar la jarra de la Mambo pero tendréis que estar 4 horas sin utilizarla… Ahora volcamos en el cestillo los yogures que hemos preparado antes.",
         "accesorio": "Cestillo de hervir",
         "velocidad": null,
         "temperatura_c": null,
@@ -58451,7 +58451,7 @@
       },
       {
         "paso_numero": 6,
-        "instruccion": "Programar velocidad 4, sin tiempo, con el cubilete boca arriba e ir dejando caer el aceite poco a poco, lentamente, sobre la tapa de la Thermomix. El aceite irá cayendo hasta el abertura de la tapa y se colará entre las ranuras que deja el cubilete. De esta forma, haremos una emulsión con el aceite y la salsa. Cuando acabemos de verter el aceite, dejamos unos 5 segundos más la máquina en funcionamiento y la paramos.",
+        "instruccion": "Programar velocidad 4, sin tiempo, con el cubilete boca arriba e ir dejando caer el aceite poco a poco, lentamente, sobre la tapa de la Mambo. El aceite irá cayendo hasta el abertura de la tapa y se colará entre las ranuras que deja el cubilete. De esta forma, haremos una emulsión con el aceite y la salsa. Cuando acabemos de verter el aceite, dejamos unos 5 segundos más la máquina en funcionamiento y la paramos.",
         "accesorio": "Cuchillas",
         "velocidad": 4,
         "temperatura_c": null,
@@ -59268,7 +59268,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "Ponemos todos los ingredientes en la jarra de la thermomix, excepto la leche.",
+        "instruccion": "Ponemos todos los ingredientes en la jarra de la Mambo, excepto la leche.",
         "accesorio": "Ninguno",
         "velocidad": null,
         "temperatura_c": null,
@@ -60070,7 +60070,7 @@
       },
       {
         "paso_numero": 2,
-        "instruccion": "Ahora empezamos a trabajar con nuestra Thermomix. Ponemos en la jarra 30 g de mantequilla (ojo, es la mitad de lo que os ponía en los ingredientes porque el resto lo pondremos al final) y el puerro. Trituramos unos segundos en velocidad 4 y programamos 3 minutos, 100 °C, velocidad 2.",
+        "instruccion": "Ahora empezamos a trabajar con nuestra Mambo. Ponemos en la jarra 30 g de mantequilla (ojo, es la mitad de lo que os ponía en los ingredientes porque el resto lo pondremos al final) y el puerro. Trituramos unos segundos en velocidad 4 y programamos 3 minutos, 100 °C, velocidad 2.",
         "accesorio": "Cuchillas",
         "velocidad": 4,
         "temperatura_c": 100,
@@ -60244,7 +60244,7 @@
       },
       {
         "paso_numero": 5,
-        "instruccion": "Cuando finalice la Thermomix el paso anterior, colocamos la Vaporera de dos niveles en su sitio y programamos 6 minutos, 120 °C con la Vaporera de dos niveles, velocidad 1.",
+        "instruccion": "Cuando finalice la Mambo el paso anterior, colocamos la Vaporera de dos niveles en su sitio y programamos 6 minutos, 120 °C con la Vaporera de dos niveles, velocidad 1.",
         "accesorio": "Vaporera",
         "velocidad": 1,
         "temperatura_c": 120,
@@ -60333,7 +60333,7 @@
       },
       {
         "paso_numero": 11,
-        "instruccion": "Finalizado el tiempo de la thermomix, añadimos la gelatina y el zumo de medio limón y batimos durante 1 minuto, subiendo la velocidad de forma progresiva hasta 5 (ajústala a mano: la Mambo no tiene velocidad progresiva)/10.",
+        "instruccion": "Finalizado el tiempo de la Mambo, añadimos la gelatina y el zumo de medio limón y batimos durante 1 minuto, subiendo la velocidad de forma progresiva hasta 5 (ajústala a mano: la Mambo no tiene velocidad progresiva)/10.",
         "accesorio": "Cuchillas",
         "velocidad": 5,
         "temperatura_c": null,
@@ -60853,7 +60853,7 @@
       },
       {
         "paso_numero": 13,
-        "instruccion": "Empezamos pulverizando el azúcar para hacerla glas (subiendo la velocidad de forma progresiva 5 y 10 (ajústala a mano: la Mambo no tiene velocidad progresiva) durante 30 segundos). Ahora lavamos la jarra y lo enfriamos la jarra picando unos cubitos de hielo que luego tiraremos (para montar la nata tanto la jarra como nuestra nata tienen que estar muy fríos). Como vamos a montar 1 litro de nata no hace falta que pongamos la Mariposa en las cuchillas. Agitamos bien el envase de nata y echamos su contenido en la jarra. Añadimos también una cucharada de queso Philadelphia que dará más consistencia a nuestra nata. Ponemos a funcionar la Thermomix en velocidad 5, sin programar tiempo. Cuando esté lista paramos la máquina y añadimos a la nata montada el azúcar glass. Integramos azúcar y nata ayudándonos con la espátula y con movimientos envolventes. Reservamos en la nevera teniendo en cuenta que la mitad la utilizaremos para el relleno y la otra mitad para la decoración exterior.",
+        "instruccion": "Empezamos pulverizando el azúcar para hacerla glas (subiendo la velocidad de forma progresiva 5 y 10 (ajústala a mano: la Mambo no tiene velocidad progresiva) durante 30 segundos). Ahora lavamos la jarra y lo enfriamos la jarra picando unos cubitos de hielo que luego tiraremos (para montar la nata tanto la jarra como nuestra nata tienen que estar muy fríos). Como vamos a montar 1 litro de nata no hace falta que pongamos la Mariposa en las cuchillas. Agitamos bien el envase de nata y echamos su contenido en la jarra. Añadimos también una cucharada de queso Philadelphia que dará más consistencia a nuestra nata. Ponemos a funcionar la Mambo en velocidad 5, sin programar tiempo. Cuando esté lista paramos la máquina y añadimos a la nata montada el azúcar glass. Integramos azúcar y nata ayudándonos con la espátula y con movimientos envolventes. Reservamos en la nevera teniendo en cuenta que la mitad la utilizaremos para el relleno y la otra mitad para la decoración exterior.",
         "accesorio": "Mariposa",
         "velocidad": 10,
         "temperatura_c": null,
@@ -62634,7 +62634,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "Pelamos la manzana y la cortamos en trocitos (no os compliquéis mucho que luego quedará triturada con la Thermomix). La ponemos en un bol con el zumo de limón y 10 g de azúcar.",
+        "instruccion": "Pelamos la manzana y la cortamos en trocitos (no os compliquéis mucho que luego quedará triturada con la Mambo). La ponemos en un bol con el zumo de limón y 10 g de azúcar.",
         "accesorio": "Cuchillas",
         "velocidad": null,
         "temperatura_c": null,
@@ -63058,7 +63058,7 @@
       },
       {
         "paso_numero": 2,
-        "instruccion": "Limpiamos los puerros y costamos en trozos grandes. Los introducimos en la jarra de la thermomix y programamos 3 segundos, velocidad 4.",
+        "instruccion": "Limpiamos los puerros y costamos en trozos grandes. Los introducimos en la jarra de la Mambo y programamos 3 segundos, velocidad 4.",
         "accesorio": "Cuchillas",
         "velocidad": 4,
         "temperatura_c": null,
@@ -63393,7 +63393,7 @@
       },
       {
         "paso_numero": 6,
-        "instruccion": "Cocemos la pasta. Podemos hacerlo en una cacerola -mientras estamos preparando el pesto de calabacín- o bien con la Thermomix, siguiendo los pasos que poníamos en esta entrada.",
+        "instruccion": "Cocemos la pasta. Podemos hacerlo en una cacerola -mientras estamos preparando el pesto de calabacín- o bien con la Mambo, siguiendo los pasos que poníamos en esta entrada.",
         "accesorio": "Ninguno",
         "velocidad": null,
         "temperatura_c": null,
@@ -64349,7 +64349,7 @@
       },
       {
         "paso_numero": 7,
-        "instruccion": "Ponemos en la jarra 1 litro de agua y programamos 10 minutos, 120 °C con la Vaporera de dos niveles, velocidad 1. Con esto sólo pretendemos calentar el agua que luego meteremos al horno. Si queréis podéis calentarla utilizando el microondas en vez de la Thermomix.",
+        "instruccion": "Ponemos en la jarra 1 litro de agua y programamos 10 minutos, 120 °C con la Vaporera de dos niveles, velocidad 1. Con esto sólo pretendemos calentar el agua que luego meteremos al horno. Si queréis podéis calentarla utilizando el microondas en vez de la Mambo.",
         "accesorio": "Vaporera",
         "velocidad": 1,
         "temperatura_c": 120,
@@ -64817,7 +64817,7 @@
       },
       {
         "paso_numero": 2,
-        "instruccion": "En la jarra de la Thermomix ponemos la mantequilla a temperatura ambiente y el azúcar. Programamos 10 minutos, velocidad 4. Veréis cómo crece.",
+        "instruccion": "En la jarra de la Mambo ponemos la mantequilla a temperatura ambiente y el azúcar. Programamos 10 minutos, velocidad 4. Veréis cómo crece.",
         "accesorio": "Cuchillas",
         "velocidad": 4,
         "temperatura_c": null,
@@ -65769,7 +65769,7 @@
       },
       {
         "paso_numero": 4,
-        "instruccion": "En la jarra de la thermomix añadimos una pizca de sal, el aceite, el vinagre y las yemas. Trituramos 30 segundos, velocidad 4. Aliñamos con esta mezcla la ensalada.",
+        "instruccion": "En la jarra de la Mambo añadimos una pizca de sal, el aceite, el vinagre y las yemas. Trituramos 30 segundos, velocidad 4. Aliñamos con esta mezcla la ensalada.",
         "accesorio": "Cuchillas",
         "velocidad": 4,
         "temperatura_c": null,
@@ -68399,7 +68399,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "Echamos todos los ingredientes en la jarra de la thermomix y programamos 30 segundos, velocidad 5 y, seguidamente, subimos 30 segundos a velocidad 8.",
+        "instruccion": "Echamos todos los ingredientes en la jarra de la Mambo y programamos 30 segundos, velocidad 5 y, seguidamente, subimos 30 segundos a velocidad 8.",
         "accesorio": "Cuchillas",
         "velocidad": 5,
         "temperatura_c": null,
@@ -68836,7 +68836,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "Ponemos el agua con un poco de sal y el cestillo en la thermomix. Dentro del cestillo ponemos las patatas y los huevos y cerramos la jarra. En el recipiente Vaporera de dos niveles ponemos las zanahorias.",
+        "instruccion": "Ponemos el agua con un poco de sal y el cestillo en la Mambo. Dentro del cestillo ponemos las patatas y los huevos y cerramos la jarra. En el recipiente Vaporera de dos niveles ponemos las zanahorias.",
         "accesorio": "Cestillo de hervir",
         "velocidad": null,
         "temperatura_c": null,
@@ -69039,7 +69039,7 @@
       },
       {
         "paso_numero": 3,
-        "instruccion": "Mientras se hace la bechamel en la Thermomix preparamos los tallarines de manera tradicional. Una vez cocidos, refrescar, escurrir y reservar.",
+        "instruccion": "Mientras se hace la bechamel en la Mambo preparamos los tallarines de manera tradicional. Una vez cocidos, refrescar, escurrir y reservar.",
         "accesorio": "Ninguno",
         "velocidad": null,
         "temperatura_c": null,
@@ -70045,7 +70045,7 @@
       },
       {
         "paso_numero": 3,
-        "instruccion": "Picamos el tomate con un cuchillo y una tabla finamente. En thermomix nos quedaría excesivamente líquido y triturado por la cantidad de agua que tiene el tomate.",
+        "instruccion": "Picamos el tomate con un cuchillo y una tabla finamente. En la Mambo nos quedaría excesivamente líquido y triturado por la cantidad de agua que tiene el tomate.",
         "accesorio": "Cuchillas",
         "velocidad": null,
         "temperatura_c": null,
@@ -70539,7 +70539,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "En primer lugar vamos a cocer la pasta siguiendo la técnica de cocción de pasta de thermomix: técnica de cocción de pasta con thermomix. Escurrimos la pasta y reservamos. (No hace falta que lavemos la jarra, será suficiente con pasarle un poco de papel de cocina para secarlo).",
+        "instruccion": "En primer lugar vamos a cocer la pasta siguiendo la técnica de cocción de pasta de Mambo: técnica de cocción de pasta con la Mambo. Escurrimos la pasta y reservamos. (No hace falta que lavemos la jarra, será suficiente con pasarle un poco de papel de cocina para secarlo).",
         "accesorio": "Ninguno",
         "velocidad": null,
         "temperatura_c": null,
@@ -70572,7 +70572,7 @@
       },
       {
         "paso_numero": 3,
-        "instruccion": "Echamos la berenjena partida en 4 y la cortamos en la thermomix 4 segundos, velocidad 4. (Dependiendo del tamaño de vuestra berenjena necesitaréis algún segundo más. Los trozos de berenjena deben ser pequeños, pero tampoco tenemos que triturarla. Para que os sirva de indicación, diríamos que cada trozo de berenjena os debería de quedar del tamaño de una aceituna pequeña aproximadamente). Bajamos los restos de las paredes y la tapa, añadimos una pizca de sal y programamos 6 minutos, 120 °C con la Vaporera de dos niveles, con la Cuchara MamboMix (función SlowMambo), velocidad 1, sin cubilete. Retiramos la berenjena y dejamos el aceite dentro.",
+        "instruccion": "Echamos la berenjena partida en 4 y la cortamos en la Mambo 4 segundos, velocidad 4. (Dependiendo del tamaño de vuestra berenjena necesitaréis algún segundo más. Los trozos de berenjena deben ser pequeños, pero tampoco tenemos que triturarla. Para que os sirva de indicación, diríamos que cada trozo de berenjena os debería de quedar del tamaño de una aceituna pequeña aproximadamente). Bajamos los restos de las paredes y la tapa, añadimos una pizca de sal y programamos 6 minutos, 120 °C con la Vaporera de dos niveles, con la Cuchara MamboMix (función SlowMambo), velocidad 1, sin cubilete. Retiramos la berenjena y dejamos el aceite dentro.",
         "accesorio": "Vaporera",
         "velocidad": 1,
         "temperatura_c": 120,
@@ -72900,7 +72900,7 @@
       "2 huevos",
       "60 g de nueces (ya peladas)",
       "1 huevo para pintar el hojaldre",
-      "1 lámina de masa de hojaldre rectangular (si os animáis podéis prepararla con vuestra Thermomix)",
+      "1 lámina de masa de hojaldre rectangular (si os animáis podéis prepararla con vuestra Mambo)",
       "50 g de tomates secos en aceite (peso una vez escurridos)"
     ],
     "pasos_mambo": [
@@ -75066,7 +75066,7 @@
       },
       {
         "paso_numero": 7,
-        "instruccion": "Transcurrido el tiempo verter parte del caldo en el mortero y diluir un poco el majado. Verter todo en la jarra de la Thermomix y continuar con la cocción durante 10 minutos, 100 °C y velocidad 1, con la Cuchara MamboMix (función SlowMambo).",
+        "instruccion": "Transcurrido el tiempo verter parte del caldo en el mortero y diluir un poco el majado. Verter todo en la jarra de la Mambo y continuar con la cocción durante 10 minutos, 100 °C y velocidad 1, con la Cuchara MamboMix (función SlowMambo).",
         "accesorio": "Cuchara MamboMix",
         "velocidad": 1,
         "temperatura_c": 100,
@@ -75109,8 +75109,8 @@
   {
     "id": "12fff2fb-99c7-442b-ac00-05eee1f281a2",
     "slug": "pimientos-asados-en-thermomix",
-    "titulo": "Pimientos “asados” en Thermomix",
-    "descripcion": "Pimientos “asados” en Thermomix: receta de verduras para 4 personas con un tiempo total de 45 min. Ingredientes principales: 3 pimientos rojos no demasiado grandes, Aceite de oliva virgen extra (para untarlos al principio y para aliñarlos después), Agua del grifo (1,5 litros) para la cocción al Varoma. Los 6 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "titulo": "Pimientos “asados” en la Mambo",
+    "descripcion": "Pimientos “asados” en la Mambo: receta de verduras para 4 personas con un tiempo total de 45 min. Ingredientes principales: 3 pimientos rojos no demasiado grandes, Aceite de oliva virgen extra (para untarlos al principio y para aliñarlos después), Agua del grifo (1,5 litros) para la cocción al Varoma. Los 6 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
     "imagen": "/images/own/pimientos-asados-en-thermomix.jpg",
     "categoria": "verduras",
     "tiempo_total_min": 45,
@@ -76361,7 +76361,7 @@
       },
       {
         "paso_numero": 7,
-        "instruccion": "Retirar el cubilete y poner el cestillo sobre la tapa de la thermomix, apoyado en sus patitas, para evitar salpicaduras y conseguir que evapore el líquido con el fin de obtener una salsa más densa. Programar 12 minutos, 120 °C con la Vaporera de dos niveles, Cuchara MamboMix, velocidad 1, con la Cuchara MamboMix (función SlowMambo).",
+        "instruccion": "Retirar el cubilete y poner el cestillo sobre la tapa de la Mambo, apoyado en sus patitas, para evitar salpicaduras y conseguir que evapore el líquido con el fin de obtener una salsa más densa. Programar 12 minutos, 120 °C con la Vaporera de dos niveles, Cuchara MamboMix, velocidad 1, con la Cuchara MamboMix (función SlowMambo).",
         "accesorio": "Cestillo de hervir",
         "velocidad": 1,
         "temperatura_c": 120,
@@ -76675,7 +76675,7 @@
       },
       {
         "paso_numero": 2,
-        "instruccion": "En la jarra de la Thermomix ponemos las galletas en trozos y programamos 8 segundos, a velocidad 10. Con las espátula, bajamos los restos que hayan quedado en las paredes de la jarra hacia las cuchillas. Añadimos la mantequilla en trozos y programamos 3 minutos, 50 °C y velocidad 3. Vertemos en el molde reservado y cubrimos bien la base y un poco de los laterales, prensando bien con ayuda de una cuchara. Reservamos en el frigorífico.",
+        "instruccion": "En la jarra de la Mambo ponemos las galletas en trozos y programamos 8 segundos, a velocidad 10. Con las espátula, bajamos los restos que hayan quedado en las paredes de la jarra hacia las cuchillas. Añadimos la mantequilla en trozos y programamos 3 minutos, 50 °C y velocidad 3. Vertemos en el molde reservado y cubrimos bien la base y un poco de los laterales, prensando bien con ayuda de una cuchara. Reservamos en el frigorífico.",
         "accesorio": "Cuchillas",
         "velocidad": 10,
         "temperatura_c": 50,
@@ -77172,8 +77172,8 @@
   {
     "id": "15a72527-350c-4b1b-b6fc-460c2295181c",
     "slug": "baked-beans-en-thermomix",
-    "titulo": "Baked beans en Thermomix",
-    "descripcion": "Baked beans en Thermomix: receta de legumbres para 6 personas con un tiempo total de 19 min. Ingredientes principales: aceite de oliva virgen extra, 1 cebolla mediana, ajo. Los 7 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "titulo": "Baked beans en la Mambo",
+    "descripcion": "Baked beans en la Mambo: receta de legumbres para 6 personas con un tiempo total de 19 min. Ingredientes principales: aceite de oliva virgen extra, 1 cebolla mediana, ajo. Los 7 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
     "imagen": "/images/own/baked-beans-en-thermomix.jpg",
     "categoria": "legumbres",
     "tiempo_total_min": 19,
@@ -77355,7 +77355,7 @@
       },
       {
         "paso_numero": 2,
-        "instruccion": "En la jarra de la Thermomix, colocamos la Mariposa en las cuchillas y echamos la leche, las yemas de huevo, el azúcar, el azúcar avainillado y la maizena. Mezclamos durante 20 segundos, a velocidad 3. Seguidamente, programamos 9 minutos, 90 °C y velocidad 2½. Añadimos la mantequilla y programamos 8 segundos, a velocidad 2½. Vertemos la crema pastelera en una manga pastelera con boquilla rizada y dejamos que temple. Rellenamos canutillos ya fríos, los colocamos en una bandeja o fuente y espolvoreamos azúcar glas por encima.",
+        "instruccion": "En la jarra de la Mambo, colocamos la Mariposa en las cuchillas y echamos la leche, las yemas de huevo, el azúcar, el azúcar avainillado y la maizena. Mezclamos durante 20 segundos, a velocidad 3. Seguidamente, programamos 9 minutos, 90 °C y velocidad 2½. Añadimos la mantequilla y programamos 8 segundos, a velocidad 2½. Vertemos la crema pastelera en una manga pastelera con boquilla rizada y dejamos que temple. Rellenamos canutillos ya fríos, los colocamos en una bandeja o fuente y espolvoreamos azúcar glas por encima.",
         "accesorio": "Mariposa",
         "velocidad": 3,
         "temperatura_c": 90,
@@ -77404,7 +77404,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "Precalentamos el horno a 180 °C. Cubrimos con papel para hornear la base de un molde desmoldable de 22 o 23 cm. de diámetro y engrasamos las paredes con un poco de mantequilla. Preparamos el bizcocho genovés de 4 huevos (pinchando sobre el nombre os llevará a la receta). Mientras lo horneamos, lavamos y secamos la jarra y la tapa de la jarra. Echamos la leche condensada, la leche evaporada y la nata en la jarra de la Thermomix. Mezclamos durante 15 segundos, a velocidad 3. Reservamos. Sacamos el bizcocho del horno, dejamos que temple durante 4 o 5 minutos nada más y lo desmoldamos. Seguidamente (sin enfriar), lo metemos dentro de un molde un poco más grande (por ejemplo, en un molde de silicona o desmoldable de 24 cm. de diámetro), pero al revés (la base hacia arriba). Pinchamos toda la superficie con una brocheta y vertemos la mezcla de las tres leches sobre el bizcocho, poco a poco. Dejamos reposar hasta que el bizcocho absorba todo el líquido (os recomiendo dejarlo reposar un mínimo de 2 horas). Lavamos y secamos la jarra y la tapa. Pasadas las 2 horas, damos la vuelta al bizcocho sobre la bandeja donde lo vayamos a servir y hacemos la cobertura de chocolate.",
+        "instruccion": "Precalentamos el horno a 180 °C. Cubrimos con papel para hornear la base de un molde desmoldable de 22 o 23 cm. de diámetro y engrasamos las paredes con un poco de mantequilla. Preparamos el bizcocho genovés de 4 huevos (pinchando sobre el nombre os llevará a la receta). Mientras lo horneamos, lavamos y secamos la jarra y la tapa de la jarra. Echamos la leche condensada, la leche evaporada y la nata en la jarra de la Mambo. Mezclamos durante 15 segundos, a velocidad 3. Reservamos. Sacamos el bizcocho del horno, dejamos que temple durante 4 o 5 minutos nada más y lo desmoldamos. Seguidamente (sin enfriar), lo metemos dentro de un molde un poco más grande (por ejemplo, en un molde de silicona o desmoldable de 24 cm. de diámetro), pero al revés (la base hacia arriba). Pinchamos toda la superficie con una brocheta y vertemos la mezcla de las tres leches sobre el bizcocho, poco a poco. Dejamos reposar hasta que el bizcocho absorba todo el líquido (os recomiendo dejarlo reposar un mínimo de 2 horas). Lavamos y secamos la jarra y la tapa. Pasadas las 2 horas, damos la vuelta al bizcocho sobre la bandeja donde lo vayamos a servir y hacemos la cobertura de chocolate.",
         "accesorio": "Cuchillas",
         "velocidad": 3,
         "temperatura_c": 180,
@@ -77421,7 +77421,7 @@
       },
       {
         "paso_numero": 2,
-        "instruccion": "Echamos en la jarra de la Thermomix el chocolate en trozos grandes. Trituramos durante 20 segundos, subiendo la velocidad de forma progresiva 5, 7 y 10 (ajústala a mano: la Mambo no tiene velocidad progresiva). Con la espátula, bajamos los restos que hayan quedado en las paredes de la jarra hacia las cuchillas. Añadimos el agua y programamos 4 minutos, 37 °C y velocidad 2. Incorporamos la mantequilla y programamos otros 4 minutos, a 37 °C y velocidad 2. Comprobamos que la mezcla esté homogénea, si no es así programamos otro minuto más, a misma temperatura y velocidad. Colocamos, alrededor del bizcocho, unas tiras de papel de aluminio para no manchar la bandeja y vertemos, con mucho cuidado, la cobertura caliente por encima. Con una espátula la extendemos por toda la superficie y por los laterales, intentando que quede lo más lisa posible. Dejamos enfriar en el frigorífico y cuando esté totalmente seca, quitamos con mucho cuidado las tiras de papel de aluminio. Decoramos con un poco de nata montada y unas guindas o cerezas en almíbar.",
+        "instruccion": "Echamos en la jarra de la Mambo el chocolate en trozos grandes. Trituramos durante 20 segundos, subiendo la velocidad de forma progresiva 5, 7 y 10 (ajústala a mano: la Mambo no tiene velocidad progresiva). Con la espátula, bajamos los restos que hayan quedado en las paredes de la jarra hacia las cuchillas. Añadimos el agua y programamos 4 minutos, 37 °C y velocidad 2. Incorporamos la mantequilla y programamos otros 4 minutos, a 37 °C y velocidad 2. Comprobamos que la mezcla esté homogénea, si no es así programamos otro minuto más, a misma temperatura y velocidad. Colocamos, alrededor del bizcocho, unas tiras de papel de aluminio para no manchar la bandeja y vertemos, con mucho cuidado, la cobertura caliente por encima. Con una espátula la extendemos por toda la superficie y por los laterales, intentando que quede lo más lisa posible. Dejamos enfriar en el frigorífico y cuando esté totalmente seca, quitamos con mucho cuidado las tiras de papel de aluminio. Decoramos con un poco de nata montada y unas guindas o cerezas en almíbar.",
         "accesorio": "Cuchillas",
         "velocidad": 10,
         "temperatura_c": 37,
@@ -78111,7 +78111,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "Echamos en la jarra de la thermomix todos los ingredientes excepto la carne picada. Mezclamos 10 segundos, velocidad 4.",
+        "instruccion": "Echamos en la jarra de la Mambo todos los ingredientes excepto la carne picada. Mezclamos 10 segundos, velocidad 4.",
         "accesorio": "Cuchillas",
         "velocidad": 4,
         "temperatura_c": null,
@@ -78253,7 +78253,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "Poner en la jarra de la Thermomix agua del grifo hasta la marca de 1 litro. Calentar durante 7 minutos, 100 °C, velocidad 1.",
+        "instruccion": "Poner en la jarra de la Mambo agua del grifo hasta la marca de 1 litro. Calentar durante 7 minutos, 100 °C, velocidad 1.",
         "accesorio": "Cuchillas",
         "velocidad": 1,
         "temperatura_c": 100,
@@ -79132,7 +79132,7 @@
       },
       {
         "paso_numero": 3,
-        "instruccion": "Ponemos el helado en la jarra de la Thermomix y programamos 40 segundos, a velocidad 4.",
+        "instruccion": "Ponemos el helado en la jarra de la Mambo y programamos 40 segundos, a velocidad 4.",
         "accesorio": "Cuchillas",
         "velocidad": 4,
         "temperatura_c": null,
@@ -80264,7 +80264,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "En la jarra del Thermomix ponemos la mermelada, la mostaza, el zumo de limón, el extracto de buey y la salsa de soja. Programamos 2 minutos, 100 °C y velocidad 1, poniendo el cestillo sobre la tapa en lugar del cubilete. Mientras tanto, colocamos los trozos de pollo en un bol. Volcamos el contenido de la jarra sobre el pollo y mezclamos bien. Dejamos marinar un mínimo de 15 minutos. Aclaramos y secamos la jarra.",
+        "instruccion": "En la jarra del Mambo ponemos la mermelada, la mostaza, el zumo de limón, el extracto de buey y la salsa de soja. Programamos 2 minutos, 100 °C y velocidad 1, poniendo el cestillo sobre la tapa en lugar del cubilete. Mientras tanto, colocamos los trozos de pollo en un bol. Volcamos el contenido de la jarra sobre el pollo y mezclamos bien. Dejamos marinar un mínimo de 15 minutos. Aclaramos y secamos la jarra.",
         "accesorio": "Cestillo de hervir",
         "velocidad": 1,
         "temperatura_c": 100,
@@ -80395,7 +80395,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "Ponemos todos los ingredientes del aliño en la jarra de la Thermomix y programamos 4 minutos, 80 °C y velocidad 2. Vertemos en un tarro, dejamos enfriar y reservamos en el frigorífico.",
+        "instruccion": "Ponemos todos los ingredientes del aliño en la jarra de la Mambo y programamos 4 minutos, 80 °C y velocidad 2. Vertemos en un tarro, dejamos enfriar y reservamos en el frigorífico.",
         "accesorio": "Cuchillas",
         "velocidad": 2,
         "temperatura_c": 80,
@@ -81528,7 +81528,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "Ponemos en la jarra de la thermomix el salmón y el queso philadelphia. Trituramos 15 segundos, velocidad 5. Si os gusta una crema fina, podéis bajar los restos de las paredes hacia las cuchillas y repetir de nuevo la operación.",
+        "instruccion": "Ponemos en la jarra de la Mambo el salmón y el queso philadelphia. Trituramos 15 segundos, velocidad 5. Si os gusta una crema fina, podéis bajar los restos de las paredes hacia las cuchillas y repetir de nuevo la operación.",
         "accesorio": "Cuchillas",
         "velocidad": 5,
         "temperatura_c": null,
@@ -81584,7 +81584,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "Si lo hacemos con tomate triturado en conserva: Ponemos todos los ingredientes en la jarra del Thermomix y programamos 20 minutos, 100 °C y velocidad 2, poniendo el cestillo sobre la tapa en lugar del cubilete.",
+        "instruccion": "Si lo hacemos con tomate triturado en conserva: Ponemos todos los ingredientes en la jarra del Mambo y programamos 20 minutos, 100 °C y velocidad 2, poniendo el cestillo sobre la tapa en lugar del cubilete.",
         "accesorio": "Cestillo de hervir",
         "velocidad": 2,
         "temperatura_c": 100,
@@ -82049,7 +82049,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "Ponemos un bol sobre la tapa de la jarra de la Thermomix y pulsamos la función balanza. Echamos la leche hasta que pese 50 g. y la calentamos en el microondas durante 20-25 segundos, a máxima potencia. Volvamos a poner el bol sobre la tapa de la jarra, pulsamos la función balanza, echamos la levadura (10 g.) desmenuzada y mezclamos bien hasta que se disuelva. Añadimos la harina de fuerza y el azúcar y mezclamos hasta que todo esté bien integrado. Tapamos con un paño y dejamos que fermente durante 1 hora aproximadamente.",
+        "instruccion": "Ponemos un bol sobre la tapa de la jarra de la Mambo y pulsamos la función balanza. Echamos la leche hasta que pese 50 g. y la calentamos en el microondas durante 20-25 segundos, a máxima potencia. Volvamos a poner el bol sobre la tapa de la jarra, pulsamos la función balanza, echamos la levadura (10 g.) desmenuzada y mezclamos bien hasta que se disuelva. Añadimos la harina de fuerza y el azúcar y mezclamos hasta que todo esté bien integrado. Tapamos con un paño y dejamos que fermente durante 1 hora aproximadamente.",
         "accesorio": "Ninguno",
         "velocidad": null,
         "temperatura_c": null,
@@ -82512,7 +82512,7 @@
       },
       {
         "paso_numero": 4,
-        "instruccion": "En la thermomix ponemos la cebollita y trituramos 6 segundos, velocidad 4. Reservamos.",
+        "instruccion": "En la Mambo ponemos la cebollita y trituramos 6 segundos, velocidad 4. Reservamos.",
         "accesorio": "Cuchillas",
         "velocidad": 4,
         "temperatura_c": null,
@@ -83340,7 +83340,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "Precalentamos el horno a 180 °C y colocamos los moldes de papel dentro de un molde para 12 magdalenas de aluminio o en moldes individuales de silicona. Primero pulverizamos las almendras programando 15 segundos, subiendo la velocidad de forma progresiva 5, 7 y 10 (ajústala a mano: la Mambo no tiene velocidad progresiva). Reservamos en un bol. Echamos la calabaza y la trituramos durante 10 segundos, subiendo la velocidad de forma progresiva 5 y 7 (ajústala a mano: la Mambo no tiene velocidad progresiva). Bajamos los restos que hayan quedado en las paredes y en la tapa de la jarra hacia las cuchillas, con ayuda de la espátula. Volvemos a programar otros 10 segundos, a la misma velocidad para que quede bien triturada. Si queda algún trozo un poco grande repetimos la operación. Reservamos junto con la harina de almendras. Colocamos la Mariposa en las cuchillas y añadimos los huevos y el azúcar. Programamos 5 minutos, 37 °C y velocidad 3½. Pasado este tiempo, volvemos a programar otros 4 minutos, a velocidad 3½, sin calor. Incorporamos la calabaza, la harina de almendras, la harina de repostería, la levadura, una pizca de sal y el zumo de naranja. Mezclamos durante 15 segundos, a velocidad 2½. Quitamos la Mariposa de las cuchillas y terminamos de mezclarlo con la espátula, mediante movimientos envolventes. Vertemos en los moldes de papel llenándolos hasta la mitad y horneamos durante 20 minutos, a 180 °C (el tiempo depende del horno y antes de sacarlas, pinchamos una magdalena con un palillo y cuando salga limpio es que ya están listas). Dejamos enfriar sobre una rejilla (mientras, lavamos y secamos la jarra y la tapa de la Thermomix).",
+        "instruccion": "Precalentamos el horno a 180 °C y colocamos los moldes de papel dentro de un molde para 12 magdalenas de aluminio o en moldes individuales de silicona. Primero pulverizamos las almendras programando 15 segundos, subiendo la velocidad de forma progresiva 5, 7 y 10 (ajústala a mano: la Mambo no tiene velocidad progresiva). Reservamos en un bol. Echamos la calabaza y la trituramos durante 10 segundos, subiendo la velocidad de forma progresiva 5 y 7 (ajústala a mano: la Mambo no tiene velocidad progresiva). Bajamos los restos que hayan quedado en las paredes y en la tapa de la jarra hacia las cuchillas, con ayuda de la espátula. Volvemos a programar otros 10 segundos, a la misma velocidad para que quede bien triturada. Si queda algún trozo un poco grande repetimos la operación. Reservamos junto con la harina de almendras. Colocamos la Mariposa en las cuchillas y añadimos los huevos y el azúcar. Programamos 5 minutos, 37 °C y velocidad 3½. Pasado este tiempo, volvemos a programar otros 4 minutos, a velocidad 3½, sin calor. Incorporamos la calabaza, la harina de almendras, la harina de repostería, la levadura, una pizca de sal y el zumo de naranja. Mezclamos durante 15 segundos, a velocidad 2½. Quitamos la Mariposa de las cuchillas y terminamos de mezclarlo con la espátula, mediante movimientos envolventes. Vertemos en los moldes de papel llenándolos hasta la mitad y horneamos durante 20 minutos, a 180 °C (el tiempo depende del horno y antes de sacarlas, pinchamos una magdalena con un palillo y cuando salga limpio es que ya están listas). Dejamos enfriar sobre una rejilla (mientras, lavamos y secamos la jarra y la tapa de la Mambo).",
         "accesorio": "Mariposa",
         "velocidad": 10,
         "temperatura_c": null,
@@ -83364,7 +83364,7 @@
       },
       {
         "paso_numero": 2,
-        "instruccion": "Ponemos el azúcar y la mantequilla en la jarra de la Thermomix. Programamos 4 minutos, a velocidad 3. No os preocupéis si no queda como una crema y quedan bolitas o trozos de masa de mantequilla y azúcar. Añadimos el cacao y la leche. Programamos 5 minutos, a velocidad 3. Vertemos dentro de un manga pastelera con boquilla de estrella y decoramos los cupcakes poniendo la manga totalmente vertical y empezamos desde fuera hacia dentro, en el sentido de las agujas del reloj. Colocamos algunos huesos de azúcar sobre el buttercream, clavamos las manos y ¡¡¡listos!!!",
+        "instruccion": "Ponemos el azúcar y la mantequilla en la jarra de la Mambo. Programamos 4 minutos, a velocidad 3. No os preocupéis si no queda como una crema y quedan bolitas o trozos de masa de mantequilla y azúcar. Añadimos el cacao y la leche. Programamos 5 minutos, a velocidad 3. Vertemos dentro de un manga pastelera con boquilla de estrella y decoramos los cupcakes poniendo la manga totalmente vertical y empezamos desde fuera hacia dentro, en el sentido de las agujas del reloj. Colocamos algunos huesos de azúcar sobre el buttercream, clavamos las manos y ¡¡¡listos!!!",
         "accesorio": "Cuchillas",
         "velocidad": 3,
         "temperatura_c": null,
@@ -83417,7 +83417,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "Precalentamos el horno a 180 °C. Colocamos los moldes de papel en un molde de rígido para magdalenas. Reservamos. En la jarra de la Thermomix echamos la harina, la levadura, el bicarbonato, la sal, la canela y la nuez moscada. Mezclamos durante 10 segundos, a velocidad 7. Retiramos de la jarra y reservamos en un bol. Sin lavar la jarra, ponemos los huevos, el azúcar, el azúcar moreno y el aceite de girasol. Programamos 1 minuto, a velocidad 3. Añadimos el puré de calabaza y la vainilla. Programamos 30 segundos, a velocidad 4. Incorporamos la mezcla de harina, levadura,... y programamos 10 segundos, a velocidad 3. Terminamos de mezclarlo bien con la espátula, mediante movimientos envolventes. Llenamos las cápsulas, con esta mezcla, hasta la mitad y horneamos durante 25-30 minutos, a 180 °C (o hasta que al pinchar con un palillo, éste salga limpio). Sacamos del horno, esperamos un par de minutos a que templen, retiramos del molde y dejamos enfriar sobre una rejilla.",
+        "instruccion": "Precalentamos el horno a 180 °C. Colocamos los moldes de papel en un molde de rígido para magdalenas. Reservamos. En la jarra de la Mambo echamos la harina, la levadura, el bicarbonato, la sal, la canela y la nuez moscada. Mezclamos durante 10 segundos, a velocidad 7. Retiramos de la jarra y reservamos en un bol. Sin lavar la jarra, ponemos los huevos, el azúcar, el azúcar moreno y el aceite de girasol. Programamos 1 minuto, a velocidad 3. Añadimos el puré de calabaza y la vainilla. Programamos 30 segundos, a velocidad 4. Incorporamos la mezcla de harina, levadura,... y programamos 10 segundos, a velocidad 3. Terminamos de mezclarlo bien con la espátula, mediante movimientos envolventes. Llenamos las cápsulas, con esta mezcla, hasta la mitad y horneamos durante 25-30 minutos, a 180 °C (o hasta que al pinchar con un palillo, éste salga limpio). Sacamos del horno, esperamos un par de minutos a que templen, retiramos del molde y dejamos enfriar sobre una rejilla.",
         "accesorio": "Cuchillas",
         "velocidad": 7,
         "temperatura_c": 180,
@@ -83504,7 +83504,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "Precalentamos el horno a 180 °C. Engrasamos los laterales de un molde desmoldable de 20 cm. de diámetro con mantequilla y cubrimos la base con papel de hornear. Reservamos. En la jarra de la Thermomix ponemos el azúcar y la piel de naranja (en tiras) y programamos 20 segundos, a velocidad 10. Añadimos la calabaza y trituramos durante 5 segundos, a velocidad 5. Agregamos los huevos y el aceite de girasol. Programamos 30 segundos, a velocidad 5. Incorporamos la harina, el bicarbonato, la levadura, la canela, la nuez moscada y la sal. Programamos 3 segundos, a velocidad 6. Terminamos de mezclar bien con la espátula y vertemos en el molde preparado. Horneamos durante 60 minutos, a 180 °C. Dejamos enfriar el bizcocho dentro del molde durante 20 minutos y desmoldamos sobre una rejilla. Lavamos y secamos la jarra y la tapa.",
+        "instruccion": "Precalentamos el horno a 180 °C. Engrasamos los laterales de un molde desmoldable de 20 cm. de diámetro con mantequilla y cubrimos la base con papel de hornear. Reservamos. En la jarra de la Mambo ponemos el azúcar y la piel de naranja (en tiras) y programamos 20 segundos, a velocidad 10. Añadimos la calabaza y trituramos durante 5 segundos, a velocidad 5. Agregamos los huevos y el aceite de girasol. Programamos 30 segundos, a velocidad 5. Incorporamos la harina, el bicarbonato, la levadura, la canela, la nuez moscada y la sal. Programamos 3 segundos, a velocidad 6. Terminamos de mezclar bien con la espátula y vertemos en el molde preparado. Horneamos durante 60 minutos, a 180 °C. Dejamos enfriar el bizcocho dentro del molde durante 20 minutos y desmoldamos sobre una rejilla. Lavamos y secamos la jarra y la tapa.",
         "accesorio": "Cuchillas",
         "velocidad": 10,
         "temperatura_c": 180,
@@ -83657,8 +83657,8 @@
   {
     "id": "bfab6e48-53bc-44f0-b8b6-60a97ae8c120",
     "slug": "pimientos-fritos-en-thermomix",
-    "titulo": "Pimientos “fritos” en Thermomix",
-    "descripcion": "Pimientos “fritos” en Thermomix: receta de verduras para 4 personas con un tiempo total de 23 min. Ingredientes principales: ajo, aceite de oliva, pimientos amarillos, verdes y/o rojos, los que más os gusten, lavados y cortados. Los 3 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "titulo": "Pimientos “fritos” en la Mambo",
+    "descripcion": "Pimientos “fritos” en la Mambo: receta de verduras para 4 personas con un tiempo total de 23 min. Ingredientes principales: ajo, aceite de oliva, pimientos amarillos, verdes y/o rojos, los que más os gusten, lavados y cortados. Los 3 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
     "imagen": "/images/own/pimientos-fritos-en-thermomix.jpg",
     "categoria": "verduras",
     "tiempo_total_min": 23,
@@ -84039,7 +84039,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "En la jarra de la Thermomix, ponemos el azúcar glas (podemos hacerlo echando el azúcar normal en la jarra y programando 20 segundos, subiendo la velocidad de forma progresiva 5, 7 y 10 (ajústala a mano: la Mambo no tiene velocidad progresiva)) y las almendras molidas. Programamos 10 segundos, a velocidad 7. Añadimos la clara de huevo y programamos 15 segundos, a velocidad 5. Retiramos de la jarra y reservamos envuelta en film transparente.",
+        "instruccion": "En la jarra de la Mambo, ponemos el azúcar glas (podemos hacerlo echando el azúcar normal en la jarra y programando 20 segundos, subiendo la velocidad de forma progresiva 5, 7 y 10 (ajústala a mano: la Mambo no tiene velocidad progresiva)) y las almendras molidas. Programamos 10 segundos, a velocidad 7. Añadimos la clara de huevo y programamos 15 segundos, a velocidad 5. Retiramos de la jarra y reservamos envuelta en film transparente.",
         "accesorio": "Cuchillas",
         "velocidad": 10,
         "temperatura_c": null,
@@ -84639,7 +84639,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "En la jarra de la Thermomix ponemos el agua y la levadura. Programamos 1 minuto, 37 °C y velocidad 2. Añadimos el aceite, el huevo y el azúcar. Programamos 10 segundos, a velocidad 4. Incorporamos la harina, el anís y la sal. Programamos 10 segundos, a velocidad 4 y después, amasamos durante 1 minuto, jarra cerrado y Cuchara MamboMix, velocidad 3. Dejamos reposar dentro de la jarra hasta que doble su volumen (aprox. 50-60 minutos, en función de la temperatura ambiente) o hasta que la masa se salga por el abertura de la tapa. Transcurrido este tiempo, bajamos la masa con la espátula y volvemos a programar 1 minuto, jarra cerrado y Cuchara MamboMix, velocidad 3. Precalentamos el horno a 200 °C.",
+        "instruccion": "En la jarra de la Mambo ponemos el agua y la levadura. Programamos 1 minuto, 37 °C y velocidad 2. Añadimos el aceite, el huevo y el azúcar. Programamos 10 segundos, a velocidad 4. Incorporamos la harina, el anís y la sal. Programamos 10 segundos, a velocidad 4 y después, amasamos durante 1 minuto, jarra cerrado y Cuchara MamboMix, velocidad 3. Dejamos reposar dentro de la jarra hasta que doble su volumen (aprox. 50-60 minutos, en función de la temperatura ambiente) o hasta que la masa se salga por el abertura de la tapa. Transcurrido este tiempo, bajamos la masa con la espátula y volvemos a programar 1 minuto, jarra cerrado y Cuchara MamboMix, velocidad 3. Precalentamos el horno a 200 °C.",
         "accesorio": "Cuchara MamboMix",
         "velocidad": 3,
         "temperatura_c": null,
@@ -84703,7 +84703,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "Poner en la jarra de la Thermomix los dos quesos y la margarina. Mezclar durante 5 segundos a velocidad 3. Bajar los trocitos hacia las cuchillas e incorporar el coñac y las hierbas frescas, mezclar durante 15 segundos a velocidad 3.",
+        "instruccion": "Poner en la jarra de la Mambo los dos quesos y la margarina. Mezclar durante 5 segundos a velocidad 3. Bajar los trocitos hacia las cuchillas e incorporar el coñac y las hierbas frescas, mezclar durante 15 segundos a velocidad 3.",
         "accesorio": "Cuchillas",
         "velocidad": 3,
         "temperatura_c": null,
@@ -85096,7 +85096,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "Ponemos las galletas en la jarra de la Thermomix y las trituramos durante 20 segundos, a velocidad 8. Añadimos la mantequilla y programamos 2 minutos, 50 °C y velocidad 3. Vertemos en un molde desmoldable rectangular (de 28 x 20 cm. aprox.) y prensamos para formar la base y cubrir las paredes del molde. Reservamos en el congelador mientras hacemos el relleno.",
+        "instruccion": "Ponemos las galletas en la jarra de la Mambo y las trituramos durante 20 segundos, a velocidad 8. Añadimos la mantequilla y programamos 2 minutos, 50 °C y velocidad 3. Vertemos en un molde desmoldable rectangular (de 28 x 20 cm. aprox.) y prensamos para formar la base y cubrir las paredes del molde. Reservamos en el congelador mientras hacemos el relleno.",
         "accesorio": "Cuchillas",
         "velocidad": 8,
         "temperatura_c": 50,
@@ -85192,7 +85192,7 @@
       },
       {
         "paso_numero": 2,
-        "instruccion": "Echamos el azúcar en la jarra de la Thermomix y la pulverizamos durante 20 segundos, subiendo la velocidad de forma progresiva 5, 7 y 10 (ajústala a mano: la Mambo no tiene velocidad progresiva). Retiramos y reservamos. Ponemos el chocolate, en trozos, en la jarra y programamos 15 segundos, a velocidad 8. Con la espátula, bajamos los restos que hayan quedado en las paredes y en la tapa de la jarra hacia las cuchillas. Si no ha quedado bien triturado, programamos otros 10 segundos más, a la misma velocidad (bajamos los restos que hayan quedado en las paredes con la espátula, hacia las cuchillas). Añadimos el azúcar glas y la nata. Programamos 1 minuto, 50 °C y velocidad 2 (el chocolate tiene que quedar fundido, si no es así, programamos 30 segundos más, a la misma temperatura y velocidad). Incorporamos las yemas y mezclamos durante 15 segundos, a velocidad 4. Reservamos en un bol grande y dejamos enfriar. Lavamos y secamos muy bien la jarra y la tapa (para eliminar los restos de agua que quedan en las cuchillas, pulsamos 3 veces el botón \"turbo\" y así secaremos perfectamente la jarra). Colocamos la Mariposa en las cuchillas y echamos las claras de huevo y un pellizco de sal. Programamos 7 minutos, velocidad 3 (pasados los 2 primeros minutos, retiramos el cubilete para que las claras cojan aire y monten mejor). Añadimos las claras montadas a la mezcla de chocolate y mezclamos muy suavemente con la espátula, mediante movimientos envolventes, de abajo hacia arriba. Vertemos la mousse en la ensaladera, sobre las rodajas de brazo de gitano. Extendemos bien y con la espátula alisamos la parte superior. Colocamos las rodajas de brazo de gitano reservadas, de modo que quede la superficie quede bien tapada. Cubrimos con papel film y reservamos en el frigorífico, un mínimo de 4 horas (yo la dejo de un día para otro). Quitamos el papel film de la parte superior de la ensaladera y la volcamos sobre la bandeja donde vamos a presentarla. Con mucho cuidado retiramos la ensaladera y el papel film para que nos quede el caparazón de la tortuga perfecto (como en la foto). Cortamos los dos extremos de cada Bollycao (4 puntas) y las ponemos a modo de patas. Cortamos un extremo del pan de leche y la parte más grande la colocamos como cabeza. Untamos un poquito de nocilla en los caramelos y los pegamos en el pan de leche, hacemos lo mismo con las perlitas de chocolate (o un poco de fondant negro) y las pegamos encima de los caramelos. Con un cuchillo hacemos un corte en la parte delantera del pan de leche e introducimos un trozo del regaliz, previamente recortado como una lengua (como en la foto). ¡Lista para presentarla y comerla!.",
+        "instruccion": "Echamos el azúcar en la jarra de la Mambo y la pulverizamos durante 20 segundos, subiendo la velocidad de forma progresiva 5, 7 y 10 (ajústala a mano: la Mambo no tiene velocidad progresiva). Retiramos y reservamos. Ponemos el chocolate, en trozos, en la jarra y programamos 15 segundos, a velocidad 8. Con la espátula, bajamos los restos que hayan quedado en las paredes y en la tapa de la jarra hacia las cuchillas. Si no ha quedado bien triturado, programamos otros 10 segundos más, a la misma velocidad (bajamos los restos que hayan quedado en las paredes con la espátula, hacia las cuchillas). Añadimos el azúcar glas y la nata. Programamos 1 minuto, 50 °C y velocidad 2 (el chocolate tiene que quedar fundido, si no es así, programamos 30 segundos más, a la misma temperatura y velocidad). Incorporamos las yemas y mezclamos durante 15 segundos, a velocidad 4. Reservamos en un bol grande y dejamos enfriar. Lavamos y secamos muy bien la jarra y la tapa (para eliminar los restos de agua que quedan en las cuchillas, pulsamos 3 veces el botón \"turbo\" y así secaremos perfectamente la jarra). Colocamos la Mariposa en las cuchillas y echamos las claras de huevo y un pellizco de sal. Programamos 7 minutos, velocidad 3 (pasados los 2 primeros minutos, retiramos el cubilete para que las claras cojan aire y monten mejor). Añadimos las claras montadas a la mezcla de chocolate y mezclamos muy suavemente con la espátula, mediante movimientos envolventes, de abajo hacia arriba. Vertemos la mousse en la ensaladera, sobre las rodajas de brazo de gitano. Extendemos bien y con la espátula alisamos la parte superior. Colocamos las rodajas de brazo de gitano reservadas, de modo que quede la superficie quede bien tapada. Cubrimos con papel film y reservamos en el frigorífico, un mínimo de 4 horas (yo la dejo de un día para otro). Quitamos el papel film de la parte superior de la ensaladera y la volcamos sobre la bandeja donde vamos a presentarla. Con mucho cuidado retiramos la ensaladera y el papel film para que nos quede el caparazón de la tortuga perfecto (como en la foto). Cortamos los dos extremos de cada Bollycao (4 puntas) y las ponemos a modo de patas. Cortamos un extremo del pan de leche y la parte más grande la colocamos como cabeza. Untamos un poquito de nocilla en los caramelos y los pegamos en el pan de leche, hacemos lo mismo con las perlitas de chocolate (o un poco de fondant negro) y las pegamos encima de los caramelos. Con un cuchillo hacemos un corte en la parte delantera del pan de leche e introducimos un trozo del regaliz, previamente recortado como una lengua (como en la foto). ¡Lista para presentarla y comerla!.",
         "accesorio": "Mariposa",
         "velocidad": 10,
         "temperatura_c": 50,
@@ -85244,7 +85244,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "Ponemos las galletas en la jarra del Thermomix y programamos 20 segundos, subiendo la velocidad de forma progresiva 5, 7 y 10 (ajústala a mano: la Mambo no tiene velocidad progresiva). Con la espátula, bajamos los restos que hayan quedado en las paredes de la jarra hacia las cuchillas. Añadimos los huevos, el azúcar, la leche, el aceite y la levadura. Programamos 20 segundos, a velocidad 6. Untamos con mantequilla un molde redondo de silicona de 23 cm de diámetro y vertemos la mezcla de la jarra. Cogemos el molde y, con cuidado, le damos unos golpes contra la encimera para que salga el aire y repartimos las pepitas de chocolate sobre la masa. Metemos al microondas y programamos 10 minutos, a 800 w. Cuando termine este tiempo, dejamos el bizcocho dentro del microondas (apagado), con la puerta cerrada, durante 5 minutos más. Sacamos, dejamos enfriar completamente sobre una rejilla, desmoldamos y decoramos con la cobertura de chocolate.",
+        "instruccion": "Ponemos las galletas en la jarra del Mambo y programamos 20 segundos, subiendo la velocidad de forma progresiva 5, 7 y 10 (ajústala a mano: la Mambo no tiene velocidad progresiva). Con la espátula, bajamos los restos que hayan quedado en las paredes de la jarra hacia las cuchillas. Añadimos los huevos, el azúcar, la leche, el aceite y la levadura. Programamos 20 segundos, a velocidad 6. Untamos con mantequilla un molde redondo de silicona de 23 cm de diámetro y vertemos la mezcla de la jarra. Cogemos el molde y, con cuidado, le damos unos golpes contra la encimera para que salga el aire y repartimos las pepitas de chocolate sobre la masa. Metemos al microondas y programamos 10 minutos, a 800 w. Cuando termine este tiempo, dejamos el bizcocho dentro del microondas (apagado), con la puerta cerrada, durante 5 minutos más. Sacamos, dejamos enfriar completamente sobre una rejilla, desmoldamos y decoramos con la cobertura de chocolate.",
         "accesorio": "Cuchillas",
         "velocidad": 10,
         "temperatura_c": null,
@@ -85266,7 +85266,7 @@
       },
       {
         "paso_numero": 2,
-        "instruccion": "Ponemos el chocolate en la jarra del Thermomix y programamos 20 segundos, subiendo la velocidad de forma progresiva 5 y 7 (ajústala a mano: la Mambo no tiene velocidad progresiva). Con la espátula, bajamos los restos que queden en las paredes de la jarra hacia las cuchillas. Añadimos el agua y programamos 4 minutos, 37 °C y velocidad 2. Incorporamos la mantequilla y programamos 4 minutos, 37 °C y velocidad 2. Comprobamos que quede una mezcla homogénea; si no es así, programamos 1 minuto más, a la misma temperatura y velocidad.",
+        "instruccion": "Ponemos el chocolate en la jarra del Mambo y programamos 20 segundos, subiendo la velocidad de forma progresiva 5 y 7 (ajústala a mano: la Mambo no tiene velocidad progresiva). Con la espátula, bajamos los restos que queden en las paredes de la jarra hacia las cuchillas. Añadimos el agua y programamos 4 minutos, 37 °C y velocidad 2. Incorporamos la mantequilla y programamos 4 minutos, 37 °C y velocidad 2. Comprobamos que quede una mezcla homogénea; si no es así, programamos 1 minuto más, a la misma temperatura y velocidad.",
         "accesorio": "Cuchillas",
         "velocidad": 7,
         "temperatura_c": 37,
@@ -85341,7 +85341,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "Precalentamos el horno a 180 °C. Colocamos los conos para helado dentro de un molde rígido para magdalenas o para mini-magdalenas. Reservamos. En la jarra de la Thermomix ponemos la harina, la levadura y la sal. Programamos 15 segundos, a velocidad 7. Retiramos de la jarra y reservamos. Sin lavar la jarra, ponemos la mantequilla en trozos (tiene que estar blanda) y el azúcar. Programamos 30 segundos, a velocidad 3. Con la espátula, separamos la crema que haya quedado pegada en las paredes y en la base de la jarra. A continuación, programamos 1 minuto, a velocidad 3 y añadimos los huevos, de uno en uno, por el abertura de la tapa. Incorporamos la leche y la vainilla. Programamos a velocidad 3, sin programar tiempo y añadimos la harina con levadura reservada por el abertura de la tapa. Agregamos las pepitas de chocolate y mezclamos con la espátula, mediante movimientos envolventes. Vertemos en los conos, llenándolos hasta las ¾ partes. Horneamos durante 25-30 minutos, a 180 °C (o hasta que al pincharlos con un palillo, éste salga limpio). Sacamos del horno y dejamos enfriar.",
+        "instruccion": "Precalentamos el horno a 180 °C. Colocamos los conos para helado dentro de un molde rígido para magdalenas o para mini-magdalenas. Reservamos. En la jarra de la Mambo ponemos la harina, la levadura y la sal. Programamos 15 segundos, a velocidad 7. Retiramos de la jarra y reservamos. Sin lavar la jarra, ponemos la mantequilla en trozos (tiene que estar blanda) y el azúcar. Programamos 30 segundos, a velocidad 3. Con la espátula, separamos la crema que haya quedado pegada en las paredes y en la base de la jarra. A continuación, programamos 1 minuto, a velocidad 3 y añadimos los huevos, de uno en uno, por el abertura de la tapa. Incorporamos la leche y la vainilla. Programamos a velocidad 3, sin programar tiempo y añadimos la harina con levadura reservada por el abertura de la tapa. Agregamos las pepitas de chocolate y mezclamos con la espátula, mediante movimientos envolventes. Vertemos en los conos, llenándolos hasta las ¾ partes. Horneamos durante 25-30 minutos, a 180 °C (o hasta que al pincharlos con un palillo, éste salga limpio). Sacamos del horno y dejamos enfriar.",
         "accesorio": "Cuchillas",
         "velocidad": 7,
         "temperatura_c": 180,
@@ -85433,7 +85433,7 @@
       },
       {
         "paso_numero": 2,
-        "instruccion": "Mientras, raspar, lavar y trocear de manera uniforme las zanahorias. Trocearlas con la Thermomix durante 9 segundos a velocidad 4. Retirar y reservar en una ensaladera.",
+        "instruccion": "Mientras, raspar, lavar y trocear de manera uniforme las zanahorias. Trocearlas con la Mambo durante 9 segundos a velocidad 4. Retirar y reservar en una ensaladera.",
         "accesorio": "Cuchillas",
         "velocidad": 4,
         "temperatura_c": null,
@@ -85780,7 +85780,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "Ponemos todos los ingredientes en la jarra de la Thermomix y trituramos 1 minuto, subiendo la velocidad de forma progresiva 5, 7 y 10 (ajústala a mano: la Mambo no tiene velocidad progresiva).",
+        "instruccion": "Ponemos todos los ingredientes en la jarra de la Mambo y trituramos 1 minuto, subiendo la velocidad de forma progresiva 5, 7 y 10 (ajústala a mano: la Mambo no tiene velocidad progresiva).",
         "accesorio": "Cuchillas",
         "velocidad": 10,
         "temperatura_c": null,
@@ -86719,7 +86719,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "En la jarra del Thermomix ponemos la cebolla, el pimiento y el calabacín. Programamos 4 segundos, a velocidad 4. Con la espátula, bajamos la verdura hacia el fondo de la jarra, añadimos el aceite y sofreímos durante 15 minutos, 100 °C y velocidad 1, poniendo el cestillo sobre la tapa en lugar del cubilete. Retiramos de la jarra y reservamos.",
+        "instruccion": "En la jarra del Mambo ponemos la cebolla, el pimiento y el calabacín. Programamos 4 segundos, a velocidad 4. Con la espátula, bajamos la verdura hacia el fondo de la jarra, añadimos el aceite y sofreímos durante 15 minutos, 100 °C y velocidad 1, poniendo el cestillo sobre la tapa en lugar del cubilete. Retiramos de la jarra y reservamos.",
         "accesorio": "Cestillo de hervir",
         "velocidad": 4,
         "temperatura_c": 100,
@@ -87685,7 +87685,7 @@
       },
       {
         "paso_numero": 2,
-        "instruccion": "Ponemos en la jarra de la thermomix las 2 latas de atún (si queréis podéis escurrirle el aceite a una lata) y el tomate y mezclamos 10 segundos, velocidad 3. Echamos sal al gusto y si el tomate es muy ácido podemos echarle una pizca de azúcar. Reservamos en un bol.",
+        "instruccion": "Ponemos en la jarra de la Mambo las 2 latas de atún (si queréis podéis escurrirle el aceite a una lata) y el tomate y mezclamos 10 segundos, velocidad 3. Echamos sal al gusto y si el tomate es muy ácido podemos echarle una pizca de azúcar. Reservamos en un bol.",
         "accesorio": "Cuchillas",
         "velocidad": 3,
         "temperatura_c": null,
@@ -87784,7 +87784,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "Lavar con mucho cuidado las frambuesas y secarlas con papel de cocina. Reservar varias para decorar y poner el resto en la jarra de la Thermomix.",
+        "instruccion": "Lavar con mucho cuidado las frambuesas y secarlas con papel de cocina. Reservar varias para decorar y poner el resto en la jarra de la Mambo.",
         "accesorio": "Ninguno",
         "velocidad": null,
         "temperatura_c": null,
@@ -88839,7 +88839,7 @@
       },
       {
         "paso_numero": 2,
-        "instruccion": "Llenar la jarra de la Thermomix con agua hasta la marca de 1 litro. Agregar un pellizco de sal y calentarla durante 7 minutos, 100 °C, velocidad 1.",
+        "instruccion": "Llenar la jarra de la Mambo con agua hasta la marca de 1 litro. Agregar un pellizco de sal y calentarla durante 7 minutos, 100 °C, velocidad 1.",
         "accesorio": "Cuchillas",
         "velocidad": 1,
         "temperatura_c": 100,
@@ -89753,7 +89753,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "Cortamos la cebolla en cuartos y la ponemos en la thermomix. Trituramos 5 segundos, velocidad 5. Bajamos los restos de tapa y paredes y añadimos el aceite. Programamos 5 minutos, 120 °C con la Vaporera de dos niveles, velocidad 1.",
+        "instruccion": "Cortamos la cebolla en cuartos y la ponemos en la Mambo. Trituramos 5 segundos, velocidad 5. Bajamos los restos de tapa y paredes y añadimos el aceite. Programamos 5 minutos, 120 °C con la Vaporera de dos niveles, velocidad 1.",
         "accesorio": "Vaporera",
         "velocidad": 5,
         "temperatura_c": 120,
@@ -90551,7 +90551,7 @@
       },
       {
         "paso_numero": 2,
-        "instruccion": "Ponemos las galletas en la jarra del Thermomix y programamos 10 segundos, a velocidad 8. Con la espátula, bajamos los restos que hayan quedado en las paredes y tapa de la jarra hacia las cuchillas. Añadimos la mantequilla en trozos y programamos 3 minutos, 50 °C y velocidad 1. Vertemos en el molde preparado y presionamos con una jarra o con una cuchara hasta formar una base compacta y del mismo grosor por toda la base. Reservamos en el congelador o frigorífico mientras preparamos el relleno.",
+        "instruccion": "Ponemos las galletas en la jarra del Mambo y programamos 10 segundos, a velocidad 8. Con la espátula, bajamos los restos que hayan quedado en las paredes y tapa de la jarra hacia las cuchillas. Añadimos la mantequilla en trozos y programamos 3 minutos, 50 °C y velocidad 1. Vertemos en el molde preparado y presionamos con una jarra o con una cuchara hasta formar una base compacta y del mismo grosor por toda la base. Reservamos en el congelador o frigorífico mientras preparamos el relleno.",
         "accesorio": "Cuchillas",
         "velocidad": 8,
         "temperatura_c": 50,
@@ -91171,7 +91171,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "Pelar y trocear los plátanos. Colocarlos en jarra de la Thermomix. Rociar con el zumo de limón, agregar también el azúcar, la leche, el yogur y las galletas. Triturar durante 1 minuto a velocidad 4. Reservar en la nevera.",
+        "instruccion": "Pelar y trocear los plátanos. Colocarlos en jarra de la Mambo. Rociar con el zumo de limón, agregar también el azúcar, la leche, el yogur y las galletas. Triturar durante 1 minuto a velocidad 4. Reservar en la nevera.",
         "accesorio": "Cuchillas",
         "velocidad": 4,
         "temperatura_c": null,
@@ -91601,7 +91601,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "Precalentamos el horno a 175 °C, con calor arriba y abajo. Engrasamos con spray desmoldante un molde de Bundt Cake de 10 tazas (si no tenéis este spray, lo engrasamos con un poco de mantequilla, espolvoreamos harina por encima y retiramos el exceso de harina dando la vuelta al molde). Reservamos. En la jarra del Thermomix ponemos la mantequilla, el queso cremoso y el azúcar. Programamos 3 minutos, a velocidad 2½. Con la espátula, separamos la crema que haya quedado en las paredes y fondo de la jarra, mezclamos un poco y programamos 2 minutos más, a la misma velocidad. Programamos 2 minutos, a velocidad 3 y, por el abertura de la tapa, vamos añadiendo los huevos de 1 en 1, dejando que se integren en la mezcla antes de echar el siguiente. Terminado este tiempo, mezclamos bien con la espátula. Agregamos la harina, la levadura y el bicarbonato. Programamos 30 segundos, a velocidad 3.Con la espátula, terminamos de mezclar, con movimientos envolventes. Incorporamos las nueces troceadas y los dados de membrillos y mezclamos suavemente con la espátula, hasta que todo esté bien integrado. Vertemos esta masa en el molde preparado. Al ser una masa espesa, la repartimos bien por todo el molde y alisamos la superficie con la espátula. Horneamos durante 60 minutos, a 175 °C. Retiramos del horno y dejamos que repose durante 15 minutos una rejilla, pero aún sin desmoldar. Desmoldamos el bizcocho y dejamos que enfríe completamente sobre una rejilla.",
+        "instruccion": "Precalentamos el horno a 175 °C, con calor arriba y abajo. Engrasamos con spray desmoldante un molde de Bundt Cake de 10 tazas (si no tenéis este spray, lo engrasamos con un poco de mantequilla, espolvoreamos harina por encima y retiramos el exceso de harina dando la vuelta al molde). Reservamos. En la jarra del Mambo ponemos la mantequilla, el queso cremoso y el azúcar. Programamos 3 minutos, a velocidad 2½. Con la espátula, separamos la crema que haya quedado en las paredes y fondo de la jarra, mezclamos un poco y programamos 2 minutos más, a la misma velocidad. Programamos 2 minutos, a velocidad 3 y, por el abertura de la tapa, vamos añadiendo los huevos de 1 en 1, dejando que se integren en la mezcla antes de echar el siguiente. Terminado este tiempo, mezclamos bien con la espátula. Agregamos la harina, la levadura y el bicarbonato. Programamos 30 segundos, a velocidad 3.Con la espátula, terminamos de mezclar, con movimientos envolventes. Incorporamos las nueces troceadas y los dados de membrillos y mezclamos suavemente con la espátula, hasta que todo esté bien integrado. Vertemos esta masa en el molde preparado. Al ser una masa espesa, la repartimos bien por todo el molde y alisamos la superficie con la espátula. Horneamos durante 60 minutos, a 175 °C. Retiramos del horno y dejamos que repose durante 15 minutos una rejilla, pero aún sin desmoldar. Desmoldamos el bizcocho y dejamos que enfríe completamente sobre una rejilla.",
         "accesorio": "Cuchillas",
         "velocidad": 2,
         "temperatura_c": 175,
@@ -91618,7 +91618,7 @@
       },
       {
         "paso_numero": 2,
-        "instruccion": "Sobre la tapa de la jarra del Thermomix ponemos un bol, pulsamos la función balanza y echamos el azúcar glas, el queso cremoso y la leche. Mezclamos bien con una cuchara o varilla pequeña. Cuando el bizcocho esté completamente frío, vertemos este glaseado por encima y lo repartimos bien por toda la superficie.",
+        "instruccion": "Sobre la tapa de la jarra del Mambo ponemos un bol, pulsamos la función balanza y echamos el azúcar glas, el queso cremoso y la leche. Mezclamos bien con una cuchara o varilla pequeña. Cuando el bizcocho esté completamente frío, vertemos este glaseado por encima y lo repartimos bien por toda la superficie.",
         "accesorio": "Ninguno",
         "velocidad": null,
         "temperatura_c": null,
@@ -92391,7 +92391,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "Primero coceremos los tallarines utilizando la técnica de cocción de pasta en Thermomix. Reservamos manteniéndolo caliente y secamos bien la jarra.",
+        "instruccion": "Primero coceremos los tallarines utilizando la técnica de cocción de pasta en la Mambo. Reservamos manteniéndolo caliente y secamos bien la jarra.",
         "accesorio": "Ninguno",
         "velocidad": null,
         "temperatura_c": null,
@@ -92565,7 +92565,7 @@
       },
       {
         "paso_numero": 2,
-        "instruccion": "Poner en la jarra de la Thermomix la harina, el azúcar, la levadura en polvo y los huevos. Mezclar durante 1 minuto a velocidad 5.",
+        "instruccion": "Poner en la jarra de la Mambo la harina, el azúcar, la levadura en polvo y los huevos. Mezclar durante 1 minuto a velocidad 5.",
         "accesorio": "Cuchillas",
         "velocidad": 5,
         "temperatura_c": null,
@@ -93815,7 +93815,7 @@
       },
       {
         "paso_numero": 10,
-        "instruccion": "Podemos enfriar la jarra picando unos cubitos de hielo que luego tiraremos (para montar la nata tanto la jarra como nuestra nata tienen que estar muy fríos). Ponemos la Mariposa en las cuchillas. Agitamos bien el envase de nata y echamos su contenido en la jarra. Añadimos las dos cucharadas de cacao en polvo y también una cucharada de queso Philadelphia que dará más consistencia a nuestra nata. Ponemos a funcionar la Thermomix en velocidad 4, sin programar tiempo. Cuando esté lista paramos la máquina y añadimos a la nata montada el azúcar glas. Integramos azúcar y nata ayudándonos con la espátula y con movimientos envolventes. Reservamos en la nevera.",
+        "instruccion": "Podemos enfriar la jarra picando unos cubitos de hielo que luego tiraremos (para montar la nata tanto la jarra como nuestra nata tienen que estar muy fríos). Ponemos la Mariposa en las cuchillas. Agitamos bien el envase de nata y echamos su contenido en la jarra. Añadimos las dos cucharadas de cacao en polvo y también una cucharada de queso Philadelphia que dará más consistencia a nuestra nata. Ponemos a funcionar la Mambo en velocidad 4, sin programar tiempo. Cuando esté lista paramos la máquina y añadimos a la nata montada el azúcar glas. Integramos azúcar y nata ayudándonos con la espátula y con movimientos envolventes. Reservamos en la nevera.",
         "accesorio": "Mariposa",
         "velocidad": 4,
         "temperatura_c": null,
@@ -94302,7 +94302,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "En la jarra de la Thermomix ponemos 200 g de puerro y 20 g de aceite. Iniciamos función \"Alta Temperatura\" (en TM5: programamos 6 minutos, 120 °C y velocidad 1, poniendo el cestillo sobre la tapa en lugar del cubilete). Mezclamos con la espátula y troceamos durante 4 segundos, a velocidad 5. Retiramos a un bol y reservamos. Ponemos los otros 200 g de puerro en la jarra y 20 g de aceite. Iniciamos función \"Alta Temperatura\" (en TM5: programamos 6 minutos, 120 °C y velocidad 1, poniendo el cestillo sobre la tapa en lugar del cubilete). Mientras tanto, rallamos la piel de 1 naranja y reservamos en un bol. Después, la exprimimos y reservamos el zumo con la ralladura de naranja. Cortamos la otra naranja en rodajas de aprox. 2 mm y reservamos. Terminado de sofreírse el puerro, mezclamos con la espátula y troceamos durante 4 segundos, a velocidad 5. Añadimos la otra mitad de puerro pochado reservado, la piel y el zumo de naranja, el vino blanco, el tomillo, la sal y la pimienta. Programamos 5 minutos, 120 °C, con la Cuchara MamboMix (función SlowMambo) y velocidad 1, poniendo el cestillo sobre la tapa en lugar del cubilete. Mientras tanto, precalentamos el horno a 200 °C y forramos una bandeja de horno con papel de hornear. Vertemos los puerros en la bandeja preparada y, con la espátula, lo extendemos formando un rectángulo.",
+        "instruccion": "En la jarra de la Mambo ponemos 200 g de puerro y 20 g de aceite. Iniciamos función \"Alta Temperatura\" (en TM5: programamos 6 minutos, 120 °C y velocidad 1, poniendo el cestillo sobre la tapa en lugar del cubilete). Mezclamos con la espátula y troceamos durante 4 segundos, a velocidad 5. Retiramos a un bol y reservamos. Ponemos los otros 200 g de puerro en la jarra y 20 g de aceite. Iniciamos función \"Alta Temperatura\" (en TM5: programamos 6 minutos, 120 °C y velocidad 1, poniendo el cestillo sobre la tapa en lugar del cubilete). Mientras tanto, rallamos la piel de 1 naranja y reservamos en un bol. Después, la exprimimos y reservamos el zumo con la ralladura de naranja. Cortamos la otra naranja en rodajas de aprox. 2 mm y reservamos. Terminado de sofreírse el puerro, mezclamos con la espátula y troceamos durante 4 segundos, a velocidad 5. Añadimos la otra mitad de puerro pochado reservado, la piel y el zumo de naranja, el vino blanco, el tomillo, la sal y la pimienta. Programamos 5 minutos, 120 °C, con la Cuchara MamboMix (función SlowMambo) y velocidad 1, poniendo el cestillo sobre la tapa en lugar del cubilete. Mientras tanto, precalentamos el horno a 200 °C y forramos una bandeja de horno con papel de hornear. Vertemos los puerros en la bandeja preparada y, con la espátula, lo extendemos formando un rectángulo.",
         "accesorio": "Cestillo de hervir",
         "velocidad": 1,
         "temperatura_c": 120,
@@ -95174,7 +95174,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "En la jarra del Thermomix ponemos el parmesano y lo rallamos durante 10 segundos, a velocidad 10. Añadimos la harina y la mantequilla y mezclamos durante 20 segundos, a velocidad 6. Retiramos la masa sobre la superficie de trabajo ligeramente enharinada y formamos una bola. La envolvemos en film transparente y reservamos en el frigorífico durante 20 minutos. Lavamos y secamos la jarra y la tapa.",
+        "instruccion": "En la jarra del Mambo ponemos el parmesano y lo rallamos durante 10 segundos, a velocidad 10. Añadimos la harina y la mantequilla y mezclamos durante 20 segundos, a velocidad 6. Retiramos la masa sobre la superficie de trabajo ligeramente enharinada y formamos una bola. La envolvemos en film transparente y reservamos en el frigorífico durante 20 minutos. Lavamos y secamos la jarra y la tapa.",
         "accesorio": "Cuchillas",
         "velocidad": 10,
         "temperatura_c": null,
@@ -95268,7 +95268,7 @@
       },
       {
         "paso_numero": 2,
-        "instruccion": "Mientras, ponemos en la jarra de nuestra Thermomix 1’5 litros de agua. Programamos 10 minutos, 120 °C con la Vaporera de dos niveles, velocidad 1.",
+        "instruccion": "Mientras, ponemos en la jarra de nuestra Mambo 1’5 litros de agua. Programamos 10 minutos, 120 °C con la Vaporera de dos niveles, velocidad 1.",
         "accesorio": "Vaporera",
         "velocidad": 1,
         "temperatura_c": 120,
@@ -95638,7 +95638,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "Poner en la jarra de la Thermomix la harina y la mantequilla cortada en cubos. Programar 20 segundos, velocidad 4 para formar como unas migas. Añadir el queso y la leche, mezclar durante 30 segundos a velocidad 4. Poner la masa en la encimera, formar una bola, envolver en papel transparente y dejar reposar en la nevera 15 minutos.",
+        "instruccion": "Poner en la jarra de la Mambo la harina y la mantequilla cortada en cubos. Programar 20 segundos, velocidad 4 para formar como unas migas. Añadir el queso y la leche, mezclar durante 30 segundos a velocidad 4. Poner la masa en la encimera, formar una bola, envolver en papel transparente y dejar reposar en la nevera 15 minutos.",
         "accesorio": "Cuchillas",
         "velocidad": 4,
         "temperatura_c": null,
@@ -96106,7 +96106,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "Ponemos todos los ingredientes en la jarra de la Thermomix y programamos 7 minutos, 90 °C y velocidad 4. Retiramos de la jarra y reservamos en un bol cubierto con film transparente pegado a la crema para que no se forme costra. Dejamos templar a temperatura ambiente mientras hacemos la crema de chocolate. Lavamos y secamos la jarra y la tapa.",
+        "instruccion": "Ponemos todos los ingredientes en la jarra de la Mambo y programamos 7 minutos, 90 °C y velocidad 4. Retiramos de la jarra y reservamos en un bol cubierto con film transparente pegado a la crema para que no se forme costra. Dejamos templar a temperatura ambiente mientras hacemos la crema de chocolate. Lavamos y secamos la jarra y la tapa.",
         "accesorio": "Cuchillas",
         "velocidad": 4,
         "temperatura_c": null,
@@ -96122,7 +96122,7 @@
       },
       {
         "paso_numero": 2,
-        "instruccion": "Ponemos el chocolate en la jarra de la Thermomix y lo rallamos durante 10 segundos, a velocidad 8. Retiramos a un bol y reservamos. Sin lavar la jarra, ponemos el azúcar, el azúcar vainillado, la leche, la maizena y los huevos. Programamos 7 minutos, 90 °C y velocidad 4. Agregamos el chocolate reservado y programamos 30 segundos, a velocidad 4. Retiramos y reservamos en un recipiente cubierto con film transparente pegado a la crema para que no se forme costra.",
+        "instruccion": "Ponemos el chocolate en la jarra de la Mambo y lo rallamos durante 10 segundos, a velocidad 8. Retiramos a un bol y reservamos. Sin lavar la jarra, ponemos el azúcar, el azúcar vainillado, la leche, la maizena y los huevos. Programamos 7 minutos, 90 °C y velocidad 4. Agregamos el chocolate reservado y programamos 30 segundos, a velocidad 4. Retiramos y reservamos en un recipiente cubierto con film transparente pegado a la crema para que no se forme costra.",
         "accesorio": "Cuchillas",
         "velocidad": 8,
         "temperatura_c": 90,
@@ -96654,7 +96654,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "Ponemos el agua con un poco de sal en la thermomix. Dentro del cestillo ponemos los huevos y cerramos la jarra. En el recipiente Vaporera de dos niveles ponemos las zanahorias y los ramilletes de coliflor con una pizca de sal.",
+        "instruccion": "Ponemos el agua con un poco de sal en la Mambo. Dentro del cestillo ponemos los huevos y cerramos la jarra. En el recipiente Vaporera de dos niveles ponemos las zanahorias y los ramilletes de coliflor con una pizca de sal.",
         "accesorio": "Cestillo de hervir",
         "velocidad": null,
         "temperatura_c": null,
@@ -96919,7 +96919,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "Poner sobre la tapa de la Thermomix una jarra, pulsar el botón de balanza y llenarlo con 130 g de agua mineral. Calentar en el microondas o en un hervidor.",
+        "instruccion": "Poner sobre la tapa de la Mambo una jarra, pulsar el botón de balanza y llenarlo con 130 g de agua mineral. Calentar en el microondas o en un hervidor.",
         "accesorio": "Ninguno",
         "velocidad": null,
         "temperatura_c": null,
@@ -97179,7 +97179,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "Ponemos los pistachos en la jarra de la Thermomix y programamos 8 segundos, a velocidad 5. Retiramos a un bol y reservamos.",
+        "instruccion": "Ponemos los pistachos en la jarra de la Mambo y programamos 8 segundos, a velocidad 5. Retiramos a un bol y reservamos.",
         "accesorio": "Cuchillas",
         "velocidad": 5,
         "temperatura_c": null,
@@ -98242,7 +98242,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "En la jarra del Thermomix ponemos el agua y la hoja de laurel. Programamos 15 minutos, 100 °C y velocidad 1, poniendo el cestillo sobre la tapa en lugar del cubilete. Añadimos 1 cucharadita de sal. Introducimos el cestillo con las patatas y situamos la Vaporera de dos niveles en su posición con el pulpo en rodajas. Tapamos y programamos 20 minutos, 120 °C con la Vaporera de dos niveles y velocidad 1. Retiramos la Vaporera de dos niveles y reservamos tapado. Con la muesca de la espátula, extraemos el cestillo y vaciamos la jarra. Ponemos en la jarra la patata cocida, ½ cucharadita de sal, la nata, el aceite y la pimienta. Programamos 3 minutos, 70 °C y velocidad 4. Vertemos en una manga pastelera y reservamos. Lavamos y secamos la jarra y la tapa.",
+        "instruccion": "En la jarra del Mambo ponemos el agua y la hoja de laurel. Programamos 15 minutos, 100 °C y velocidad 1, poniendo el cestillo sobre la tapa en lugar del cubilete. Añadimos 1 cucharadita de sal. Introducimos el cestillo con las patatas y situamos la Vaporera de dos niveles en su posición con el pulpo en rodajas. Tapamos y programamos 20 minutos, 120 °C con la Vaporera de dos niveles y velocidad 1. Retiramos la Vaporera de dos niveles y reservamos tapado. Con la muesca de la espátula, extraemos el cestillo y vaciamos la jarra. Ponemos en la jarra la patata cocida, ½ cucharadita de sal, la nata, el aceite y la pimienta. Programamos 3 minutos, 70 °C y velocidad 4. Vertemos en una manga pastelera y reservamos. Lavamos y secamos la jarra y la tapa.",
         "accesorio": "Cestillo de hervir",
         "velocidad": 1,
         "temperatura_c": 120,
@@ -98952,7 +98952,7 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "Preparación de las uvas pasas y del azúcar glas de la decoración: Ponemos un bol sobre la tapa de la jarra de la Thermomix, pulsamos la función balanza y ponemos los 150 g de uvas pasas y la cucharada de licor. Mezclamos con una un cuchara y dejamos a remojo mientras preparamos el resto de la receta. En la jarra ponemos 50 g de azúcar y la pulverizamos durante 10 segundos, a velocidad 10. Retiramos a un bol y reservamos.",
+        "instruccion": "Preparación de las uvas pasas y del azúcar glas de la decoración: Ponemos un bol sobre la tapa de la jarra de la Mambo, pulsamos la función balanza y ponemos los 150 g de uvas pasas y la cucharada de licor. Mezclamos con una un cuchara y dejamos a remojo mientras preparamos el resto de la receta. En la jarra ponemos 50 g de azúcar y la pulverizamos durante 10 segundos, a velocidad 10. Retiramos a un bol y reservamos.",
         "accesorio": "Cuchillas",
         "velocidad": 10,
         "temperatura_c": null,
@@ -99518,7 +99518,7 @@
       },
       {
         "paso_numero": 8,
-        "instruccion": "Terminado el tiempo de la Thermomix, llenamos el cubilete con parte de la salsa. El contenido de la jarra lo vertemos en la cazuela, sobre los tallarines.",
+        "instruccion": "Terminado el tiempo de la Mambo, llenamos el cubilete con parte de la salsa. El contenido de la jarra lo vertemos en la cazuela, sobre los tallarines.",
         "accesorio": "Ninguno",
         "velocidad": null,
         "temperatura_c": null,

@@ -726,7 +726,23 @@ export function rewriteToMambo(text: string, tipo: TipoPasoMambo = "robot"): str
   s = s.replace(/\bbocal\b/gi, "abertura de la tapa");
   s = s.replace(/\bmariposa\b/gi, "Mariposa");
 
+  // Device-brand mentions: the converted recipe runs on a Mambo.
+  s = normalizaMarcaRobot(s);
+
   return s.replace(/\s+/g, " ").trim();
+}
+
+/**
+ * Rewrite device-brand mentions in display text: the recipe runs on a Mambo.
+ * Applied to titles, ingredients and step texts (never to source URLs or
+ * preserved originals).
+ */
+export function normalizaMarcaRobot(s: string): string {
+  return s
+    .replace(/\b(l[ao]s?)\s+thermomix\b/gi, "$1 Mambo")
+    .replace(/\b(en|con)\s+thermomix\b/gi, "$1 la Mambo")
+    .replace(/\b(vuestr[ao]s?|nuestr[ao]s?|su|sus)\s+thermomix\b/gi, "$1 Mambo")
+    .replace(/\bthermomix\b/gi, "Mambo");
 }
 
 // ---------------------------------------------------------------------------
@@ -977,9 +993,9 @@ export function convertToMambo(recipe: {
 }): MamboRecipe {
   const pasos_mambo = recipe.instructions.map((text, idx) => convertStep(text, idx));
   return {
-    titulo: cleanText(recipe.title),
+    titulo: normalizaMarcaRobot(cleanText(recipe.title)),
     modelo_destino: MODELO_DESTINO,
-    ingredientes: recipe.ingredients.map((i) => cleanText(i)),
+    ingredientes: recipe.ingredients.map((i) => normalizaMarcaRobot(cleanText(i))),
     pasos_mambo,
     tiempo_total_min: sumarTiempos(pasos_mambo),
   };
