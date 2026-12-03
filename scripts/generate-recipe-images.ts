@@ -94,6 +94,18 @@ const SLUG_ART: Record<string, string> = {
   "ensaladilla-rusa-ii": "gen-ensaladilla-rusa-ii.jpg",
   "empanadillas-de-queso": "gen-empanadillas-de-queso.jpg",
   "pizza-de-champinones-al-ajillo": "gen-pizza-de-champinones-al-ajillo.jpg",
+  "pudin-parfait-de-navidad": "gen-pudin-parfait-de-navidad.jpg",
+  "risotto-de-esparragos-y-gambas": "gen-risotto-de-esparragos-y-gambas.jpg",
+  "cardo-de-navidad": "gen-cardo-de-navidad.jpg",
+  "tronco-de-salmon-y-puerros": "gen-tronco-de-salmon-y-puerros.jpg",
+  "lomo-de-cerdo-relleno": "gen-lomo-de-cerdo-relleno.jpg",
+  "tarta-chocolate-con-nueces": "gen-tarta-chocolate-con-nueces.jpg",
+  "crema-de-marisco-navidena": "gen-crema-de-marisco-navidena.jpg",
+  "zumo-florida": "gen-zumo-florida.jpg",
+  "tarta-de-queso-con-turron-de-chocolate": "gen-tarta-de-queso-con-turron-de-chocolate.jpg",
+  "veloute-de-calabaza": "gen-veloute-de-calabaza.jpg",
+  "huevos-de-codorniz-con-salsa-de-pesto": "gen-huevos-de-codorniz-con-salsa-de-pesto.jpg",
+  "gulas-a-la-bilbaina": "gen-gulas-a-la-bilbaina.jpg",
 };
 const ANCHORS: [number, number][] = [
   [0.5, 0.5],
