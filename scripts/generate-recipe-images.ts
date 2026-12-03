@@ -198,12 +198,24 @@ async function generateOne(r: Recipe): Promise<void> {
 
   if (!override && photo) {
     // Photo pipeline: real dish photo, light grade, brand overlay.
+    // Source blogs burn a large watermark ("thermorecetas") into the top of
+    // their photos (top ~28%, left or right corner). Drop the top 30% of the
+    // source before composing: the watermark always lives there and the dish
+    // stays intact. Fresh scraped photos get the same treatment automatically.
+    const pm = await sharp(photo).metadata();
+    const ph = pm.height ?? 0;
+    const pw = pm.width ?? 0;
+    const cropTop = Math.round(ph * 0.3);
+    const src =
+      cropTop > 0 && ph - cropTop > 100
+        ? await sharp(photo).extract({ left: 0, top: cropTop, width: pw, height: ph - cropTop }).toBuffer()
+        : photo;
     const saturation = 0.95 + (h2[0] / 255) * 0.15;
     const brightness = 0.97 + (h2[1] / 255) * 0.1;
     const zoom = 1 + (h1[0] / 255) * 0.12;
     const zw = Math.round(W * zoom);
     const zh = Math.round(H * zoom);
-    const filled = await sharp(photo)
+    const filled = await sharp(src)
       .resize(zw, zh, { fit: "cover", position: "centre" })
       .toBuffer();
     const m = await sharp(filled).metadata();
