@@ -214,6 +214,18 @@ const SLUG_ART: Record<string, string> = {
   "garbanzos-de-primavera": "gen-garbanzos-de-primavera.jpg",
   "pudin-de-sobaos-y-fresas": "gen-pudin-de-sobaos-y-fresas.jpg",
   "ensalada-de-arroz-y-yogur": "gen-ensalada-de-arroz-y-yogur.jpg",
+  "hummus-de-garbanzos": "gen-hummus-de-garbanzos.jpg",
+  "galletas-merceditas": "gen-galletas-merceditas.jpg",
+  "nidos-de-judias-verdes": "gen-nidos-de-judias-verdes.jpg",
+  "pure-de-patatas-italiano": "gen-pure-de-patatas-italiano.jpg",
+  "lenguas-de-gato": "gen-lenguas-de-gato.jpg",
+  "smoothie-de-platano": "gen-smoothie-de-platano.jpg",
+  "potaje-de-garbanzos-light": "gen-potaje-de-garbanzos-light.jpg",
+  "tarta-selva-negra": "gen-tarta-selva-negra.jpg",
+  "flautas-de-espinacas": "gen-flautas-de-espinacas.jpg",
+  "papa-alina": "gen-papa-alina.jpg",
+  "ensalada-de-patata-y-jamon": "gen-ensalada-de-patata-y-jamon.jpg",
+  "zumo-express-de-pomelo-y-mandarinas": "gen-zumo-express-de-pomelo-y-mandarinas.jpg",
 };
 const ANCHORS: [number, number][] = [
   [0.5, 0.5],
