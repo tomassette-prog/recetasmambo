@@ -15,4 +15,12 @@ describe("ratings aggregate", () => {
   it("returns an empty aggregate when there are no votes", () => {
     expect(aggregate([])).toEqual({ count: 0, average: null });
   });
+
+  it("handles Upstash flat HGETALL results ([field, value, ...])", () => {
+    expect(aggregate(["v1", "5", "v2", "3"])).toEqual({ count: 2, average: 4 });
+  });
+
+  it("ignores a trailing orphan value in a flat result", () => {
+    expect(aggregate(["v1", "5", "v2"])).toEqual({ count: 1, average: 5 });
+  });
 });

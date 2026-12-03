@@ -35,10 +35,20 @@ function validVoter(voterId: string): boolean {
   return /^[a-zA-Z0-9-]{1,64}$/.test(voterId);
 }
 
-export function aggregate(entries: (string | number)[][]): {
+export function aggregate(raw: (string | number)[] | (string | number)[][]): {
   count: number;
   average: number | null;
 } {
+  // Upstash REST returns HGETALL as a flat [field, value, ...] array; accept
+  // pre-chunked pairs as well.
+  const flat = raw.length > 0 && !Array.isArray(raw[0]);
+  const entries: (string | number)[][] = [];
+  if (flat) {
+    const src = raw as (string | number)[];
+    for (let i = 0; i + 1 < src.length; i += 2) entries.push([src[i], src[i + 1]]);
+  } else {
+    entries.push(...(raw as (string | number)[][]));
+  }
   const stars = entries
     .map(([, v]) => Number(v))
     .filter((n) => Number.isFinite(n) && n >= 1 && n <= 5);
@@ -56,7 +66,7 @@ export async function GET(request: Request): Promise<Response> {
     return Response.json({ ok: true, configured: false, count: 0, average: null });
   }
   try {
-    const entries = ((await redis(["HGETALL", `ratings:${slug}`])) as (string | number)[][]) ?? [];
+    const entries = ((await redis(["HGETALL", `ratings:${slug}`])) as (string | number)[]) ?? [];
     return Response.json({ ok: true, configured: true, ...aggregate(entries) });
   } catch {
     return Response.json({ ok: false, error: "Storage no disponible." }, { status: 502 });
@@ -90,7 +100,7 @@ export async function POST(request: Request): Promise<Response> {
 
   try {
     await redis(["HSET", `ratings:${slug}`, voterId, stars]);
-    const entries = ((await redis(["HGETALL", `ratings:${slug}`])) as (string | number)[][]) ?? [];
+    const entries = ((await redis(["HGETALL", `ratings:${slug}`])) as (string | number)[]) ?? [];
     return Response.json({ ok: true, configured: true, ...aggregate(entries) });
   } catch {
     return Response.json({ ok: false, error: "Storage no disponible." }, { status: 502 });
