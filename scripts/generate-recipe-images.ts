@@ -118,6 +118,18 @@ const SLUG_ART: Record<string, string> = {
   "bacalao-a-la-livornesa": "gen-bacalao-a-la-livornesa.jpg",
   "merluza-con-salsa-de-naranja": "gen-merluza-con-salsa-de-naranja.jpg",
   "sopa-depurativa-verde-intenso": "gen-sopa-depurativa-verde-intenso.jpg",
+  "rollo-de-carne-con-huevo-duro": "gen-rollo-de-carne-con-huevo-duro.jpg",
+  "rulo-de-cabra-a-la-plancha-con-mermelada-de-tomate": "gen-rulo-de-cabra-a-la-plancha-con-mermelada-de-tomate.jpg",
+  "lasana-de-acelgas-con-jamon-serrano": "gen-lasana-de-acelgas-con-jamon-serrano.jpg",
+  "tarta-piruleta": "gen-tarta-piruleta.jpg",
+  "crema-de-judias-verdes": "gen-crema-de-judias-verdes.jpg",
+  "pasta-con-salsa-de-tomate-casera-esparragos-y-atun": "gen-pasta-con-salsa-de-tomate-casera-esparragos-y-atun.jpg",
+  "plum-cake-de-manzanas-y-caramelo": "gen-plum-cake-de-manzanas-y-caramelo.jpg",
+  "polea-espolea-o-gachas-dulces": "gen-polea-espolea-o-gachas-dulces.jpg",
+  "pudin-de-bizcocho-genoves": "gen-pudin-de-bizcocho-genoves.jpg",
+  "truchas-asalmonadas-con-patatas": "gen-truchas-asalmonadas-con-patatas.jpg",
+  "mousse-de-yogur-griego-y-queso": "gen-mousse-de-yogur-griego-y-queso.jpg",
+  "guisantes-con-jamon-y-tomate": "gen-guisantes-con-jamon-y-tomate.jpg",
 };
 const ANCHORS: [number, number][] = [
   [0.5, 0.5],
