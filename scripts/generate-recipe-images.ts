@@ -262,6 +262,18 @@ const SLUG_ART: Record<string, string> = {
   "tacos-mexicanos": "gen-tacos-mexicanos.jpg",
   "sandwich-de-manzana-roquefort-y-nueces": "gen-sandwich-de-manzana-roquefort-y-nueces.jpg",
   "pan-de-molde-saludable": "gen-pan-de-molde-saludable.jpg",
+  "copa-de-aguacate-y-fresas": "gen-copa-de-aguacate-y-fresas.jpg",
+  "fondant-de-nubes": "gen-fondant-de-nubes.jpg",
+  "bizcochitos-integrales-de-naranja": "gen-bizcochitos-integrales-de-naranja.jpg",
+  "refresco-de-cerezas": "gen-refresco-de-cerezas.jpg",
+  "cheesecake-con-mermelada-de-ciruelas-y-nueces": "gen-cheesecake-con-mermelada-de-ciruelas-y-nueces.jpg",
+  "crema-de-verano-de-calabacin": "gen-crema-de-verano-de-calabacin.jpg",
+  "hogaza-con-masa-de-pan-enriquecida": "gen-hogaza-con-masa-de-pan-enriquecida.jpg",
+  "ensalada-de-verano-de-judias-blancas": "gen-ensalada-de-verano-de-judias-blancas.jpg",
+  "hummus-de-remolacha-con-crujiente-de-parmesano": "gen-hummus-de-remolacha-con-crujiente-de-parmesano.jpg",
+  "huevos-rellenos-de-mejillones": "gen-huevos-rellenos-de-mejillones.jpg",
+  "natillas-de-vainilla-con-espuma-de-leche-y-polvo-de-naranja": "gen-natillas-de-vainilla-con-espuma-de-leche-y-polvo-de-naranja.jpg",
+  "sopa-de-mayonesa-con-tortilla-de-patatas": "gen-sopa-de-mayonesa-con-tortilla-de-patatas.jpg",
 };
 const ANCHORS: [number, number][] = [
   [0.5, 0.5],
