@@ -286,6 +286,18 @@ const SLUG_ART: Record<string, string> = {
   "falafel-albondigas-vegetales-con-salsa-de-yogur": "gen-falafel-albondigas-vegetales-con-salsa-de-yogur.jpg",
   "pizza-naturale": "gen-pizza-naturale.jpg",
   "granizado-de-cafe-cremoso": "gen-granizado-de-cafe-cremoso.jpg",
+  "galletas-de-jengibre": "gen-galletas-de-jengibre.jpg",
+  "bavarois-de-gambas-y-langostinos": "gen-bavarois-de-gambas-y-langostinos.jpg",
+  "coliflor-a-la-napolitana": "gen-coliflor-a-la-napolitana.jpg",
+  "albondigas-al-vapor-con-salsa-de-pinones": "gen-albondigas-al-vapor-con-salsa-de-pinones.jpg",
+  "crema-de-chocolate-blanco": "gen-crema-de-chocolate-blanco.jpg",
+  "pina-colada": "gen-pina-colada.jpg",
+  "sopa-fria-de-apio-y-tomate": "gen-sopa-fria-de-apio-y-tomate.jpg",
+  "papillote-de-salmon-con-verduras": "gen-papillote-de-salmon-con-verduras.jpg",
+  "tarta-infantil-con-regalos": "gen-tarta-infantil-con-regalos.jpg",
+  "rape-al-vapor-con-salsa-de-tomate-y-hierbabuena": "gen-rape-al-vapor-con-salsa-de-tomate-y-hierbabuena.jpg",
+  "ensalada-de-pasta-con-salsa-ligera-de-queso": "gen-ensalada-de-pasta-con-salsa-ligera-de-queso.jpg",
+  "ensalada-de-garbanzos-con-alino-de-limon": "gen-ensalada-de-garbanzos-con-alino-de-limon.jpg",
 };
 const ANCHORS: [number, number][] = [
   [0.5, 0.5],
