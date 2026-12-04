@@ -274,6 +274,18 @@ const SLUG_ART: Record<string, string> = {
   "huevos-rellenos-de-mejillones": "gen-huevos-rellenos-de-mejillones.jpg",
   "natillas-de-vainilla-con-espuma-de-leche-y-polvo-de-naranja": "gen-natillas-de-vainilla-con-espuma-de-leche-y-polvo-de-naranja.jpg",
   "sopa-de-mayonesa-con-tortilla-de-patatas": "gen-sopa-de-mayonesa-con-tortilla-de-patatas.jpg",
+  "gazpacho-con-cerezas": "gen-gazpacho-con-cerezas.jpg",
+  "trenza-angelica": "gen-trenza-angelica.jpg",
+  "pastel-de-verduras-my-way": "gen-pastel-de-verduras-my-way.jpg",
+  "curry-de-pollo": "gen-curry-de-pollo.jpg",
+  "patatas-especiadas": "gen-patatas-especiadas.jpg",
+  "tortilla-de-calabacin": "gen-tortilla-de-calabacin.jpg",
+  "hamburguesas-de-salmon-con-salsa-de-mango": "gen-hamburguesas-de-salmon-con-salsa-de-mango.jpg",
+  "verduras-al-vapor-con-vinagreta-de-mostaza": "gen-verduras-al-vapor-con-vinagreta-de-mostaza.jpg",
+  "migas-con-chorizo-y-uvas": "gen-migas-con-chorizo-y-uvas.jpg",
+  "falafel-albondigas-vegetales-con-salsa-de-yogur": "gen-falafel-albondigas-vegetales-con-salsa-de-yogur.jpg",
+  "pizza-naturale": "gen-pizza-naturale.jpg",
+  "granizado-de-cafe-cremoso": "gen-granizado-de-cafe-cremoso.jpg",
 };
 const ANCHORS: [number, number][] = [
   [0.5, 0.5],
