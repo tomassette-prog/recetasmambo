@@ -250,6 +250,18 @@ const SLUG_ART: Record<string, string> = {
   "delicia-de-pollo-con-mayonesa": "gen-delicia-de-pollo-con-mayonesa.jpg",
   "zumo-de-sandia-y-fresas": "gen-zumo-de-sandia-y-fresas.jpg",
   prenaos: "gen-prenaos.jpg",
+  "calabacines-rellenos-de-carne-y-atun": "gen-calabacines-rellenos-de-carne-y-atun.jpg",
+  "pasteles-cremosos-de-kiwi": "gen-pasteles-cremosos-de-kiwi.jpg",
+  "bacalao-con-mayonesa-al-punto-de-naranja-y-pil-pil-de-patatas": "gen-bacalao-con-mayonesa-al-punto-de-naranja-y-pil-pil-de-patatas.jpg",
+  "suave-mousse-de-chocolate-sin-nata": "gen-suave-mousse-de-chocolate-sin-nata.jpg",
+  "habas-con-pimenton-de-la-vera": "gen-habas-con-pimenton-de-la-vera.jpg",
+  "medallones-de-ave-con-salsa-de-mostaza-y-guarnicion-de-manzana": "gen-medallones-de-ave-con-salsa-de-mostaza-y-guarnicion-de-manzana.jpg",
+  "pan-de-jamon": "gen-pan-de-jamon.jpg",
+  "frittata-mediterranea": "gen-frittata-mediterranea.jpg",
+  "bocaditos-de-espinacas": "gen-bocaditos-de-espinacas.jpg",
+  "tacos-mexicanos": "gen-tacos-mexicanos.jpg",
+  "sandwich-de-manzana-roquefort-y-nueces": "gen-sandwich-de-manzana-roquefort-y-nueces.jpg",
+  "pan-de-molde-saludable": "gen-pan-de-molde-saludable.jpg",
 };
 const ANCHORS: [number, number][] = [
   [0.5, 0.5],
