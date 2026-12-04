@@ -346,6 +346,18 @@ const SLUG_ART: Record<string, string> = {
   "pate-de-aceitunas-verdes-al-aroma-de-naranja": "gen-pate-de-aceitunas-verdes-al-aroma-de-naranja.jpg",
   "fusilli-con-verduras-y-frutos-secos": "gen-fusilli-con-verduras-y-frutos-secos.jpg",
   "calamares-rellenos-con-vinagreta-de-modena": "gen-calamares-rellenos-con-vinagreta-de-modena.jpg",
+  "pesto-rojo": "gen-pesto-rojo.jpg",
+  "tarta-de-requeson-o-ricota-y-peras": "gen-tarta-de-requeson-o-ricota-y-peras.jpg",
+  "crema-picante-de-lentejas-indias": "gen-crema-picante-de-lentejas-indias.jpg",
+  "coctel-de-langostinos-y-pera": "gen-coctel-de-langostinos-y-pera.jpg",
+  "calzone-de-espinacas": "gen-calzone-de-espinacas.jpg",
+  "zarangollo-revuelto-de-cebolla-huevos-y-calabacines": "gen-zarangollo-revuelto-de-cebolla-huevos-y-calabacines.jpg",
+  "batido-de-proteinas-al-aroma-de-vainilla": "gen-batido-de-proteinas-al-aroma-de-vainilla.jpg",
+  "consome-de-verduras": "gen-consome-de-verduras.jpg",
+  "patatas-para-guarnicion": "gen-patatas-para-guarnicion.jpg",
+  "pisto-de-caballa": "gen-pisto-de-caballa.jpg",
+  "albondigas-morunas": "gen-albondigas-morunas.jpg",
+  "cafe-irlandes": "gen-cafe-irlandes.jpg",
 };
 const ANCHORS: [number, number][] = [
   [0.5, 0.5],
