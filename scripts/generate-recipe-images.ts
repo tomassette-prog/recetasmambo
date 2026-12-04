@@ -322,6 +322,18 @@ const SLUG_ART: Record<string, string> = {
   "torta-de-harina-tostada-de-garbanzos": "gen-torta-de-harina-tostada-de-garbanzos.jpg",
   magdalenas: "gen-magdalenas.jpg",
   "migas-de-bacalao-confitado-sobre-mousse-de-berenjena-ahumada": "gen-migas-de-bacalao-confitado-sobre-mousse-de-berenjena-ahumada.jpg",
+  "crema-de-queso": "gen-crema-de-queso.jpg",
+  "guarnicion-de-ramilletes-de-coliflor-con-bechamel-y-jamon": "gen-guarnicion-de-ramilletes-de-coliflor-con-bechamel-y-jamon.jpg",
+  "flan-de-queso": "gen-flan-de-queso.jpg",
+  "pechuga-de-pollo-con-pimientos-del-piquillo": "gen-pechuga-de-pollo-con-pimientos-del-piquillo.jpg",
+  "tarta-de-tomates-cebolla-caramelizada-y-queso-feta": "gen-tarta-de-tomates-cebolla-caramelizada-y-queso-feta.jpg",
+  "arroz-de-verduras": "gen-arroz-de-verduras.jpg",
+  "judias-verdes-con-jamon": "gen-judias-verdes-con-jamon.jpg",
+  "mousse-de-alcachofas-y-anchoas": "gen-mousse-de-alcachofas-y-anchoas.jpg",
+  "cintas-de-pasta-y-verduras-con-salsa-de-queso": "gen-cintas-de-pasta-y-verduras-con-salsa-de-queso.jpg",
+  "rosas-de-pera-con-azucar-invertido-magdalenas": "gen-rosas-de-pera-con-azucar-invertido-magdalenas.jpg",
+  "leche-con-canela-y-limon": "gen-leche-con-canela-y-limon.jpg",
+  "espaguetis-con-tomate-natural-y-mozzarella": "gen-espaguetis-con-tomate-natural-y-mozzarella.jpg",
 };
 const ANCHORS: [number, number][] = [
   [0.5, 0.5],
