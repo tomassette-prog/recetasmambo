@@ -382,6 +382,18 @@ const SLUG_ART: Record<string, string> = {
   "mordiscos-de-dracula": "gen-mordiscos-de-dracula.jpg",
   "sombreros-de-bruja-de-chocolate": "gen-sombreros-de-bruja-de-chocolate.jpg",
   "tartar-de-salmon-ahumado": "gen-tartar-de-salmon-ahumado.jpg",
+  "sopa-de-ojos-saltones": "gen-sopa-de-ojos-saltones.jpg",
+  "tarta-sangrienta-de-frutos-rojos-para-halloween": "gen-tarta-sangrienta-de-frutos-rojos-para-halloween.jpg",
+  "murcielagos-de-queso": "gen-murcielagos-de-queso.jpg",
+  "sandwiches-tumba": "gen-sandwiches-tumba.jpg",
+  "arroz-meloso-con-calabaza": "gen-arroz-meloso-con-calabaza.jpg",
+  "plum-cake-de-platano-y-frutos-secos": "gen-plum-cake-de-platano-y-frutos-secos.jpg",
+  "albondigas-de-la-huerta-con-un-toque-de-miel": "gen-albondigas-de-la-huerta-con-un-toque-de-miel.jpg",
+  "guisantes-con-jamon-especiales": "gen-guisantes-con-jamon-especiales.jpg",
+  "mejillones-al-azafran": "gen-mejillones-al-azafran.jpg",
+  "carne-o-dulce-de-membrillo-con-azucar-moreno": "gen-carne-o-dulce-de-membrillo-con-azucar-moreno.jpg",
+  "mousse-de-atun": "gen-mousse-de-atun.jpg",
+  "crema-de-esparragos-blancos": "gen-crema-de-esparragos-blancos.jpg",
 };
 const ANCHORS: [number, number][] = [
   [0.5, 0.5],
