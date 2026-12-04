@@ -358,6 +358,18 @@ const SLUG_ART: Record<string, string> = {
   "pisto-de-caballa": "gen-pisto-de-caballa.jpg",
   "albondigas-morunas": "gen-albondigas-morunas.jpg",
   "cafe-irlandes": "gen-cafe-irlandes.jpg",
+  "roscos-de-vino-y-aceite": "gen-roscos-de-vino-y-aceite.jpg",
+  "pastel-de-puerros-setas-y-nueces-con-vinagreta-templada": "gen-pastel-de-puerros-setas-y-nueces-con-vinagreta-templada.jpg",
+  "pure-de-judias-pintas": "gen-pure-de-judias-pintas.jpg",
+  "pan-al-vapor": "gen-pan-al-vapor.jpg",
+  "rompope-el-ponche-de-las-clarisas": "gen-rompope-el-ponche-de-las-clarisas.jpg",
+  "brochetas-de-salmon-con-pesto-rojo": "gen-brochetas-de-salmon-con-pesto-rojo.jpg",
+  "albondigas-de-merluza-con-salsa-verde": "gen-albondigas-de-merluza-con-salsa-verde.jpg",
+  "petit-suisse-de-chocolate": "gen-petit-suisse-de-chocolate.jpg",
+  "ossobuco-en-salsa-sobre-cama-de-patatas-paja": "gen-ossobuco-en-salsa-sobre-cama-de-patatas-paja.jpg",
+  "crema-con-moras-y-pinones": "gen-crema-con-moras-y-pinones.jpg",
+  "bizcochos-de-soletilla": "gen-bizcochos-de-soletilla.jpg",
+  "albondigas-de-berenjena-y-parmesano": "gen-albondigas-de-berenjena-y-parmesano.jpg",
 };
 const ANCHORS: [number, number][] = [
   [0.5, 0.5],
