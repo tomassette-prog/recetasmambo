@@ -298,6 +298,18 @@ const SLUG_ART: Record<string, string> = {
   "rape-al-vapor-con-salsa-de-tomate-y-hierbabuena": "gen-rape-al-vapor-con-salsa-de-tomate-y-hierbabuena.jpg",
   "ensalada-de-pasta-con-salsa-ligera-de-queso": "gen-ensalada-de-pasta-con-salsa-ligera-de-queso.jpg",
   "ensalada-de-garbanzos-con-alino-de-limon": "gen-ensalada-de-garbanzos-con-alino-de-limon.jpg",
+  "brise-de-queso-con-brocoli-y-tomate": "gen-brise-de-queso-con-brocoli-y-tomate.jpg",
+  panacota: "gen-panacota.jpg",
+  "cocois-de-jamon-y-queso": "gen-cocois-de-jamon-y-queso.jpg",
+  "salsa-picante-de-cerezas": "gen-salsa-picante-de-cerezas.jpg",
+  "helado-de-leche-cacao-avellanas-y-azucar": "gen-helado-de-leche-cacao-avellanas-y-azucar.jpg",
+  "ensalada-marroqui-de-zanahorias": "gen-ensalada-marroqui-de-zanahorias.jpg",
+  "autentico-nestea": "gen-autentico-nestea.jpg",
+  "vichyssoise-de-tomate-a-la-hierbabuena": "gen-vichyssoise-de-tomate-a-la-hierbabuena.jpg",
+  "pollo-a-las-hierbas": "gen-pollo-a-las-hierbas.jpg",
+  "crema-de-aguacate-y-menta": "gen-crema-de-aguacate-y-menta.jpg",
+  "ensalada-de-pasta-con-salsa-raita": "gen-ensalada-de-pasta-con-salsa-raita.jpg",
+  fartons: "gen-fartons.jpg",
 };
 const ANCHORS: [number, number][] = [
   [0.5, 0.5],
