@@ -394,6 +394,18 @@ const SLUG_ART: Record<string, string> = {
   "carne-o-dulce-de-membrillo-con-azucar-moreno": "gen-carne-o-dulce-de-membrillo-con-azucar-moreno.jpg",
   "mousse-de-atun": "gen-mousse-de-atun.jpg",
   "crema-de-esparragos-blancos": "gen-crema-de-esparragos-blancos.jpg",
+  "tortillas-de-cebolla": "gen-tortillas-de-cebolla.jpg",
+  "tarta-salada-de-salchichas-y-guisantes": "gen-tarta-salada-de-salchichas-y-guisantes.jpg",
+  "sopa-india-de-yogur-y-curcuma": "gen-sopa-india-de-yogur-y-curcuma.jpg",
+  "filetes-rusos": "gen-filetes-rusos.jpg",
+  "pollo-con-patatas-en-bolsa-de-asar": "gen-pollo-con-patatas-en-bolsa-de-asar.jpg",
+  "crema-de-calabaza-con-jengibre-y-pasas": "gen-crema-de-calabaza-con-jengibre-y-pasas.jpg",
+  "semifrio-de-parmesano": "gen-semifrio-de-parmesano.jpg",
+  "mejillones-al-vapor-de-cerveza-en-escabeche-rojo": "gen-mejillones-al-vapor-de-cerveza-en-escabeche-rojo.jpg",
+  "flanes-de-platano-y-canela": "gen-flanes-de-platano-y-canela.jpg",
+  "ensalada-de-col-coleslaw": "gen-ensalada-de-col-coleslaw.jpg",
+  "risotto-con-esparragos-trigueros-boletus-confitados-y-crujiente-de-jamon": "gen-risotto-con-esparragos-trigueros-boletus-confitados-y-crujiente-de-jamon.jpg",
+  "macarrones-con-brocoli-y-queso-azul": "gen-macarrones-con-brocoli-y-queso-azul.jpg",
 };
 const ANCHORS: [number, number][] = [
   [0.5, 0.5],
