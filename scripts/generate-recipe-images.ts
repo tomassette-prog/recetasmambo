@@ -334,6 +334,18 @@ const SLUG_ART: Record<string, string> = {
   "rosas-de-pera-con-azucar-invertido-magdalenas": "gen-rosas-de-pera-con-azucar-invertido-magdalenas.jpg",
   "leche-con-canela-y-limon": "gen-leche-con-canela-y-limon.jpg",
   "espaguetis-con-tomate-natural-y-mozzarella": "gen-espaguetis-con-tomate-natural-y-mozzarella.jpg",
+  "huevos-benedict-con-esparragos": "gen-huevos-benedict-con-esparragos.jpg",
+  "mantequilla-aromatizada-con-cebollino": "gen-mantequilla-aromatizada-con-cebollino.jpg",
+  "papilla-de-frutas": "gen-papilla-de-frutas.jpg",
+  "revuelto-de-setas-bacon-y-queso": "gen-revuelto-de-setas-bacon-y-queso.jpg",
+  "pollo-con-salsa-de-limon-y-guisantes-salteados": "gen-pollo-con-salsa-de-limon-y-guisantes-salteados.jpg",
+  "amor-polenta-bizcocho-tipico-italiano": "gen-amor-polenta-bizcocho-tipico-italiano.jpg",
+  "batido-de-horchata-y-kiwi": "gen-batido-de-horchata-y-kiwi.jpg",
+  "calabacines-rellenos-al-cava-y-romero": "gen-calabacines-rellenos-al-cava-y-romero.jpg",
+  "mayonesa-de-tofu": "gen-mayonesa-de-tofu.jpg",
+  "pate-de-aceitunas-verdes-al-aroma-de-naranja": "gen-pate-de-aceitunas-verdes-al-aroma-de-naranja.jpg",
+  "fusilli-con-verduras-y-frutos-secos": "gen-fusilli-con-verduras-y-frutos-secos.jpg",
+  "calamares-rellenos-con-vinagreta-de-modena": "gen-calamares-rellenos-con-vinagreta-de-modena.jpg",
 };
 const ANCHORS: [number, number][] = [
   [0.5, 0.5],
