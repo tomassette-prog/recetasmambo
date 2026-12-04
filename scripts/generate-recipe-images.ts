@@ -310,6 +310,18 @@ const SLUG_ART: Record<string, string> = {
   "crema-de-aguacate-y-menta": "gen-crema-de-aguacate-y-menta.jpg",
   "ensalada-de-pasta-con-salsa-raita": "gen-ensalada-de-pasta-con-salsa-raita.jpg",
   fartons: "gen-fartons.jpg",
+  "tartaletas-de-morcilla-y-huevos-de-codorniz": "gen-tartaletas-de-morcilla-y-huevos-de-codorniz.jpg",
+  "pastel-de-pina-invertido": "gen-pastel-de-pina-invertido.jpg",
+  "minestrone-de-verano-con-pesto-a-la-genovesa": "gen-minestrone-de-verano-con-pesto-a-la-genovesa.jpg",
+  "albondigas-de-cordero-rellenas-de-mozarella": "gen-albondigas-de-cordero-rellenas-de-mozarella.jpg",
+  "macarrones-fussion": "gen-macarrones-fussion.jpg",
+  "harina-tostada-de-garbanzos": "gen-harina-tostada-de-garbanzos.jpg",
+  "tartaletas-de-frutas": "gen-tartaletas-de-frutas.jpg",
+  "daiquiri-de-sandia": "gen-daiquiri-de-sandia.jpg",
+  "arroz-al-horno-de-cocido-madrileno": "gen-arroz-al-horno-de-cocido-madrileno.jpg",
+  "torta-de-harina-tostada-de-garbanzos": "gen-torta-de-harina-tostada-de-garbanzos.jpg",
+  magdalenas: "gen-magdalenas.jpg",
+  "migas-de-bacalao-confitado-sobre-mousse-de-berenjena-ahumada": "gen-migas-de-bacalao-confitado-sobre-mousse-de-berenjena-ahumada.jpg",
 };
 const ANCHORS: [number, number][] = [
   [0.5, 0.5],
