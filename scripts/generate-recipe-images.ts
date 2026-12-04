@@ -370,6 +370,18 @@ const SLUG_ART: Record<string, string> = {
   "crema-con-moras-y-pinones": "gen-crema-con-moras-y-pinones.jpg",
   "bizcochos-de-soletilla": "gen-bizcochos-de-soletilla.jpg",
   "albondigas-de-berenjena-y-parmesano": "gen-albondigas-de-berenjena-y-parmesano.jpg",
+  "mini-hamburguesitas-gourmet": "gen-mini-hamburguesitas-gourmet.jpg",
+  "penne-rigate-all-arrabbiata": "gen-penne-rigate-all-arrabbiata.jpg",
+  "bomba-de-chocolate": "gen-bomba-de-chocolate.jpg",
+  "crema-de-zanahoria-y-apio": "gen-crema-de-zanahoria-y-apio.jpg",
+  "huevos-rellenos-arana": "gen-huevos-rellenos-arana.jpg",
+  "tarta-salada-de-otono": "gen-tarta-salada-de-otono.jpg",
+  "galletas-de-mantequilla-y-chocolate-con-forma-de-calabaza-para-halloween": "gen-galletas-de-mantequilla-y-chocolate-con-forma-de-calabaza-para-halloween.jpg",
+  "bolitas-de-arroz-halloween": "gen-bolitas-de-arroz-halloween.jpg",
+  "canelones-de-atun": "gen-canelones-de-atun.jpg",
+  "mordiscos-de-dracula": "gen-mordiscos-de-dracula.jpg",
+  "sombreros-de-bruja-de-chocolate": "gen-sombreros-de-bruja-de-chocolate.jpg",
+  "tartar-de-salmon-ahumado": "gen-tartar-de-salmon-ahumado.jpg",
 };
 const ANCHORS: [number, number][] = [
   [0.5, 0.5],
