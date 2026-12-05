@@ -100485,5 +100485,544 @@
     },
     "fuente_url": "https://www.thermorecetas.com/rollitos-de-calabacin-rellenos-de-queso-feta-y-aceitunas-negras/",
     "creado_en": "2026-12-04"
+  },
+  {
+    "id": "add1db40-13ce-4ad8-9ba2-7963a38312c4",
+    "slug": "coca-de-alcachofa-y-pimientos",
+    "titulo": "Coca de alcachofa y pimientos",
+    "descripcion": "Coca de alcachofa y pimientos: receta de verduras para 3 personas con un tiempo total de 82 min. Ingredientes principales: harina de fuerza, aceite de oliva, agua mineral. Los 8 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/coca-de-alcachofa-y-pimientos.jpg",
+    "categoria": "verduras",
+    "tiempo_total_min": 82,
+    "comensales": 3,
+    "dificultad": "Difícil",
+    "ingredientes": [
+      "160 g de harina de fuerza",
+      "75 g de aceite de oliva",
+      "70 g de agua mineral",
+      "10 g de levadura prensada",
+      "1 pimiento rojo",
+      "1 pimiento verde",
+      "1 alcachofa",
+      "1 cebolla",
+      "Aceite de oliva",
+      "Sal y pimienta"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Poner en la jarra el agua mineral y el aceite, calentar durante 2 minutos, 37 °C, velocidad 1. Agregar la levadura prensada y mezclar durante 5 segundos, velocidad 5.",
+        "accesorio": "Cuchillas",
+        "velocidad": 1,
+        "temperatura_c": 37,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 2.08,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Abrir la jarra e incorporar la harina alrededor de la cuchilla. Mezclar durante 10 segundos, velocidad 5. Y amasar durante 5 minutos, jarra cerrado, Cuchara MamboMix, velocidad 3. Durante el amasado comprobar que la mezcla se ha convertido en una bola y que se separa bien de las paredes de la jarra. De lo contrario se puede añadir através del abertura de la tapa 1 cucharada más de harina.",
+        "accesorio": "Cuchara MamboMix",
+        "velocidad": 3,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 5.17,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "«Modo espiga» de Thermomix: Cuchara MamboMix a velocidad 3 (máximo documentado para amasar; equivalencia sin cifra oficial)."
+        ]
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Retirar y reservar la masa tapada, con un paño húmedo, durante 45 minutos.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 45,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "Antes de que termine el tiempo de reposo podemos empezar con el resto de la preparación. Lo primero será precalentar el horno a 180 °C.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "horno",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Paso de horno: se programa en el horno, no en la Mambo.",
+          "Horno a 180 °C."
+        ]
+      },
+      {
+        "paso_numero": 5,
+        "instruccion": "Lavar y cortar los pimientos en cudraditos. Cortar la cebolla en plumas. Retirar las hojas exteriores de la alcachofa hasta llegar al corazón que ya estarán más blandas. Cortar las puntas y partirla a la mitad. Retirar el heno central y cortar cada mitad en 4 trozos.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 6,
+        "instruccion": "Extender la masa sobre una bandeja de horno. Se puede hacer con los dedos porque es muy blanda y se trabaja bien. Colocar encima todas las hortalizas. Salpimentar al gusto y rociar con un chorrito de aceite de oliva virgen.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 7,
+        "instruccion": "Introducir en la altura media de horno y hornear durante 25 o 30 minutos, hasta que los bordes estén dorados y las hortalizas se vean rendidas.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 25,
+        "tiempo_max_minutos": 30,
+        "tipo_paso": "horno",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Paso de horno: se programa en el horno, no en la Mambo."
+        ]
+      },
+      {
+        "paso_numero": 8,
+        "instruccion": "Retirar y dejar templar unos minutos antes de cortar en raciones y servir.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "baja",
+        "sin_convertir": true,
+        "notas_conversion": [
+          "El texto menciona un tiempo que no se ha podido convertir; revisar manualmente."
+        ]
+      }
+    ],
+    "nutricion": {
+      "kcal": 452,
+      "proteinas_g": 6.8,
+      "grasas_g": 25.8,
+      "carbohidratos_g": 48.6,
+      "estimada": true
+    },
+    "fuente_url": "https://www.thermorecetas.com/coca-de-alcachofa-y-pimientos/",
+    "creado_en": "2026-12-05"
+  },
+  {
+    "id": "70a45d75-318b-4f86-847f-76dfe7436359",
+    "slug": "tarta-de-chocolate-sin-harina",
+    "titulo": "Tarta de chocolate sin harina",
+    "descripcion": "Tarta de chocolate sin harina: receta de postre para 8 personas con un tiempo total de 46 min. Ingredientes principales: 6 huevos frescos (en 4 de ellos tendremos que separar las yemas de las claras), chocolate (del que se suele utilizar para hacer la cobertura de las tartas), mantequilla. Los 7 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/tarta-de-chocolate-sin-harina.jpg",
+    "categoria": "postres",
+    "tiempo_total_min": 46,
+    "comensales": 8,
+    "dificultad": "Media",
+    "ingredientes": [
+      "6 huevos frescos (en 4 de ellos tendremos que separar las yemas de las claras)",
+      "400 g de chocolate (del que se suele utilizar para hacer la cobertura de las tartas)",
+      "200 g de mantequilla",
+      "130 g de azúcar",
+      "Algo para decorar: chocolate en polvo, frutos rojos, azúcar…"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Empezamos derritiendo el chocolate y la mantequilla al baño maría, utilizando un bol y un cazo con agua. Sacamos y reservamos.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Separamos las claras de las yemas de cuatros de los huevos que vamos a utilizar. Montamos las claras a punto de nieve. Para ello, ponemos la Mariposa en las cuchillas y las claras, si queremos con una pizca de sal. Batimos a 37 °C durante 4 minutos, en velocidad 4 (antes velocidad 3 1/2). Lo ponemos en un bol y reservamos.",
+        "accesorio": "Mariposa",
+        "velocidad": 4,
+        "temperatura_c": 37,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 4,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "La Thermomix indicaba velocidad 3 1/2; la Mambo solo admite velocidades enteras (redondeado al entero más cercano).",
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Ahora ponemos en la jarra el azúcar, las yemas y dos huevos enteros. Programamos 2 minutos, velocidad 3. Añadimos esta mezcla al chocolate y la mantequilla fundidos cuando estos últimos estén templados. Mezclamos ayudándonos de la espátula e incorporamos también las claras a punto de nieve. Seguimos mezclando con movimientos envolventes.",
+        "accesorio": "Cuchillas",
+        "velocidad": 3,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 2,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "Cuando esté todo bien integrado, tres cuartas partes de esta mezcla la ponemos en un molde desmoldable apto para horno que habremos untado previamente con un poco de mantequilla. Horneamos en horno previamente precalentado a 180 °C, a esa temperatura y durante 35 o 40 minutos.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 35,
+        "tiempo_max_minutos": 40,
+        "tipo_paso": "horno",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Paso de horno: se programa en el horno, no en la Mambo.",
+          "Horno a 180 °C."
+        ]
+      },
+      {
+        "paso_numero": 5,
+        "instruccion": "Cuando esté listo lo sacamos del horno y vertemos sobre nuestro bizcocho o tarta (aún sin desmoldar) la mezcla que nos quedaba.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 6,
+        "instruccion": "Lo metemos en la nevera y desmoldamos pasadas unas horas.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "baja",
+        "sin_convertir": true,
+        "notas_conversion": [
+          "El texto menciona un tiempo que no se ha podido convertir; revisar manualmente."
+        ]
+      },
+      {
+        "paso_numero": 7,
+        "instruccion": "Decoramos como prefiramos y ¡listo para servir!",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      }
+    ],
+    "nutricion": {
+      "kcal": 568,
+      "proteinas_g": 7.4,
+      "grasas_g": 40.3,
+      "carbohidratos_g": 44.2,
+      "estimada": true
+    },
+    "fuente_url": "https://www.thermorecetas.com/tarta-de-chocolate-sin-harina/",
+    "creado_en": "2026-12-05"
+  },
+  {
+    "id": "82f54f18-265f-4be1-a803-0039c270c8ed",
+    "slug": "rodaballo-al-vapor-con-uvas-en-salsa-de-vino-blanco",
+    "titulo": "Rodaballo al vapor con uvas en salsa de vino blanco",
+    "descripcion": "Rodaballo al vapor con uvas en salsa de vino blanco: receta de pescado para 4 personas con un tiempo total de 21 min. Ingredientes principales: 1 rodaballo (1, 5 kg aprox.) limpio y en cuatro filetes, sin espinas, vino blanco seco, 3 zanahorias (120 g aprox.). Los 14 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/rodaballo-al-vapor-con-uvas-en-salsa-de-vino-blanco.jpg",
+    "categoria": "pescados",
+    "tiempo_total_min": 21,
+    "comensales": 4,
+    "dificultad": "Difícil",
+    "ingredientes": [
+      "1 rodaballo (1, 5 kg aprox.) limpio y en cuatro filetes, sin espinas.",
+      "200 g de vino blanco seco",
+      "3 zanahorias (120 g aprox.)",
+      "1 cebolla tierna (50 g aprox.)",
+      "10 espárragos verdes",
+      "150 g de uvas blancas",
+      "1 puerro",
+      "75 g de mantequilla",
+      "100 g de nata líquida para cocinar",
+      "medio cubito de caldo de pescado",
+      "una cucharada de aceite (20 ml)",
+      "sal y pimienta"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Separamos una de las capas exteriores del puerro y cortamos, a lo largo, 10 tiritas finas (2 de repuesto por si se rompe alguna)",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Del resto del puerro, cortamos en trozos grandes la parte blanca. La verde, no la usaremos.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Pelamos las zanahorias y cortamos 8 bastoncitos de una de ellas. Reservamos el resto.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "Cortamos la cebolla en 8 bastoncitos y reservamos el resto.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 5,
+        "instruccion": "Cortamos los filetes de rodaballo por la mitad a lo largo y lo salpimentamos.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 6,
+        "instruccion": "Ponemos sobre cada filete un bastoncito de zanahoria, uno de cebolla y un trozo de espárrago. Los enrollamos y los atamos con la cinta de puerro. Los colocamos en el recipiente Vaporera de dos niveles, en la parte inferior, los regamos con un chorrito de aceite y ponemos a su alrededor el resto de espárragos troceados y las uvas. Tapamos y reservamos.",
+        "accesorio": "Vaporera",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "baja",
+        "sin_convertir": true,
+        "notas_conversion": [
+          "El texto original no indica velocidad de la Mambo; hay que revisar manualmente.",
+          "El texto original no indica tiempo de programación; hay que revisar manualmente."
+        ]
+      },
+      {
+        "paso_numero": 7,
+        "instruccion": "Introducimos en la jarra, en grandes trozos, el puerro, la cebolla y las zanahorias reservadas. Trituramos durante 5 segundos a velocidad 5.",
+        "accesorio": "Cuchillas",
+        "velocidad": 5,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.08,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 8,
+        "instruccion": "Bajamos los restos de las paredes. Añadimos una cucharada de aceite y 20 g de mantequilla. Sofreímos durante 5 minutos, 100 °C, velocidad 1.",
+        "accesorio": "Cuchillas",
+        "velocidad": 1,
+        "temperatura_c": 100,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 5,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 9,
+        "instruccion": "Añadimos el vino y el medio cubito. Colocamos la Vaporera de dos niveles en su sitio. Programamos 12 minutos, 120 °C con la Vaporera de dos niveles, velocidad 1.",
+        "accesorio": "Vaporera",
+        "velocidad": 1,
+        "temperatura_c": 120,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 12,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "«Temperatura Varoma» de Thermomix ≈ 120 °C (equivalencia NO VERIFICADA; el texto reescrito no permite distinguirla de un 120 °C explícito).",
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 10,
+        "instruccion": "Al finalizar, retiramos la Vaporera de dos niveles y lo dejamos tapado.",
+        "accesorio": "Vaporera",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 11,
+        "instruccion": "Trituramos durante 1 minuto subiendo la velocidad de forma progresiva hasta 5 (ajústala a mano: la Mambo no tiene velocidad progresiva)/10.",
+        "accesorio": "Cuchillas",
+        "velocidad": 5,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 1,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Velocidad progresiva 5: la Mambo no la programa; ajusta la velocidad a mano en 1 tramo."
+        ],
+        "velocidad_progresiva": [
+          5
+        ]
+      },
+      {
+        "paso_numero": 12,
+        "instruccion": "Añadimos la nata, sal y pimienta al gusto. Cocemos durante 2 minutos, 100 °C, velocidad 2.",
+        "accesorio": "Cuchillas",
+        "velocidad": 2,
+        "temperatura_c": 100,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 2,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 13,
+        "instruccion": "Añadimos la mantequilla y programamos 1 minuto a velocidad 4.",
+        "accesorio": "Cuchillas",
+        "velocidad": 4,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 1,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 14,
+        "instruccion": "Servimos los rollitos acompañados de la salsa y la guarnición de uvas y espárragos.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      }
+    ],
+    "nutricion": {
+      "kcal": 338,
+      "proteinas_g": 1.5,
+      "grasas_g": 27.8,
+      "carbohidratos_g": 13.2,
+      "estimada": true
+    },
+    "fuente_url": "https://www.thermorecetas.com/rodaballo-al-vapor-con-uvas-en-salsa-de-vino-blanco/",
+    "creado_en": "2026-12-05"
   }
 ]
