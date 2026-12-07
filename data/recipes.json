@@ -101460,5 +101460,559 @@
     },
     "fuente_url": "https://www.thermorecetas.com/solomillo-relleno-con-salsa-de-piquillos/",
     "creado_en": "2026-12-06"
+  },
+  {
+    "id": "7fd25d10-0766-4851-83a8-cf4deeb93d03",
+    "slug": "estofado-de-verduras-con-jamon-calabaza-y-champinon",
+    "titulo": "Estofado de verduras con jamón, calabaza y champiñón",
+    "descripcion": "Estofado de verduras con jamón, calabaza y champiñón: receta de carne para 4 personas con un tiempo total de 27 min. Ingredientes principales: ajo, jamón serrano en taquitos, calabaza. Los 5 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/estofado-de-verduras-con-jamon-calabaza-y-champinon.jpg",
+    "categoria": "carnes",
+    "tiempo_total_min": 27,
+    "comensales": 4,
+    "dificultad": "Media",
+    "ingredientes": [
+      "2 dientes de ajo",
+      "100 g de jamón serrano en taquitos",
+      "200 g de calabaza",
+      "70 g de zanahoria",
+      "1 puerro",
+      "1 tomate (150 g aprox.)",
+      "1 cebolla (150 g aprox)",
+      "8 champiñones",
+      "700 g de agua",
+      "una cucharadita (de café) de sal.",
+      "30 g de aceite de oliva"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Introducimos en en la jarra los ajos, el tomate y el aceite y troceamos 5 segundos a velocidad 7.",
+        "accesorio": "Cuchillas",
+        "velocidad": 7,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.08,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Bajamos los restos de las paredes y añadimos el jamón. Sofreímos durante 7 minutos, 120 °C con la Vaporera de dos niveles, velocidad 1. Sacamos y reservamos.",
+        "accesorio": "Vaporera",
+        "velocidad": 1,
+        "temperatura_c": 120,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 7,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "«Temperatura Varoma» de Thermomix ≈ 120 °C (equivalencia NO VERIFICADA; el texto reescrito no permite distinguirla de un 120 °C explícito).",
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Sin lavar la jarra, introducimos las verduras peladas y a grandes trozos. Troceamos durante 5 segundos a velocidad 4.",
+        "accesorio": "Cuchillas",
+        "velocidad": 4,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.08,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "Añadimos el agua, la sal y el sofrito reservado. Cocemos durante 20 minutos, 120 °C con la Vaporera de dos niveles, velocidad 1. Con cubilete.",
+        "accesorio": "Vaporera",
+        "velocidad": 1,
+        "temperatura_c": 120,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 20,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "«Temperatura Varoma» de Thermomix ≈ 120 °C (equivalencia NO VERIFICADA; el texto reescrito no permite distinguirla de un 120 °C explícito).",
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 5,
+        "instruccion": "Y listo para servir.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      }
+    ],
+    "nutricion": {
+      "kcal": 174,
+      "proteinas_g": 9.1,
+      "grasas_g": 11.5,
+      "carbohidratos_g": 10.4,
+      "estimada": true
+    },
+    "fuente_url": "https://www.thermorecetas.com/estofado-de-verduras-con-jamon-calabaza-y-champinon/",
+    "creado_en": "2026-12-07"
+  },
+  {
+    "id": "dff594c8-5e10-48f5-a2da-5a9b1111ab19",
+    "slug": "risotto-con-gambas-a-la-sidra",
+    "titulo": "Risotto con gambas a la sidra",
+    "descripcion": "Risotto con gambas a la sidra: receta de arroces para 4 personas con un tiempo total de 31 min. Ingredientes principales: r de gambas (pueden ser frescas o congeladas), r de queso parmesano, r de cebolleta. Los 8 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/risotto-con-gambas-a-la-sidra.jpg",
+    "categoria": "arroces",
+    "tiempo_total_min": 31,
+    "comensales": 4,
+    "dificultad": "Difícil",
+    "ingredientes": [
+      "200 gr de gambas (pueden ser frescas o congeladas)",
+      "200 gr de queso parmesano",
+      "150 gr de cebolleta",
+      "2 ajos",
+      "140 gr de mantequilla",
+      "250 gr de arroz",
+      "250 gr de sidra",
+      "600 gr de caldo de pollo",
+      "Sal al gusto",
+      "250 gr de nata para cocinar",
+      "Pimienta para espolvorear al final"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Ponemos el queso en trozos y rallamos 15 segundos, a velocidad 7. Retiramos y reservamos (lo pondremos cuando ya esté terminado y servido el risotto).",
+        "accesorio": "Cuchillas",
+        "velocidad": 7,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.25,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Sin lavar la jarra ponemos la cebolleta y los ajos y trituramos 4 segundos, velocidad 5.",
+        "accesorio": "Cuchillas",
+        "velocidad": 5,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.07,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Añadimos la mantequilla y programamos 7 minutos, 120 °C con la Vaporera de dos niveles, velocidad 1.",
+        "accesorio": "Vaporera",
+        "velocidad": 1,
+        "temperatura_c": 120,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 7,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "«Temperatura Varoma» de Thermomix ≈ 120 °C (equivalencia NO VERIFICADA; el texto reescrito no permite distinguirla de un 120 °C explícito).",
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "Colocamos la Mariposa en las cuchillas y añadimos el arroz. Programamos 2 minutos, 120 °C con la Vaporera de dos niveles, con la Cuchara MamboMix (función SlowMambo) y velocidad 1.",
+        "accesorio": "Vaporera",
+        "velocidad": 1,
+        "temperatura_c": 120,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 2,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "«Giro a la izquierda» de Thermomix: con la Cuchara MamboMix (función SlowMambo). El manual de la Mambo no documenta un giro inverso como tal (NO VERIFICADO).",
+          "«Temperatura Varoma» de Thermomix ≈ 120 °C (equivalencia NO VERIFICADA; el texto reescrito no permite distinguirla de un 120 °C explícito).",
+          "«Velocidad cuchara» de Thermomix: Cuchara MamboMix a velocidad 1 (equivalencia conservadora, sin cifra oficial).",
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 5,
+        "instruccion": "Agregamos la sidra, el caldo de pollo y la sal. Programamos 18 minutos, 100 °C, con la Cuchara MamboMix (función SlowMambo) y velocidad 1. Cuando falten 3 minutos para que termine el tiempo añadimos las gambas.",
+        "accesorio": "Cuchara MamboMix",
+        "velocidad": 1,
+        "temperatura_c": 100,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 21,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "«Giro a la izquierda» de Thermomix: con la Cuchara MamboMix (función SlowMambo). El manual de la Mambo no documenta un giro inverso como tal (NO VERIFICADO).",
+          "«Velocidad cuchara» de Thermomix: Cuchara MamboMix a velocidad 1 (equivalencia conservadora, sin cifra oficial).",
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 6,
+        "instruccion": "Añadimos la nata por el abertura de la tapa y programamos 1 minuto, 100 °C, con la Cuchara MamboMix (función SlowMambo) y velocidad 1.",
+        "accesorio": "Cuchara MamboMix",
+        "velocidad": 1,
+        "temperatura_c": 100,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 1,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "«Giro a la izquierda» de Thermomix: con la Cuchara MamboMix (función SlowMambo). El manual de la Mambo no documenta un giro inverso como tal (NO VERIFICADO).",
+          "«Velocidad cuchara» de Thermomix: Cuchara MamboMix a velocidad 1 (equivalencia conservadora, sin cifra oficial).",
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 7,
+        "instruccion": "Echamos el queso parmesano rallado y mezclamos con la espátula. Seguidamente lo vertemos en un fuente y espolvoreamos con pimienta negra.",
+        "accesorio": "Cuchillas",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 8,
+        "instruccion": "Servimos inmediatamente.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      }
+    ],
+    "nutricion": {
+      "kcal": 900,
+      "proteinas_g": 29.2,
+      "grasas_g": 62.5,
+      "carbohidratos_g": 54.5,
+      "estimada": true
+    },
+    "fuente_url": "https://www.thermorecetas.com/risotto-con-gambas-la-sidra/",
+    "creado_en": "2026-12-07"
+  },
+  {
+    "id": "9c4ba374-1737-4e23-8e7a-6544ffa2b61f",
+    "slug": "colita-de-salmon-al-horno-sobre-cama-de-espinacas-a-la-crema",
+    "titulo": "Colita de salmón al horno sobre cama de espinacas a la crema",
+    "descripcion": "Colita de salmón al horno sobre cama de espinacas a la crema: receta de pescado para 4 personas con un tiempo total de 48 min. Ingredientes principales: 1 cola de salmón de unos 600-700 gr abierta por la mitad y sin espinas ni piel, Eneldo, Sal. Los 8 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/colita-de-salmon-al-horno-sobre-cama-de-espinacas-a-la-crema.jpg",
+    "categoria": "pescados",
+    "tiempo_total_min": 48,
+    "comensales": 4,
+    "dificultad": "Difícil",
+    "ingredientes": [
+      "1 cola de salmón de unos 600-700 gr abierta por la mitad y sin espinas ni piel.",
+      "Eneldo",
+      "Sal",
+      "Pimienta",
+      "Aceite de oliva",
+      "1-2 dientes de ajo",
+      "300 gr de espinacas congeladas (previamente descongeladas)",
+      "35 gr de aceite de oliva virgen extra",
+      "1/2 cucharadita de sal",
+      "30 gr de harina",
+      "300 gr de leche",
+      "15 gr de mantequilla",
+      "un pellizco de nuez moscada",
+      "un pellizco de pimienta"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Dejamos el salmón con la sal, la pimienta y el eneldo. Lo cocinamos en el horno a 180 °C durante 15 minutos.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 15,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "horno",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Paso de horno: se programa en el horno, no en la Mambo.",
+          "Horno a 180 °C."
+        ]
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "En esos 15 minutos que se está cocinando el salmón, prepararemos las espinacas a la crema.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 15,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "baja",
+        "sin_convertir": true,
+        "notas_conversion": [
+          "El texto original no indica velocidad de la Mambo; hay que revisar manualmente."
+        ]
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Descongelamos las espinacas, las escurrimos bien y secamos con papel de cocina.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "Ponemos los ajos en la jarra y programamos 5 segundos, velocidad 7. Bajamos los restos de ajo hacia las cuchillas y añadimos el aceite, programamos 5 minutos, 120 °C con la Vaporera de dos niveles, velocidad 2.",
+        "accesorio": "Vaporera",
+        "velocidad": 7,
+        "temperatura_c": 120,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 5.08,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "«Temperatura Varoma» de Thermomix ≈ 120 °C (equivalencia NO VERIFICADA; el texto reescrito no permite distinguirla de un 120 °C explícito).",
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 5,
+        "instruccion": "Añadimos las espinacas y la sal. Programamos 5 minutos, 120 °C con la Vaporera de dos niveles, con la Cuchara MamboMix (función SlowMambo) y Cuchara MamboMix, velocidad 1.",
+        "accesorio": "Vaporera",
+        "velocidad": 1,
+        "temperatura_c": 120,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 5,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "«Giro a la izquierda» de Thermomix: con la Cuchara MamboMix (función SlowMambo). El manual de la Mambo no documenta un giro inverso como tal (NO VERIFICADO).",
+          "«Temperatura Varoma» de Thermomix ≈ 120 °C (equivalencia NO VERIFICADA; el texto reescrito no permite distinguirla de un 120 °C explícito).",
+          "«Velocidad cuchara» de Thermomix: Cuchara MamboMix a velocidad 1 (equivalencia conservadora, sin cifra oficial).",
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 6,
+        "instruccion": "Añadimos la harina y rehogamos 1 minuto, 100 °C, velocidad 2.",
+        "accesorio": "Cuchillas",
+        "velocidad": 2,
+        "temperatura_c": 100,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 1,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 7,
+        "instruccion": "Echamos la leche, la mantequilla, la pimienta y la nuez moscada. Programamos 7 minutos, 100 °C, velocidad 2.",
+        "accesorio": "Cuchillas",
+        "velocidad": 2,
+        "temperatura_c": 100,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 7,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 8,
+        "instruccion": "Servimos las espinacas como base y encima el salmón. Cuidado con no cocinar demasiado el salmón para que no se nos quede seco por dentro ¿ok?",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "baja",
+        "sin_convertir": true,
+        "notas_conversion": [
+          "El texto original no indica velocidad de la Mambo; hay que revisar manualmente.",
+          "El texto original no indica tiempo de programación; hay que revisar manualmente."
+        ]
+      }
+    ],
+    "nutricion": {
+      "kcal": 545,
+      "proteinas_g": 40.4,
+      "grasas_g": 37.4,
+      "carbohidratos_g": 12,
+      "estimada": true
+    },
+    "fuente_url": "https://www.thermorecetas.com/colita-de-salmon-al-horno-sobre-cama-de-espinacas-la-crema/",
+    "creado_en": "2026-12-07"
+  },
+  {
+    "id": "062a6e6a-9cd9-4577-aaa0-87e6c832db5e",
+    "slug": "rosca-de-carnaval",
+    "titulo": "Rosca de carnaval",
+    "descripcion": "Rosca de carnaval: receta de pan o masa para 12 personas con un tiempo total de 102 min. Ingredientes principales: agua templada, levadura prensada fresca, harina de repostería. Los 4 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/rosca-de-carnaval.jpg",
+    "categoria": "panes-masas",
+    "tiempo_total_min": 102,
+    "comensales": 12,
+    "dificultad": "Fácil",
+    "ingredientes": [
+      "70 g de agua templada",
+      "25 g de levadura prensada fresca",
+      "50 g de harina de repostería",
+      "180 g de leche entera",
+      "30 g de mantequilla, a temperatura ambiente",
+      "65 g de azúcar",
+      "1 huevo",
+      "400 g de harina de fuerza (y un poco más para trabajar la masa)",
+      "1 pellizco de sal",
+      "70 g de azúcar moreno",
+      "1 cucharadita de canela molida",
+      "90 g de nueces en mitades",
+      "70 g de harina de repostería",
+      "25 g de uvas pasas sin semillas",
+      "70 g de mantequilla a temperatura ambiente, en trozos",
+      "1½ cucharaditas de agua",
+      "6 gotas de colorante alimentario: 2 gotas de colorante morado, 2 gotas de colorante verde y 2 gotas de colorante amarillo",
+      "6 cucharadas de azúcar",
+      "20 g de clara de huevo pasteurizada",
+      "75 g de azúcar glas"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Colocamos un bol sobre la tapa del Mambo y pulsamos la función balanza. Ponemos en el bol el agua, la levadura y la harina. Mezclamos bien con una cuchara y dejamos fermentar durante 15 minutos aprox.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 15,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "En la jarra ponemos la leche y la mantequilla. Programamos 1 minuto, 37 °C y velocidad 2. Añadimos el azúcar, el huevo, la harina, la sal y el fermento reservado. Programamos 30 segundos, a velocidad 4 y, seguidamente, programamos 2 minutos, función espiga. Ponemos la masa en un bol espolvoreado con harina, tapamos con film transparente y dejamos reposar hasta que doble su volumen (aprox. 40-50 minutos).",
+        "accesorio": "Cuchara MamboMix",
+        "velocidad": 2,
+        "temperatura_c": 37,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 40,
+        "tiempo_max_minutos": 50,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Ponemos en la jarra todos los ingredientes del relleno y programamos. Mezclamos durante 4 segundos, a velocidad 4 y, seguidamente, programamos 2 minutos, 80 °C, con la Cuchara MamboMix (función SlowMambo) y velocidad 1. Reservamos en un bol.",
+        "accesorio": "Cuchara MamboMix",
+        "velocidad": 1,
+        "temperatura_c": 80,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 2.07,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "«Giro a la izquierda» de Thermomix: con la Cuchara MamboMix (función SlowMambo). El manual de la Mambo no documenta un giro inverso como tal (NO VERIFICADO).",
+          "«Velocidad cuchara» de Thermomix: Cuchara MamboMix a velocidad 1 (equivalencia conservadora, sin cifra oficial).",
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "Espolvoreamos con harina la superficie de trabajo y ponemos la masa reservada. La amasamos ligeramente y damos forma de bloque. Con un rodillo, extendemos la masa hasta obtener un rectángulo de 80 x 20 cm. Ponemos el relleno formando un cordón a lo largo de uno de los laterales de la masa y enrollamos. Unimos los dos extremos del rollo metiendo uno dentro del otro para formar una rosca. Ponemos la rosca sobre una bandeja de horno forrada con papel de hornear. Con unas tijeras o cuchillo de sierra, hacemos 12 cortes en la superficie de la rosca (cada 4-5 cm aprox.) que lleguen hasta el relleno. Dejamos reposar hasta que doble su volumen (aprox. 1 hora). Precalentamos el horno a 180 °C. Horneamos la rosca durante 30-35 minutos, a 180 °C. Retiramos del horno y dejamos templar sobre una rejilla. Ponemos en 3 boles pequeños ½ cucharadita de agua y disolvemos en cada uno 1 o 2 gotas de cada colorante. Añadimos a cada bol 2 cucharadas de azúcar y mezclamos. Ponemos en la jarra del Mambo la clara de huevo y el azúcar glas. Mezclamos durante 20 segundos, a velocidad 3. Vertemos este glaseado sobre la rosca de forma irregular. Espolvoreamos encima el azúcar de colores alternándolos: morado - verde - amarillo. Cortamos en porciones y servimos.",
+        "accesorio": "Cuchara MamboMix",
+        "velocidad": 3,
+        "temperatura_c": 180,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 30,
+        "tiempo_max_minutos": 35,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "180 °C es válido en Mambo CooKing (37-180 °C) pero no verificado en generaciones anteriores de Mambo (máx. 120 °C).",
+          "Accesorio «Cuchara MamboMix» inferido de la acción descrita (no se nombra en el texto).",
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      }
+    ],
+    "nutricion": {
+      "kcal": 373,
+      "proteinas_g": 6.9,
+      "grasas_g": 11.1,
+      "carbohidratos_g": 61.5,
+      "estimada": true
+    },
+    "fuente_url": "https://www.misthermorecetas.com/rosca-de-carnaval/",
+    "creado_en": "2026-12-07"
   }
 ]
