@@ -102014,5 +102014,368 @@
     },
     "fuente_url": "https://www.misthermorecetas.com/rosca-de-carnaval/",
     "creado_en": "2026-12-07"
+  },
+  {
+    "id": "aab69df7-f5f8-4990-b7f4-b8570720b3d8",
+    "slug": "lemon-curd",
+    "titulo": "Lemon curd",
+    "descripcion": "Lemon curd: receta de bebida para 20 personas con un tiempo total de 21 min. Ingredientes principales: azúcar blanquilla, la piel de 1 limón, zumo de limón. Los 4 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/lemon-curd.jpg",
+    "categoria": "bebidas",
+    "tiempo_total_min": 21,
+    "comensales": 20,
+    "dificultad": "Fácil",
+    "ingredientes": [
+      "250 g de azúcar blanquilla",
+      "la piel de 1 limón",
+      "175 g de zumo de limón",
+      "120 g de mantequilla",
+      "4 huevos"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Con la jarra limpio y bien seco, pulverizar el azúcar programando 30 segundos, subiendo la velocidad de forma progresiva 5, 7 y 9 (ajústala a mano: la Mambo no tiene velocidad progresiva).",
+        "accesorio": "Cuchillas",
+        "velocidad": 9,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.5,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Velocidad progresiva 5-7-9: la Mambo no la programa; ajusta la velocidad a mano en 3 tramos."
+        ],
+        "velocidad_progresiva": [
+          5,
+          7,
+          9
+        ]
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Añadir la piel de limón sin nada de blanco y programar de nuevo 30 segundos, subiendo la velocidad de forma progresiva 5, 7 y 9 (ajústala a mano: la Mambo no tiene velocidad progresiva).",
+        "accesorio": "Cuchillas",
+        "velocidad": 9,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.5,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Velocidad progresiva 5-7-9: la Mambo no la programa; ajusta la velocidad a mano en 3 tramos."
+        ],
+        "velocidad_progresiva": [
+          5,
+          7,
+          9
+        ]
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Añadir el resto de los ingredientes y programar 20 minutos, 90 °C, velocidad 4.",
+        "accesorio": "Cuchillas",
+        "velocidad": 4,
+        "temperatura_c": 90,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 20,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "Terminado el tiempo retirar de la jarra. Dejar enfriar un poco antes de guardarla o utilizarla. Se conserva hasta 3 semanas en la nevera.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      }
+    ],
+    "nutricion": {
+      "kcal": 110,
+      "proteinas_g": 1.4,
+      "grasas_g": 5.8,
+      "carbohidratos_g": 13.5,
+      "estimada": true
+    },
+    "fuente_url": "https://www.thermorecetas.com/lemon-curd/",
+    "creado_en": "2026-12-08"
+  },
+  {
+    "id": "32574dd0-dc30-490f-a43f-85028fc3269f",
+    "slug": "mini-tartaletas-de-lemon-curd",
+    "titulo": "Mini tartaletas de lemon curd",
+    "descripcion": "Mini tartaletas de lemon curd: receta de postre para 16 personas con un tiempo total de 19 min. Ingredientes principales: 16 tartaletas mini o de cocktail, lemon curd (ver receta ), ominolas pequeñas de limón o similar (opcional). Los 6 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/mini-tartaletas-de-lemon-curd.jpg",
+    "categoria": "postres",
+    "tiempo_total_min": 19,
+    "comensales": 16,
+    "dificultad": "Media",
+    "ingredientes": [
+      "16 tartaletas mini o de cocktail",
+      "16 cucharadas de lemon curd (ver receta )",
+      "16 gominolas pequeñas de limón o similar (opcional)",
+      "150 g de azúcar blanquilla",
+      "50 g de agua mineral",
+      "3 claras de huevo",
+      "unas gotas de zumo de limón",
+      "1 pellizco de sal"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Empezaremos preparando un almíbar, para ello poner en la jarra el azúcar y el agua. Programar 10 minutos, 120 °C con la Vaporera de dos niveles, velocidad 2. Retirar y reservar.",
+        "accesorio": "Vaporera",
+        "velocidad": 2,
+        "temperatura_c": 120,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 10,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "«Temperatura Varoma» de Thermomix ≈ 120 °C (equivalencia NO VERIFICADA; el texto reescrito no permite distinguirla de un 120 °C explícito).",
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Sin lavar la jarra, colocar la Mariposa en las cuchillas, verter las claras, las gotas de zumo de limón y el pellizco de sal. Montarlas durante 3 minutos, velocidad 4 (antes velocidad 3 1/2).",
+        "accesorio": "Mariposa",
+        "velocidad": 4,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 3,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "La Thermomix indicaba velocidad 3 1/2; la Mambo solo admite velocidades enteras (redondeado al entero más cercano)."
+        ]
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Transcurrido el tiempo programar velocidad 4 (antes velocidad 3 1/2) sin tiempo. Volcar suavemente sobre la tapa el almíbar caliente. De esta forma caerá en hilo al interior.",
+        "accesorio": "Cuchillas",
+        "velocidad": 4,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Sin tiempo fijo: cocinar según el punto indicado en el texto.",
+          "La Thermomix indicaba velocidad 3 1/2; la Mambo solo admite velocidades enteras (redondeado al entero más cercano)."
+        ]
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "Una vez incorporado el almíbar continuar batiendo durante 6 minutos, velocidad 4 (antes velocidad 3 1/2).",
+        "accesorio": "Cuchillas",
+        "velocidad": 4,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 6,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "La Thermomix indicaba velocidad 3 1/2; la Mambo solo admite velocidades enteras (redondeado al entero más cercano)."
+        ]
+      },
+      {
+        "paso_numero": 5,
+        "instruccion": "Retirar y ponerlo en una manga pastelera con nuestra boquilla favorita.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 6,
+        "instruccion": "Rellenar las tartaletas con lemon curd, después decorar con el merengue y terminar colocando un pequeño caramelo o gominola.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      }
+    ],
+    "fuente_url": "https://www.thermorecetas.com/mini-tartaletas-de-lemon-curd/",
+    "creado_en": "2026-12-08"
+  },
+  {
+    "id": "0c7e5513-8e65-4dfb-83c3-de1fd6ccb81a",
+    "slug": "espaguetis-con-aceite-de-oliva-ajo-y-tomates-cherry",
+    "titulo": "Espaguetis con aceite de oliva, ajo y tomates cherry",
+    "descripcion": "Espaguetis con aceite de oliva, ajo y tomates cherry: receta de pan o masa para 8 personas con un tiempo total de 17 min. Ingredientes principales: queso Parmesano en trozos, 1 ramillete de perejil fresco, lavado y seco, aceite de oliva virgen extra. Los 7 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/espaguetis-con-aceite-de-oliva-ajo-y-tomates-cherry.jpg",
+    "categoria": "panes-masas",
+    "tiempo_total_min": 17,
+    "comensales": 8,
+    "dificultad": "Media",
+    "ingredientes": [
+      "40 g de queso Parmesano en trozos",
+      "1 ramillete de perejil fresco, lavado y seco",
+      "50 g de aceite de oliva virgen extra",
+      "2 dientes de ajo pelados y sin el corazón",
+      "20 tomates cherry partidos por la mitad",
+      "Sal",
+      "1200 de agua",
+      "320 g de espaguetis",
+      "Mozzarella (opcional)",
+      "Unas hojas de albahaca o de perejil para adornar"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Ponemos el queso en la jarra y lo rallamos programando 10 segundos, velocidad 8. Sacamos y reservamos.",
+        "accesorio": "Cuchillas",
+        "velocidad": 8,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.17,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Sin lavar la jarra ponemos el perejil y trituramos programando 5 segundos, velocidad 5. Sacamos y reservamos.",
+        "accesorio": "Cuchillas",
+        "velocidad": 5,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.08,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "De nuevo sin lavar la jarra, ponemos en él el aceite y el ajo. Programamos 4 minutos, 100 °C, velocidad 1. Añadimos los tomates cherry que antes habremos cortado por la mitad y la sal. Programamos 3 minutos, 100 °C, con la Cuchara MamboMix (función SlowMambo), velocidad 1.",
+        "accesorio": "Cuchara MamboMix",
+        "velocidad": 1,
+        "temperatura_c": 100,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 7,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "«Giro a la izquierda» de Thermomix: con la Cuchara MamboMix (función SlowMambo). El manual de la Mambo no documenta un giro inverso como tal (NO VERIFICADO).",
+          "«Velocidad cuchara» de Thermomix: Cuchara MamboMix a velocidad 1 (equivalencia conservadora, sin cifra oficial).",
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "Acabado el tiempo lo ponemos en una fuente o donde los vayamos a servir y lo dejamos reposar. En este punto, si queremos, podemos quitar los dientes de ajo.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 5,
+        "instruccion": "Ahora cocemos la pasta. Para ello, ponemos el la jarra el agua y programamos 10 minutos, 100 °C, velocidad 1, para que hierva.",
+        "accesorio": "Cuchillas",
+        "velocidad": 1,
+        "temperatura_c": 100,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 10,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 6,
+        "instruccion": "Acabado el tiempo, ponemos la sal y vamos introduciendo los espaguetis por el abertura de la tapa. Cocemos durante el tiempo que se indique en el paquete, a 100 °C, con la Cuchara MamboMix (función SlowMambo), Cuchara MamboMix, velocidad 1.",
+        "accesorio": "Cuchara MamboMix",
+        "velocidad": 1,
+        "temperatura_c": 100,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "baja",
+        "sin_convertir": true,
+        "notas_conversion": [
+          "«Giro a la izquierda» de Thermomix: con la Cuchara MamboMix (función SlowMambo). El manual de la Mambo no documenta un giro inverso como tal (NO VERIFICADO).",
+          "El texto original no indica tiempo de programación; hay que revisar manualmente.",
+          "«Velocidad cuchara» de Thermomix: Cuchara MamboMix a velocidad 1 (equivalencia conservadora, sin cifra oficial).",
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 7,
+        "instruccion": "Acabado el tiempo escurrimos los espaguetis con ayuda de la Vaporera de dos niveles y los ponemos rápidamente en la fuente-bol donde teníamos la salsa. Añadimos el parmesano y el perejil y mezclamos con la espátula. Decoramos con las hojas de albahaca o de perejil y servimos inmediatamente.",
+        "accesorio": "Vaporera",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      }
+    ],
+    "nutricion": {
+      "kcal": 219,
+      "proteinas_g": 6.1,
+      "grasas_g": 8.2,
+      "carbohidratos_g": 29.3,
+      "estimada": true
+    },
+    "fuente_url": "https://www.thermorecetas.com/spaghetti-con-aceite-y-tomates-cherry/",
+    "creado_en": "2026-12-08"
   }
 ]
