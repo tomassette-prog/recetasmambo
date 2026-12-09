@@ -102377,5 +102377,280 @@
     },
     "fuente_url": "https://www.thermorecetas.com/spaghetti-con-aceite-y-tomates-cherry/",
     "creado_en": "2026-12-08"
+  },
+  {
+    "id": "13e236b0-3b31-40d9-b54e-705bc8512213",
+    "slug": "guarnicion-de-pure-de-castanas",
+    "titulo": "Guarnición de puré de castañas",
+    "descripcion": "Guarnición de puré de castañas: receta de verduras para 4 personas con un tiempo total de 25 min. Ingredientes principales: castañas enteras, sin cortar ni pelar, bien lavadas, itro de agua, 1 hoja de laurel. Los 3 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/guarnicion-de-pure-de-castanas.jpg",
+    "categoria": "verduras",
+    "tiempo_total_min": 25,
+    "comensales": 4,
+    "dificultad": "Fácil",
+    "ingredientes": [
+      "250 g de castañas enteras, sin cortar ni pelar, bien lavadas",
+      "1 litro de agua",
+      "1 hoja de laurel",
+      "10 g de aceite de oliva virgen extra",
+      "sal",
+      "50 g de nata líquida"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Ponemos las castañas y el agua en la jarra y programo 25 minutos, 120 °C con la Vaporera de dos niveles, con la Cuchara MamboMix (función SlowMambo), Cuchara MamboMix, velocidad 1.",
+        "accesorio": "Vaporera",
+        "velocidad": 1,
+        "temperatura_c": 120,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 25,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "«Giro a la izquierda» de Thermomix: con la Cuchara MamboMix (función SlowMambo). El manual de la Mambo no documenta un giro inverso como tal (NO VERIFICADO).",
+          "«Temperatura Varoma» de Thermomix ≈ 120 °C (equivalencia NO VERIFICADA; el texto reescrito no permite distinguirla de un 120 °C explícito).",
+          "«Velocidad cuchara» de Thermomix: Cuchara MamboMix a velocidad 1 (equivalencia conservadora, sin cifra oficial).",
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Acabado el tiempo sacamos las castañas ayudándome del cestillo reservando el líquido de la cocción. Con cuidado de no quemarnos vamos a sacar el interior de las castañas. Para ello, cogemos una castaña, la cortamos por la mitad con un cuchillo y apretamos cada mitad como si estuviéramos exprimiendo un limón. También podemos utilizar una cuchara pequeña con la que ayudarnos a vaciarlas.",
+        "accesorio": "Cestillo de hervir",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Cuando estén todas, las ponemos de nuevo en la jarra de la Mambo que habremos lavado previamente, añadimos el aceite, la nata y la sal y trituramos-mezclamos durante 10 segundos en velocidad 5.",
+        "accesorio": "Cuchillas",
+        "velocidad": 5,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.17,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      }
+    ],
+    "nutricion": {
+      "kcal": 60,
+      "proteinas_g": 0.3,
+      "grasas_g": 6.3,
+      "carbohidratos_g": 0.4,
+      "estimada": true
+    },
+    "fuente_url": "https://www.thermorecetas.com/guarnicion-de-pure-de-castanas/",
+    "creado_en": "2026-12-09"
+  },
+  {
+    "id": "ac06ffe1-f7df-4d58-8355-353b47b4570f",
+    "slug": "zumo-contra-la-anemia",
+    "titulo": "Zumo contra la anemia",
+    "descripcion": "Zumo contra la anemia: receta de bebida para 1 persona con un tiempo total de 4 min. Ingredientes principales: remolacha cocida y pelada, naranjas peladas (sin piel blanca), limón pelado (sin piel blanca). Los 3 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/zumo-contra-la-anemia.jpg",
+    "categoria": "bebidas",
+    "tiempo_total_min": 4,
+    "comensales": 1,
+    "dificultad": "Fácil",
+    "ingredientes": [
+      "50 g de remolacha cocida y pelada",
+      "300 g de naranjas peladas (sin piel blanca)",
+      "50 g de limón pelado (sin piel blanca)",
+      "75 g de azúcar moreno (puede ser blanca)",
+      "100 g de hielo",
+      "medio litro de agua"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Introducimos en la jarra la remolacha, las naranjas, el limón, el azúcar y el hielo. Trituramos. Primero, con 3 golpes de turbo y seguidamente durante 3 minutos a velocidad 10.",
+        "accesorio": "Cuchillas",
+        "velocidad": "Turbo",
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 3,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "El Turbo de la Mambo está limitado a 5 s por pulsación y solo funciona con cuchillas: repite en pulsos."
+        ]
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Añadimos el agua y mezclamos durante 30 segundos a velocidad 3.",
+        "accesorio": "Cuchillas",
+        "velocidad": 3,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.5,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Servimos y consumimos.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      }
+    ],
+    "nutricion": {
+      "kcal": 462,
+      "proteinas_g": 4.1,
+      "grasas_g": 0.6,
+      "carbohidratos_g": 119,
+      "estimada": true
+    },
+    "fuente_url": "https://www.thermorecetas.com/zumo-contra-la-anemia/",
+    "creado_en": "2026-12-09"
+  },
+  {
+    "id": "bf480eea-3582-461a-8f8a-b5ba17b45f3c",
+    "slug": "lentejas-estofadas-light-con-especias-y-lechuga",
+    "titulo": "Lentejas estofadas light con especias y lechuga",
+    "descripcion": "Lentejas estofadas light con especias y lechuga: receta de carne para 4 personas con un tiempo total de 107 min. Ingredientes principales: lentejas pardinas que habremos puesto a remojo la noche/tarde anterior, 1 cebolla, 2 zanahorias. Los 5 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/lentejas-estofadas-light-con-especias-y-lechuga.jpg",
+    "categoria": "carnes",
+    "tiempo_total_min": 107,
+    "comensales": 4,
+    "dificultad": "Media",
+    "ingredientes": [
+      "325 g de lentejas pardinas que habremos puesto a remojo la noche/tarde anterior",
+      "1 cebolla",
+      "2 zanahorias",
+      "4 dientes de ajo",
+      "50 ml de aceite de oliva",
+      "sal",
+      "una cucharada rasa de cominos picados",
+      "una pizca de pimienta",
+      "una cucharadita rasa de pimentón rojo picante",
+      "una cucharadita rasa de curry",
+      "900 ml de agua",
+      "un chorro generoso de vinagre blanco",
+      "1/2 lechuga iceberg cortada en juliana",
+      "3 cucharadas de salsa de tomate frito"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Introducir en la jarra la cebolla, las zanahorias, el ajo, la sal y el aceite. Trocear 5 segundos a velocidad 5.",
+        "accesorio": "Cuchillas",
+        "velocidad": 5,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.08,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Rehogar durante 12 minutos a 120 °C con la Vaporera de dos niveles, velocidad 1.",
+        "accesorio": "Vaporera",
+        "velocidad": 1,
+        "temperatura_c": 120,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 12,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "«Temperatura Varoma» de Thermomix ≈ 120 °C (equivalencia NO VERIFICADA; el texto reescrito no permite distinguirla de un 120 °C explícito).",
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Añadimos las lentejas, la lechuga todas las especias (cominos, pimienta, pimentón y curry) a la jarra junto con el agua y el vinagre. Cocer durante 35 minutos, 100 °C, Cuchara MamboMix, velocidad 1, con la Cuchara MamboMix (función SlowMambo). Con cubilete.",
+        "accesorio": "Cuchara MamboMix",
+        "velocidad": 1,
+        "temperatura_c": 100,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 35,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "«Giro a la izquierda» de Thermomix: con la Cuchara MamboMix (función SlowMambo). El manual de la Mambo no documenta un giro inverso como tal (NO VERIFICADO).",
+          "«Velocidad cuchara» de Thermomix: Cuchara MamboMix a velocidad 1 (equivalencia conservadora, sin cifra oficial).",
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "Comprobar si las lentejas están ya blanditas y si no están listas, ir añadiendo tiempo de 5 minutos en 5 minutos, programando de nuevo los 100 °C de temperatura, Cuchara MamboMix, velocidad 1, con la Cuchara MamboMix (función SlowMambo). El tiempo de cocción depende fundamentalmente de la dureza del agua. En mi caso, el agua tiene mucha cal y necesité 45 minutos para que estuvieran listas.",
+        "accesorio": "Cuchara MamboMix",
+        "velocidad": 1,
+        "temperatura_c": 100,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 55,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "«Giro a la izquierda» de Thermomix: con la Cuchara MamboMix (función SlowMambo). El manual de la Mambo no documenta un giro inverso como tal (NO VERIFICADO).",
+          "«Velocidad cuchara» de Thermomix: Cuchara MamboMix a velocidad 1 (equivalencia conservadora, sin cifra oficial).",
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 5,
+        "instruccion": "Una vez están a nuestro gusto, las probamos de sal y especias y rectificamos a nuestro gusto. También añadimos un poco de agua si nos han quedado demasiado espesas. Para que el caldo coja cuerpo e intensidad de sabor, añadimos la salsa de tomate frito y las dejamos hervir las lentejas sin cubilete a 5 minutos, 120 °C con la Vaporera de dos niveles, Cuchara MamboMix, velocidad 1, con la Cuchara MamboMix (función SlowMambo).",
+        "accesorio": "Vaporera",
+        "velocidad": 1,
+        "temperatura_c": 120,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 5,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "«Giro a la izquierda» de Thermomix: con la Cuchara MamboMix (función SlowMambo). El manual de la Mambo no documenta un giro inverso como tal (NO VERIFICADO).",
+          "«Temperatura Varoma» de Thermomix ≈ 120 °C (equivalencia NO VERIFICADA; el texto reescrito no permite distinguirla de un 120 °C explícito).",
+          "«Velocidad cuchara» de Thermomix: Cuchara MamboMix a velocidad 1 (equivalencia conservadora, sin cifra oficial).",
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      }
+    ],
+    "nutricion": {
+      "kcal": 246,
+      "proteinas_g": 8.4,
+      "grasas_g": 13,
+      "carbohidratos_g": 25.7,
+      "estimada": true
+    },
+    "fuente_url": "https://www.thermorecetas.com/lentejas-estofadas-light-con-especias-y-lechuga/",
+    "creado_en": "2026-12-09"
   }
 ]
