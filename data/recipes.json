@@ -102652,5 +102652,362 @@
     },
     "fuente_url": "https://www.thermorecetas.com/lentejas-estofadas-light-con-especias-y-lechuga/",
     "creado_en": "2026-12-09"
+  },
+  {
+    "id": "f4794472-5b75-4a9c-9e59-742b8372d4fc",
+    "slug": "pasta-rellena-y-ahumados",
+    "titulo": "Pasta rellena y ahumados",
+    "descripcion": "Pasta rellena y ahumados: receta de pan o masa para 2 personas con un tiempo total de 15 min. Ingredientes principales: ajo, aceite, 1 chorro de vino blanco. Los 7 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/pasta-rellena-y-ahumados.jpg",
+    "categoria": "panes-masas",
+    "tiempo_total_min": 15,
+    "comensales": 2,
+    "dificultad": "Media",
+    "ingredientes": [
+      "1 diente de ajo",
+      "10 g de aceite",
+      "1 chorro de vino blanco",
+      "100 g de nata",
+      "50 g de bacalao ahumado",
+      "75 g de salmón ahumado",
+      "60 g de caldo de pescado o verduras",
+      "250 g de raviolis frescos rellenos de queso",
+      "1 punta de cuchara pequeña de maicena",
+      "Pimienta",
+      "Eneldo fresco"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "En una olla, cocer los raviolis siguiendo las instrucciones del fabricante.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Mientras, poner en la jarra el diente de ajo troceado y el aceite. Sofreír durante 4 minutos, 100 °C, velocidad 1.",
+        "accesorio": "Cuchillas",
+        "velocidad": 1,
+        "temperatura_c": 100,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 4,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Añadir el bacalao ahumado troceado y programar 2 minutos, 100 °C, velocidad 1. Regar con el vino y dejar que se evapore durante 1 minuto, temperartura Vaporera de dos niveles, velocidad 1.",
+        "accesorio": "Vaporera",
+        "velocidad": 1,
+        "temperatura_c": 100,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 3,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "Reservar 2 cucharadas de caldo y agregar el resto junto con la nata, cocer durante 5 minutos, 90 °C, velocidad 3.",
+        "accesorio": "Cuchillas",
+        "velocidad": 3,
+        "temperatura_c": 90,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 5,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 5,
+        "instruccion": "Mientras desleír la maicena en las cucharadas de caldo y, cuando termine la máquina, agregarlo. Prolongar la cocción otros 3 minutos, 100 °C, velocidad 1 para que la salsa espese.",
+        "accesorio": "Cuchillas",
+        "velocidad": 1,
+        "temperatura_c": 100,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 3,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 6,
+        "instruccion": "Colocar los raviolis escurridos en dos platos o una fuente bonita. Intercalar entre cada trozo de pasta una tira fina de salmón ahumado. Regar con la salsa de bacalao, espolvorear pimienta recién molida y decorar con unas ramitas de eneldo fresco, lavado y secado con papel de cocina.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 7,
+        "instruccion": "Servir enseguida.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      }
+    ],
+    "nutricion": {
+      "kcal": 733,
+      "proteinas_g": 45,
+      "grasas_g": 58.9,
+      "carbohidratos_g": 5.4,
+      "estimada": true
+    },
+    "fuente_url": "https://www.thermorecetas.com/pasta-rellena-y-ahumados/",
+    "creado_en": "2026-12-10"
+  },
+  {
+    "id": "809e4dfc-cc97-4664-b502-b82e5d0478a1",
+    "slug": "magdalenas-de-mermelada",
+    "titulo": "Magdalenas de mermelada",
+    "descripcion": "Magdalenas de mermelada: receta de postre para 12 personas con un tiempo total de 23 min. Ingredientes principales: leche, mantequilla, azúcar. Los 6 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/magdalenas-de-mermelada.jpg",
+    "categoria": "postres",
+    "tiempo_total_min": 23,
+    "comensales": 12,
+    "dificultad": "Media",
+    "ingredientes": [
+      "150 g de leche",
+      "120 g de mantequilla",
+      "100 g de azúcar",
+      "2 huevos",
+      "300 g de harina de repostería",
+      "1 sobre de levadura tipo Royal",
+      "1 pizca de sal",
+      "Mermelada de fresa (o mermelada de otro sabor o Nutella)"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Precalentamos el horno a 180 °C.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "horno",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Paso de horno: se programa en el horno, no en la Mambo.",
+          "Horno a 180 °C."
+        ]
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Ponemos la leche y la mantequilla en la jarra y calentamos programando 2 minutos, 50 °C, velocidad 1. Acabado el tiempo comprobamos que la mantequilla esté fundida y, si no lo está, programamos algún minuto más.",
+        "accesorio": "Cuchillas",
+        "velocidad": 1,
+        "temperatura_c": 50,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 2,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Añadimos el azúcar y los huevos y batimos durante 20 segundos en velocidad 4.",
+        "accesorio": "Cuchillas",
+        "velocidad": 4,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.33,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "Unimos ahora la harina, la levadura y una pizca de sal. Programamos 15 segundos, velocidad 5.",
+        "accesorio": "Cuchillas",
+        "velocidad": 5,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.25,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 5,
+        "instruccion": "Preparamos los moldes (mejor si tenemos uno rígido y sobre él colocamos las cápsulas). En cada uno de ellos ponemos una cucharada -no muy llena- de nuestra masa, sobre ella una cucharada de mermelada y luego otra cucharada de masa. Pensad que lo ideal es llenar cada molde 3/4 partes de su capacidad.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 6,
+        "instruccion": "Horneamos a 180 °C durante 20 minutos aproximadamente.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 20,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "horno",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Paso de horno: se programa en el horno, no en la Mambo.",
+          "Horno a 180 °C."
+        ]
+      }
+    ],
+    "nutricion": {
+      "kcal": 217,
+      "proteinas_g": 4.1,
+      "grasas_g": 9.6,
+      "carbohidratos_g": 28.2,
+      "estimada": true
+    },
+    "fuente_url": "https://www.thermorecetas.com/muffins-de-fresa/",
+    "creado_en": "2026-12-10"
+  },
+  {
+    "id": "0d91d6cf-3afc-49ad-b10c-3c9e8398c7e4",
+    "slug": "limones-rellenos-de-atun-ricotta-y-nueces",
+    "titulo": "Limones rellenos de atún, ricotta y nueces",
+    "descripcion": "Limones rellenos de atún, ricotta y nueces: receta de pescado para 4 personas con un tiempo total de 5 min. Ingredientes principales: imones no tratados, atún en conserva, ricotta o de requesón. Los 4 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/limones-rellenos-de-atun-ricotta-y-nueces.jpg",
+    "categoria": "pescados",
+    "tiempo_total_min": 0,
+    "comensales": 4,
+    "dificultad": "Fácil",
+    "ingredientes": [
+      "4 limones no tratados",
+      "200 g de atún en conserva",
+      "100 g de ricotta o de requesón",
+      "60 g de mantequilla a temperatura ambiente",
+      "20 g de zumo de limón",
+      "30 g de nueces (solo interior)",
+      "Un poco de cebollino",
+      "Sal"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Cortamos los limones por la mitad y exprimimos, con cuidado de no romper la piel, algunas mitades, hasta conseguir los 20 g de zumo. Les quitamos a todos la pulpa con ayuda de una cuchara o de una puntilla. Reservamos.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Ponemos en la jarra el atún, el requesón, la mantequilla, el zumo de limón y la sal. Programamos 15 segundos, velocidad 7 (antes velocidad 6 1/2).",
+        "accesorio": "Cuchillas",
+        "velocidad": 7,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.25,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "La Thermomix indicaba velocidad 6 1/2; la Mambo solo admite velocidades enteras (redondeado al entero más cercano)."
+        ]
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Unimos las nueces y mezclamos 5 segundos, velocidad 5. Añadimos el cebollino que habremos cortado con el cuchillo y mezclamos unos segundos en velocidad 2. Ahora podemos reservar este paté o seguir con la receta.",
+        "accesorio": "Cuchillas",
+        "velocidad": 5,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.08,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "Rellenamos los limones y los metemos en el congelador. Pasada una hora los sacamos del congelador y los cortamos en rodajas.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "baja",
+        "sin_convertir": true,
+        "notas_conversion": [
+          "El texto menciona un tiempo que no se ha podido convertir; revisar manualmente."
+        ]
+      }
+    ],
+    "nutricion": {
+      "kcal": 280,
+      "proteinas_g": 17.7,
+      "grasas_g": 21.3,
+      "carbohidratos_g": 7.8,
+      "estimada": true
+    },
+    "fuente_url": "https://www.thermorecetas.com/limones-rellenos-de-atun-ricotta-nueces/",
+    "creado_en": "2026-12-10"
   }
 ]
