@@ -103009,5 +103009,291 @@
     },
     "fuente_url": "https://www.thermorecetas.com/limones-rellenos-de-atun-ricotta-nueces/",
     "creado_en": "2026-12-10"
+  },
+  {
+    "id": "c0346d7a-c8cb-4148-8f34-94217a373718",
+    "slug": "sorbete-de-limon-al-cava",
+    "titulo": "Sorbete de limón al cava",
+    "descripcion": "Sorbete de limón al cava: receta de postre para 4 personas con un tiempo total de 1 min. Ingredientes principales: medio kilo de helado de limón, cava, cubitos de hielo. Los 2 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/sorbete-de-limon-al-cava.jpg",
+    "categoria": "postres",
+    "tiempo_total_min": 1,
+    "comensales": 4,
+    "dificultad": "Fácil",
+    "ingredientes": [
+      "medio kilo de helado de limón",
+      "500 ml de cava",
+      "300 g de cubitos de hielo"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Introducir en la jarra: en primer lugar, los hielos. Luego, el cava. Y por último, el helado. Programar 30 segundos, subiendo la velocidad de forma progresiva hasta 5 (ajústala a mano: la Mambo no tiene velocidad progresiva)/10.",
+        "accesorio": "Cuchillas",
+        "velocidad": 5,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.5,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Velocidad progresiva 5: la Mambo no la programa; ajusta la velocidad a mano en 1 tramo."
+        ],
+        "velocidad_progresiva": [
+          5
+        ]
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Repartir en las copas y servir.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      }
+    ],
+    "nutricion": {
+      "kcal": 94,
+      "proteinas_g": 0.1,
+      "grasas_g": 0,
+      "carbohidratos_g": 2.5,
+      "estimada": true
+    },
+    "fuente_url": "https://www.thermorecetas.com/sorbete-de-limon-al-cava/",
+    "creado_en": "2026-12-11"
+  },
+  {
+    "id": "2a3fe7d6-586e-409c-8d1f-7609b5c42063",
+    "slug": "ensalada-de-tomate-con-cebolleta-y-vinagreta-de-albahaca-y-oregano",
+    "titulo": "Ensalada de tomate con cebolleta y vinagreta de albahaca y orégano",
+    "descripcion": "Ensalada de tomate con cebolleta y vinagreta de albahaca y orégano: receta de verduras para 4 personas con un tiempo total de 1 min. Ingredientes principales: 2 tomates grandes tipo ensalada o raff, 1/2 cebolleta dulce para ensaladas, aceite de oliva virgen extra. Los 2 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/ensalada-de-tomate-con-cebolleta-y-vinagreta-de-albahaca-y-oregano.jpg",
+    "categoria": "verduras",
+    "tiempo_total_min": 0,
+    "comensales": 4,
+    "dificultad": "Fácil",
+    "ingredientes": [
+      "2 tomates grandes tipo ensalada o raff",
+      "1/2 cebolleta dulce para ensaladas",
+      "150 g aceite de oliva virgen extra",
+      "50 g vinagre de manzana (o el que tengáis en casa, pero que sea blanco)",
+      "sal",
+      "1 pellizco azúcar",
+      "12 hojas de albahaca fresca",
+      "1 cucharadita pequeña de orégano seco",
+      "unas vueltas de pimienta"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Cortamos el tomate en rodajas finitas y la cebolleta en juliana. Colocamos en el plato o fuente donde lo vayamos a servir.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Ponemos el resto de ingredientes en la jarra y emulsionamos programando 25 segundos, velocidad 5. Echamos por encima de la ensalada y la consumimos rápidamente.",
+        "accesorio": "Cuchillas",
+        "velocidad": 5,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.42,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      }
+    ],
+    "nutricion": {
+      "kcal": 350,
+      "proteinas_g": 0.6,
+      "grasas_g": 37.6,
+      "carbohidratos_g": 4.3,
+      "estimada": true
+    },
+    "fuente_url": "https://www.thermorecetas.com/ensalada-de-tomate-con-cebolleta-y-vinagreta-de-albahaca-y-oregano/",
+    "creado_en": "2026-12-11"
+  },
+  {
+    "id": "ccd89516-e5ba-4761-9764-039c3f1f49c8",
+    "slug": "vieiras-gratinadas",
+    "titulo": "Vieiras gratinadas",
+    "descripcion": "Vieiras gratinadas: receta de pan o masa para 6 personas con un tiempo total de 14 min. Ingredientes principales:.6 vieiras, 2 rebanada de pan del molde, onchas de jamón serrano. Los 9 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/vieiras-gratinadas.jpg",
+    "categoria": "panes-masas",
+    "tiempo_total_min": 14,
+    "comensales": 6,
+    "dificultad": "Difícil",
+    "ingredientes": [
+      ".6 vieiras",
+      "2 rebanada de pan del molde",
+      "4 lonchas de jamón serrano",
+      "100 g de cebolla",
+      "15 g de aceite de oliva"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Precalentar el horno a 200 °C.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "horno",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Paso de horno: se programa en el horno, no en la Mambo.",
+          "Horno a 200 °C."
+        ]
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Tostar en tostadora las rebanadas de pan de molde. Cuando estén tostadas romperlas en varios trozos y ponerlos en la jarra de la Mambo. Triturar durante 5 segundos, velocidad 5. Retirar y reservar.",
+        "accesorio": "Cuchillas",
+        "velocidad": 5,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.08,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Picar el jamón dando dos golpes de turbo. Retirar y reservar.",
+        "accesorio": "Cuchillas",
+        "velocidad": "Turbo",
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "«Golpes de turbo»: pulsaciones de Turbo (máx. 5 s por pulsación, solo cuchillas); el paso no lleva tiempo programado."
+        ]
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "Picar la cebolla durante 2 segundos, velocidad 4. Añadir el aceite y sofreir durante 7 minutos, 100 °C, velocidad 1.",
+        "accesorio": "Cuchillas",
+        "velocidad": 4,
+        "temperatura_c": 100,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 7.03,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 5,
+        "instruccion": "Mientras, abrir con cuidado la concha de las vieiras, desechando la valva más plana. Separar el molusco de la valva más cóncava, lavar bien ya que será utilizada para la presentación.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 6,
+        "instruccion": "Limpiar el molusco, quedándonos sólo con el parte central blanca y el coral con color anaranjado. Secar y reservar.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 7,
+        "instruccion": "Poner la carne de la vieira encima de la valva limpia y seca. Repartir alrededor un poquito de cebolla. Espolvorear el pan rallado y, por encima, el jamón serrano. Repetir la operación con las otras vieiras.",
+        "accesorio": "Cuchillas",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 8,
+        "instruccion": "Colocar las valvas en una bandeja e introducirlas en la altura más baja del horno. Hornear entre 5 y 7 minutos a 200 °C. Transcurrido el tiempo, subir la bandeja a la altura más alta durante otros 5 minutos, controlando que el pan no se queme. Retirar cuando veamos que tiene un color tostado apropiado.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 5,
+        "tiempo_max_minutos": 7,
+        "tipo_paso": "horno",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Paso de horno: se programa en el horno, no en la Mambo.",
+          "Horno a 200 °C."
+        ]
+      },
+      {
+        "paso_numero": 9,
+        "instruccion": "Con cuidado colocarlas en una bandeja, sobre montones de sal y servir enseguida",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      }
+    ],
+    "nutricion": {
+      "kcal": 84,
+      "proteinas_g": 4.9,
+      "grasas_g": 4.8,
+      "carbohidratos_g": 5.7,
+      "estimada": true
+    },
+    "fuente_url": "https://www.thermorecetas.com/vieiras-gratinadas/",
+    "creado_en": "2026-12-11"
   }
 ]
