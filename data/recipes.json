@@ -103295,5 +103295,428 @@
     },
     "fuente_url": "https://www.thermorecetas.com/vieiras-gratinadas/",
     "creado_en": "2026-12-11"
+  },
+  {
+    "id": "47cc4b96-ba97-4848-99d2-989885186d24",
+    "slug": "postre-navideno-de-pandoro-y-cava",
+    "titulo": "Postre navideño de pandoro y cava",
+    "descripcion": "Postre navideño de pandoro y cava: receta de postre para 8 personas con un tiempo total de 10 min. Ingredientes principales: 2 Hojas de gelatina (4 gramos), Agua fría para hidratar la gelatina, azúcar. Los 10 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/postre-navideno-de-pandoro-y-cava.jpg",
+    "categoria": "postres",
+    "tiempo_total_min": 10,
+    "comensales": 8,
+    "dificultad": "Difícil",
+    "ingredientes": [
+      "2 Hojas de gelatina (4 gramos)",
+      "Agua fría para hidratar la gelatina",
+      "100 g de azúcar",
+      "120 g de cava y algo más para bañar el pandoro",
+      "3 yemas",
+      "250 g de nata para montar muy fría",
+      "60 g de guindas (opcional)",
+      "Pandoro (unas doslonchas de aproximadamente un cm de alto cada una y trocitos)",
+      "Además necesitaremos papel film y un molde de paredes altas (10 cms aproximadamente) y de unos 16 cms de diámetro."
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Ponemos a hidratar las hojas de gelatina en un recipiente con agua fría.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Ponemos la Mariposa en la jarra y añadimos el azúcar, el cava y las yemas. Cocinamos programando 9 minutos, 70 °C, velocidad 3. Acabado el tiempo incorporamos las hojas de gelatina, de una en una, y mezclamos 30 segundos, velocidad 3. Sacamos la Mariposa. Sacamos también nuestra mezcla y reservamos.",
+        "accesorio": "Mariposa",
+        "velocidad": 3,
+        "temperatura_c": 70,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 9.5,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Lavamos y secamos bien la jarra. Ponemos de nuevo la Mariposa y montamos la nata como solemos hacer siempre, en velocidad 4 (antes velocidad 3 1/2), parando cuando veamos que está bien firme. Sacamos la Mariposa y ponemos la nata en un bol amplio. La guardamos en el frigorífico.",
+        "accesorio": "Mariposa",
+        "velocidad": 4,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "baja",
+        "sin_convertir": true,
+        "notas_conversion": [
+          "El texto original no indica tiempo de programación; hay que revisar manualmente.",
+          "La Thermomix indicaba velocidad 3 1/2; la Mambo solo admite velocidades enteras (redondeado al entero más cercano)."
+        ]
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "Cuando la primera mezcla esté templada (ojo, que no esté fría que si no solidifica y no se puede trabajar con ella), la incorporamos a la nata montada y mezclamos delicadamente con la espátula.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 5,
+        "instruccion": "Ahora le toca el turno al pandoro. Cortamos dos lonchas horizontales de aproximadamente 1 centímetro y algunos trocitos para las paredes y el interior.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 6,
+        "instruccion": "Forramos con film transparente un molde y ponemos una de las lochas de pandoro en la base que es lo que será la gran estrella de nuestro postre. Si queremos hacer estrellitas dentro de la gran estrella, como las de la foto, las cortamos con un cortapastas con forma de estrella. Ponemos también trozos de pandoro en las paredes del molde. Bañamos el bollo (tanto la estrella como lo de las paredes) poco con un poco de cava.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 7,
+        "instruccion": "Ponemos ahora la mitad de la crema que teníamos reservada (la crema que hicimos con la nata) en el molde, sobre el pandoro. Ponemos sobre ella otros trocitos de pandoro y, si nos apetece, unas guindas. Esta vez el pandoro lo podemos bañar o con más cava, con el almíbar de las guindas o con ambas cosas mezcladas.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 8,
+        "instruccion": "Ponemos ahora, sobre el pandoro y las guindas, el resto de la crema y ponemos la otra loncha y más trocitos como última capa. Será la última capa así que tiene que cubrir el dulce. De nuevo, lo bañamos con un poco de cava.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 9,
+        "instruccion": "Metemos al frigorífico donde tendrá que está al menos cuatro horas.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "baja",
+        "sin_convertir": true,
+        "notas_conversion": [
+          "El texto menciona un tiempo que no se ha podido convertir; revisar manualmente."
+        ]
+      },
+      {
+        "paso_numero": 10,
+        "instruccion": "Desmoldamos el dulce ayudándonos con el film y decoramos como más nos guste: con guindas, frutos rojos, nata montada…",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      }
+    ],
+    "fuente_url": "https://www.thermorecetas.com/postre-navideno-de-pandoro-y-cava/",
+    "creado_en": "2026-12-12"
+  },
+  {
+    "id": "81eea64c-c29a-46c8-84f2-52970d163c50",
+    "slug": "dulce-de-caqui-con-yogur-y-almendra-garrapinada",
+    "titulo": "Dulce de caqui con yogur y almendra garrapiñada",
+    "descripcion": "Dulce de caqui con yogur y almendra garrapiñada: receta de postre para 4 personas con un tiempo total de 1 min. Ingredientes principales: 3 caquis tradicionales maduros (los persimón también servirían, pero mejor el caqui de siempre), yogur griego azucarado, almendras garrapiñadas (queda también muy bueno, si tenéis, con marron glace, las castañas confitadas). Los 5 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/dulce-de-caqui-con-yogur-y-almendra-garrapinada.jpg",
+    "categoria": "postres",
+    "tiempo_total_min": 1,
+    "comensales": 4,
+    "dificultad": "Media",
+    "ingredientes": [
+      "3 caquis tradicionales maduros (los persimón también servirían, pero mejor el caqui de siempre)",
+      "375 g de yogur griego azucarado",
+      "150 g de almendras garrapiñadas (queda también muy bueno, si tenéis, con marron glace, las castañas confitadas)"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Introducimos las almendras en la jarra y troceamos durante 4 segundos a velocidad 6. (Si empleáis marron glace, 4 segundos, velocidad 3). Sacamos y reservamos.",
+        "accesorio": "Cuchillas",
+        "velocidad": 6,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.13,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Sin enjuagar la jarra, introducimos los caquis pelados y trituramos durante 30 segundos a velocidad 1 (antes velocidad 7/10).",
+        "accesorio": "Cuchillas",
+        "velocidad": 1,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.5,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "La Thermomix indicaba velocidad 7/10; la Mambo solo admite velocidades enteras (redondeado al entero más cercano)."
+        ]
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Ponemos en un recipiente los yogures y los mezclamos con parte de la almendra reservada (nos guardamos un poco para decorar el postre espolvoreándola por encima)",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "Montamos el postre poniendo una base de caqui, una capa de yogur y almendra espolvoreada.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "baja",
+        "sin_convertir": true,
+        "notas_conversion": [
+          "El texto original no indica velocidad de la Mambo; hay que revisar manualmente.",
+          "El texto original no indica tiempo de programación; hay que revisar manualmente."
+        ]
+      },
+      {
+        "paso_numero": 5,
+        "instruccion": "Servimos frío.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      }
+    ],
+    "nutricion": {
+      "kcal": 308,
+      "proteinas_g": 16.3,
+      "grasas_g": 23.4,
+      "carbohidratos_g": 11.6,
+      "estimada": true
+    },
+    "fuente_url": "https://www.thermorecetas.com/dulce-de-caqui-con-yogur-y-almendra-garrapinada/",
+    "creado_en": "2026-12-12"
+  },
+  {
+    "id": "cc7d3b69-b330-421a-8e6d-107ea41c92ee",
+    "slug": "fabes-de-navidad-con-almejas-en-salsa-verde",
+    "titulo": "Fabes de Navidad con almejas en salsa verde",
+    "descripcion": "Fabes de Navidad con almejas en salsa verde: receta de pescado para 4 personas con un tiempo total de 70 min. Ingredientes principales: r de fabes (en remojo desde la noche anterior), r litro de caldo de pescado, r litro de caldo de verduras. Los 7 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/fabes-de-navidad-con-almejas-en-salsa-verde.jpg",
+    "categoria": "pescados",
+    "tiempo_total_min": 70,
+    "comensales": 4,
+    "dificultad": "Media",
+    "ingredientes": [
+      "400 gr de fabes (en remojo desde la noche anterior)",
+      "700 gr litro de caldo de pescado",
+      "700 gr litro de caldo de verduras",
+      "2 dientes ajo",
+      "1 pimiento verde",
+      "1 cebolla",
+      "1 hebras de azafrán",
+      "Una pizca de sal",
+      "200 gr de almejas",
+      "perejil para decorar",
+      "50 gr de aceite de oliva virgen extra",
+      "2 cucharadas grandes de harina",
+      "2 dientes de ajo cortados a rodajas",
+      "1 cucharadita de pimentón dulce"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "En primer lugar vamos a dejar las almejas sumergidas en agua fría en un recipiente para que vayan soltando la posible arenilla que puedan tener. Las dejamos ahí mientras vamos preparando las fabes.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Colocamos la Mariposa, ponemos las fabes con el caldo de pescado y de verduras, los ajos, el pimiento verde, la cebolla y las hebras de azafrán y programamos 40 minutos, 100 °C, Cuchara MamboMix, velocidad 1, con la Cuchara MamboMix (función SlowMambo). Comprobamos el punto de las fabes, y si no están tiernas, programamos 10 minutos más o lo que necesiten para que estén a nuestro gusto.",
+        "accesorio": "Mariposa",
+        "velocidad": 1,
+        "temperatura_c": 100,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 50,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "«Giro a la izquierda» de Thermomix: con la Cuchara MamboMix (función SlowMambo). El manual de la Mambo no documenta un giro inverso como tal (NO VERIFICADO).",
+          "«Velocidad cuchara» de Thermomix: Cuchara MamboMix a velocidad 1 (equivalencia conservadora, sin cifra oficial).",
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Sacamos los ajos, el pimiento verde y la cebolla de la jarra en un plato y reservamos. Por otro lado, sacamos las fabes con su caldo y reservamos en otro recipiente.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "Quitamos la Mariposa. Sin lavar la jarra añadimos los 50 gr de aceite de oliva y programamos 2 minutos, velocidad 1, 120 °C con la Vaporera de dos niveles. Añadimos el ajo y cocinamos 3 minutos, velocidad 1, 120 °C con la Vaporera de dos niveles. Ahora ponemos el pimentón y la harina y programamos 2 minutos, velocidad 1, 120 °C con la Vaporera de dos niveles.",
+        "accesorio": "Vaporera",
+        "velocidad": 1,
+        "temperatura_c": 120,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 7,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "«Temperatura Varoma» de Thermomix ≈ 120 °C (equivalencia NO VERIFICADA; el texto reescrito no permite distinguirla de un 120 °C explícito).",
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 5,
+        "instruccion": "Ponemos dentro de la jarra (sin quitar la mezcla de harina y ajo) las verduras que teníamos reservadas de haber cocido las fabes (ajos, pimiento y cebolla) y trituramos 1 minuto, velocidad 5.",
+        "accesorio": "Cuchillas",
+        "velocidad": 5,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 1,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 6,
+        "instruccion": "Colocamos nuevamente la Mariposa y añadimos las fabes con el caldo que teníamos reservadas. Cerramos la jarra y ponemos encima el recipiente Vaporera de dos niveles con las almejas. Programamos 10 minutos, 120 °C con la Vaporera de dos niveles, Cuchara MamboMix, velocidad 1, con la Cuchara MamboMix (función SlowMambo). Comprobamos que se han abierto las almejas y si no, programamos 2 minutos más.",
+        "accesorio": "Vaporera",
+        "velocidad": 1,
+        "temperatura_c": 120,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 12,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "«Giro a la izquierda» de Thermomix: con la Cuchara MamboMix (función SlowMambo). El manual de la Mambo no documenta un giro inverso como tal (NO VERIFICADO).",
+          "«Temperatura Varoma» de Thermomix ≈ 120 °C (equivalencia NO VERIFICADA; el texto reescrito no permite distinguirla de un 120 °C explícito).",
+          "«Velocidad cuchara» de Thermomix: Cuchara MamboMix a velocidad 1 (equivalencia conservadora, sin cifra oficial).",
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 7,
+        "instruccion": "Servimos las fabes en un recipiente con las almejas por encima. Espolvoreamos con perejil.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      }
+    ],
+    "nutricion": {
+      "kcal": 231,
+      "proteinas_g": 9.7,
+      "grasas_g": 13.9,
+      "carbohidratos_g": 16.8,
+      "estimada": true
+    },
+    "fuente_url": "https://www.thermorecetas.com/fabes-con-almejas-en-salsa-verde/",
+    "creado_en": "2026-12-12"
   }
 ]
