@@ -184,6 +184,7 @@ async function main() {
   const slugsArg = argValue("--slugs");
   const note = argValue("--note");
   const deadlineMin = Number(argValue("--deadline-min") ?? 0);
+  const olderThanDays = Number(argValue("--older-than-days") ?? 0);
 
   if (!process.env.GEMINI_API_KEY) {
     console.warn("GEMINI_API_KEY not set — skipping dish art generation.");
@@ -203,6 +204,12 @@ async function main() {
   } else {
     // Cron scope: only fresh recipes. The manual backfill owns the backlog.
     targets = targets.filter((r) => (r.creado_en ?? "") >= since);
+  }
+  if (olderThanDays > 0) {
+    // Backfill scope: leave recipes created within the last N days to the
+    // daily cron, which generates them with their rescued reference photo.
+    const cutoff = new Date(Date.now() - olderThanDays * 86_400_000).toISOString().slice(0, 10);
+    targets = targets.filter((r) => (r.creado_en ?? "") < cutoff);
   }
   const batch = targets.slice(0, limit);
 
