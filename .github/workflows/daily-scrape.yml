@@ -31,9 +31,20 @@ jobs:
       - name: Fix categories, encoding, conversion rules
         run: npx tsx scripts/fix-recipes.ts
 
-      # Own branded images (site identity) replace scraped photos entirely —
-      # deterministic, offline and idempotent, so the old download/repair
-      # chain is gone for good.
+      # Image rule: the rescued source photo is REFERENCE-ONLY (dish guide,
+      # never published); the published image is own brand art. New recipes
+      # get dedicated dish art at birth — gen-dish-art covers the ones created
+      # in the last days, the manual backfill owns the older backlog.
+      - name: Rescue reference photos (reference-only)
+        run: npx tsx scripts/enrich-images.ts --limit 12 && npx tsx scripts/download-images.ts --limit 12
+        continue-on-error: true
+
+      - name: Generate brand dish art for new recipes
+        run: npx tsx scripts/gen-dish-art.ts --days 7 --limit 12 --deadline-min 10
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        continue-on-error: true
+
       - name: Generate own recipe images
         run: npx tsx scripts/generate-recipe-images.ts
 

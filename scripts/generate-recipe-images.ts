@@ -496,7 +496,10 @@ async function generateOne(r: Recipe): Promise<void> {
   // Seed recipes keep their dedicated dish art; the rest use the rescued
   // source photo of the actual dish as the visual base — in recipe niches
   // the real plate beats generic art.
-  const override = SLUG_ART[r.slug];
+  // Auto-detect dedicated art generated outside SLUG_ART (cron pipeline):
+  // assets/own-art/gen-{slug}.jpg wins over the photo/category fallbacks.
+  const autoArt = `gen-${r.slug}.jpg`;
+  const override = SLUG_ART[r.slug] ?? (fs.existsSync(path.join(ART_DIR, autoArt)) ? autoArt : undefined);
   const photo = findRescuedPhoto(r.slug);
 
   const [h1, h2, h3] = [

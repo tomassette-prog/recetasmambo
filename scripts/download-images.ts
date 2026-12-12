@@ -145,13 +145,22 @@ async function main() {
   console.log(`  Recipes: ${recipes.length}`);
   console.log(`  Output:  ${IMAGES_DIR}\n`);
 
+  // --limit bounds DOWNLOADS of missing local files, not rows scanned from
+  // the top: new recipes land at the tail of the store, so a scan window over
+  // the first N rows would never reach them.
+  const needsRef = recipes.filter((r) => {
+    const p = path.join(IMAGES_DIR, `${r.slug || slugify(r.titulo)}.jpg`);
+    return !(fs.existsSync(p) && fs.statSync(p).size > 5000);
+  });
+  const worklist = needsRef.slice(0, limit);
+  console.log(`  Missing local refs: ${needsRef.length} · processing ${worklist.length}\n`);
+
   let downloaded = 0;
   let skipped = 0;
   let failed = 0;
   let count = 0;
 
-  for (const recipe of recipes) {
-    if (count >= limit) break;
+  for (const recipe of worklist) {
     count++;
 
     const slug = recipe.slug || slugify(recipe.titulo);
@@ -174,7 +183,7 @@ async function main() {
     }
 
     process.stdout.write(
-      `\r  [${count}/${Math.min(limit, recipes.length)}] ${recipe.titulo.slice(0, 50).padEnd(50)}`
+      `\r  [${count}/${worklist.length}] ${recipe.titulo.slice(0, 50).padEnd(50)}`
     );
 
     let success = false;
