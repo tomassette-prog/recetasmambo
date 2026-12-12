@@ -9,6 +9,11 @@ export const metadata: Metadata = {
 
 const GUIAS = [
   {
+    href: "/guias/equivalencias",
+    titulo: "Equivalencias Thermomix → Mambo",
+    resumen: "El estándar completo de conversión: velocidades, temperaturas, tiempos, accesorios y nomenclatura oficial. Así se lee cada paso de nuestras recetas.",
+  },
+  {
     href: "/guias/velocidad-progresiva",
     titulo: "Velocidad progresiva en Mambo",
     resumen: "La Mambo no la programa — pero se hace a mano en 10 segundos. Te explicamos cómo, y nuestras recetas ya te marcan la rampa.",

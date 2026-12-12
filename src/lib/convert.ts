@@ -805,17 +805,24 @@ export function convertStep(raw: string, index: number): MamboStep {
   const tiempoAbierto = RE_TIEMPO_ABIERTO.test(t) && time.minutos === null;
   const pulsosTurbo = speed.velocidad === "Turbo" && RE_PULSOS_TURBO.test(t);
 
+  // User-facing note policy: only a genuine parse failure is a warning. A time
+  // or speed the user can still follow from the text is guidance, not an error.
   if (time.sinParsear && !tiempoAbierto) {
-    sinConvertir = true;
-    notas.push("El texto menciona un tiempo que no se ha podido convertir; revisar manualmente.");
+    notas.push("Tiempo orientativo sin cifra exacta: guíate por la indicación del paso.");
+    if (confianza === "alta") confianza = "media";
   }
   if (speed.sinParsear) {
-    sinConvertir = true;
-    notas.push(
-      /\bmisma\s+(?:temperatura\s+y\s+)?velocidad\b/.test(t)
-        ? "«La misma velocidad» remite al paso anterior: el motor no arrastra parámetros entre pasos; revisar manualmente."
-        : "El texto menciona una velocidad que no se ha podido convertir; revisar manualmente."
-    );
+    if (/\bmisma\s+(?:temperatura\s+y\s+)?velocidad\b/.test(t)) {
+      notas.push(
+        "«A la misma velocidad» del paso anterior: repite la velocidad que ya usaste (la Mambo no guarda la programación entre pasos)."
+      );
+      if (confianza === "alta") confianza = "media";
+    } else {
+      sinConvertir = true;
+      notas.push(
+        "El texto menciona una velocidad que no se ha podido interpretar: compruébala antes de programar."
+      );
+    }
   }
   if (time.nota) {
     notas.push(time.nota);
@@ -858,12 +865,10 @@ export function convertStep(raw: string, index: number): MamboStep {
     } else if (/\bmisma\s+temperatura\b/.test(t)) {
       notas.push("Horno a la misma temperatura del paso anterior.");
     }
-    if (time.minutos === null && !tiempoAbierto && /\b(minutos?|segundos?|horas?)\b/.test(t))
-      sinConvertir = true;
   } else if (tipo === "robot") {
     if (velocidad === null && !speed.sinParsear) {
-      sinConvertir = true;
-      notas.push("El texto original no indica velocidad de la Mambo; hay que revisar manualmente.");
+      notas.push("El paso no fija velocidad: ajústala según el punto descrito en el texto.");
+      if (confianza === "alta") confianza = "media";
     }
     if (
       time.minutos === null &&
@@ -873,22 +878,23 @@ export function convertStep(raw: string, index: number): MamboStep {
       !/\bminutos?\b.*\bno\s+fij/.test(t)
     ) {
       if (/\b(minutos?|segundos?|horas?)\b/.test(t)) {
-        // already flagged by sinParsear
+        // already covered by the sinParsear guidance note
       } else {
-        sinConvertir = true;
         notas.push(
           /tiempo\s+(?:indicad\w*\s+(?:en|por)\s+el\s+|que\s+indique\s+el\s+)paquete/.test(t)
-            ? "El tiempo de programación depende del paquete del ingrediente: revisar manualmente."
-            : "El texto original no indica tiempo de programación; hay que revisar manualmente."
+            ? "El tiempo depende del paquete del ingrediente: usa el que indique el envase."
+            : "Sin tiempo fijo: cocina según el punto indicado en el texto."
         );
+        if (confianza === "alta") confianza = "media";
       }
     }
     if (temp.sinCalor && temp.nota) notas.push(temp.nota);
     if (temp.temperatura !== null && temp.nota) notas.push(temp.nota);
     if (/\bmisma\s+temperatura\b/.test(t) && temp.temperatura === null && !temp.sinCalor) {
       notas.push(
-        "«La misma temperatura» remite al paso anterior: el motor no arrastra parámetros entre pasos; revisar manualmente."
+        "«A la misma temperatura» del paso anterior: repite la temperatura anterior (la Mambo no guarda la programación entre pasos)."
       );
+      if (confianza === "alta") confianza = "media";
     }
     if (pulsosTurbo && time.minutos === null) {
       notas.push(
@@ -945,7 +951,7 @@ export function convertStep(raw: string, index: number): MamboStep {
     if (speed.nota && (speed.aproximada || speed.especial)) notas.push(speed.nota);
     if (inferido) {
       if (confianza === "alta") confianza = "media";
-      notas.push(`Accesorio «${accesorio}» inferido de la acción descrita (no se nombra en el texto).`);
+      notas.push(`Usa la «${accesorio}»: es el accesorio que corresponde a la acción de este paso.`);
     }
     if (temperaturaC !== null && velocidad === 0 && accesorio === "Ninguno") {
       notas.push("Cocción sin movimiento (velocidad 0).");

@@ -292,13 +292,14 @@ describe("convertStep (before/after audit cases)", () => {
     expect(p.confianza).toBe("alta");
   });
 
-  it("robot steps with missing parameters are flagged, never guessed", () => {
+  it("robot steps with missing parameters get guided notes, not flags", () => {
     const p = convertStep("Batimos la nata.", 0);
-    expect(p.sin_convertir).toBe(true);
-    expect(p.confianza).toBe("baja");
+    expect(p.sin_convertir).toBeFalsy();
+    expect(p.confianza).toBe("media");
     expect(p.tiempo_minutos).toBeNull();
     expect(p.velocidad).toBeNull();
-    expect(p.notas_conversion?.join(" ")).toContain("revisar manualmente");
+    expect(p.notas_conversion?.join(" ")).toContain("ajústala según el punto");
+    expect(p.notas_conversion?.join(" ")).toContain("Sin tiempo fijo");
   });
 
   it("«sin tiempo» is an open-time run, not a missing parameter", () => {
@@ -359,23 +360,26 @@ describe("convertStep (before/after audit cases)", () => {
     expect(p.notas_conversion?.join(" ")).not.toContain("Paso de horno");
   });
 
-  it("«la misma velocidad» stays flagged with an explanatory cross-reference note", () => {
+  it("«la misma velocidad» becomes a guided cross-reference to the previous step", () => {
     const p = convertStep(
       "Comprobar que los tomates no hayan soltado mucha agua. Si veis que está muy aguado alargar la cocción otros 5 minutos a la misma temperatura y velocidad.",
       0
     );
-    expect(p.sin_convertir).toBe(true);
-    expect(p.notas_conversion?.join(" ")).toContain("La misma velocidad");
+    expect(p.sin_convertir).toBeFalsy();
+    expect(p.confianza).toBe("media");
+    expect(p.notas_conversion?.join(" ")).toContain("misma velocidad");
     expect(p.notas_conversion?.join(" ")).toContain("paso anterior");
   });
 
-  it("«el tiempo indicado en el paquete» stays flagged with a specific note", () => {
+  it("«el tiempo indicado en el paquete» gets a specific guidance note", () => {
     const p = convertStep(
       "Agregamos la pasta y programamos el tiempo indicado en el paquete, 100 °C, Cuchara MamboMix, velocidad 1.",
       0
     );
-    expect(p.sin_convertir).toBe(true);
+    expect(p.sin_convertir).toBeFalsy();
+    expect(p.confianza).toBe("media");
     expect(p.notas_conversion?.join(" ")).toContain("paquete");
+    expect(p.notas_conversion?.join(" ")).toContain("envase");
   });
 
   it("standard equivalences survive re-conversion without floating caveats", () => {
