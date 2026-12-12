@@ -24,8 +24,14 @@ const RECIPES_PATH = path.join(process.cwd(), "data", "recipes.json");
 const ART_DIR = path.join(process.cwd(), "assets", "own-art");
 const OUT_DIR = path.join(process.cwd(), "public", "images", "own");
 
-const W = 1200;
-const H = 800;
+const W = 1536;
+const H = 1024;
+
+// Design space of the brand overlay (chip + watermark + scrim): keeping the
+// original 1200x800 coordinates in a viewBox preserves the exact brand look
+// at the higher composition resolution.
+const DW = 1200;
+const DH = 800;
 
 const CATEGORIES: Record<string, { nombre: string; color: string }> = {
   "sopas-y-cremas": { nombre: "Sopas y Cremas", color: "#F59E0B" },
@@ -455,10 +461,10 @@ function overlaySvg(
              <stop offset="1" stop-color="#000000" stop-opacity="${(0.6 * k).toFixed(2)}"/>
            </linearGradient>`;
 
-  const chipX = chipRight ? W - 40 - (categoryName.length * 14.5 + 64) : 40;
+  const chipX = chipRight ? DW - 40 - (categoryName.length * 14.5 + 64) : 40;
 
   return Buffer.from(`
-    <svg width="${W}" height="${H}" xmlns="http://www.w3.org/2000/svg">
+    <svg width="${W}" height="${H}" viewBox="0 0 ${DW} ${DH}" xmlns="http://www.w3.org/2000/svg">
       <defs>
         ${scrimDefs}
         <linearGradient id="topshade" x1="0" y1="0" x2="0" y2="1">
@@ -466,8 +472,8 @@ function overlaySvg(
           <stop offset="1" stop-color="#000000" stop-opacity="0"/>
         </linearGradient>
       </defs>
-      <rect width="${W}" height="${H}" fill="url(#scrim)"/>
-      <rect width="${W}" height="150" fill="url(#topshade)"/>
+      <rect width="${DW}" height="${DH}" fill="url(#scrim)"/>
+      <rect width="${DW}" height="150" fill="url(#topshade)"/>
 
       <!-- category chip -->
       <g>
@@ -479,10 +485,10 @@ function overlaySvg(
 
       <!-- brand watermark with site address -->
       <g>
-        <text x="${W - 40}" y="${H - 42}" text-anchor="end"
+        <text x="${DW - 40}" y="${DH - 42}" text-anchor="end"
               font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700"
               letter-spacing="0.5" fill="#000000" fill-opacity="0.35">recetasmambo.com</text>
-        <text x="${W - 42}" y="${H - 44}" text-anchor="end"
+        <text x="${DW - 42}" y="${DH - 44}" text-anchor="end"
               font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700"
               letter-spacing="0.5" fill="#FFFFFF" fill-opacity="0.92">recetasmambo.com</text>
       </g>
@@ -581,14 +587,14 @@ async function generateOne(r: Recipe): Promise<void> {
   const background = await sharp(filled)
     .extract({ left, top, width: W, height: H })
     .modulate({ saturation, brightness })
-    .jpeg({ quality: 82 })
+    .jpeg({ quality: 88 })
     .toBuffer();
 
   await sharp(background)
     .composite([
       { input: overlaySvg(meta.nombre, meta.color, scrim, chipRight), top: 0, left: 0 },
     ])
-    .jpeg({ quality: 82 })
+    .jpeg({ quality: 88 })
     .toFile(outPath);
 }
 

@@ -90,7 +90,8 @@ export default async function RecipePage({ params }: Props) {
             fill
             className="object-cover"
             priority
-            sizes="100vw"
+            quality={90}
+            sizes="(max-width: 1536px) 100vw, 1536px"
           />
         ) : (
           <div className="w-full h-full flex items-center justify-center text-7xl" style={{ background: "#f5f5f5" }}>{cat?.icono ?? "🍽️"}</div>
