@@ -392,7 +392,7 @@ export function parseSpeed(text: string): ParsedSpeed {
       ...EMPTY_SPEED,
       velocidad: 1,
       especial: true,
-      nota: "«Velocidad cuchara» de Thermomix: Cuchara MamboMix a velocidad 1 (equivalencia conservadora, sin cifra oficial).",
+      nota: "«Velocidad cuchara» de Thermomix → Cuchara MamboMix a velocidad 1 (Estándar Recetas Mambo: remueve sin cortar, función SlowMambo; el accesorio admite hasta velocidad 3).",
     };
   }
 
@@ -401,7 +401,7 @@ export function parseSpeed(text: string): ParsedSpeed {
       ...EMPTY_SPEED,
       velocidad: LIMITES_MAMBO.velocidadMaxPorAccesorio["Cuchara MamboMix"],
       especial: true,
-      nota: "«Modo espiga» de Thermomix: Cuchara MamboMix a velocidad 3 (máximo documentado para amasar; equivalencia sin cifra oficial).",
+      nota: "«Modo espiga» de Thermomix → Cuchara MamboMix a velocidad 3 (Estándar Recetas Mambo: amasado sin cortar; velocidad máxima documentada de la Cuchara MamboMix).",
     };
   }
 
@@ -410,7 +410,7 @@ export function parseSpeed(text: string): ParsedSpeed {
       ...EMPTY_SPEED,
       velocidad: 1,
       especial: true,
-      nota: "«Velocidad Varoma» de Thermomix: no tiene equivalente en Mambo; se propone velocidad 1 (revisar manualmente).",
+      nota: "«Velocidad Varoma» de Thermomix → Cuchara MamboMix a velocidad 1 (Estándar Recetas Mambo: remover suave; la Mambo no tiene velocidad Varoma).",
     };
   }
 
@@ -421,7 +421,7 @@ export function parseSpeed(text: string): ParsedSpeed {
       ...EMPTY_SPEED,
       velocidad: 1,
       especial: true,
-      nota: "«Velocidad cuchara» de Thermomix: Cuchara MamboMix a velocidad 1 (equivalencia conservadora, sin cifra oficial).",
+      nota: "«Velocidad cuchara» de Thermomix → Cuchara MamboMix a velocidad 1 (Estándar Recetas Mambo: remueve sin cortar, función SlowMambo; el accesorio admite hasta velocidad 3).",
     };
   }
   if (/\bcuchara\s+mambo\s*mix\b[^.]{0,30}\bvelocidad\s+3\b/.test(t)) {
@@ -429,7 +429,7 @@ export function parseSpeed(text: string): ParsedSpeed {
       ...EMPTY_SPEED,
       velocidad: LIMITES_MAMBO.velocidadMaxPorAccesorio["Cuchara MamboMix"],
       especial: true,
-      nota: "«Modo espiga» de Thermomix: Cuchara MamboMix a velocidad 3 (máximo documentado para amasar; equivalencia sin cifra oficial).",
+      nota: "«Modo espiga» de Thermomix → Cuchara MamboMix a velocidad 3 (Estándar Recetas Mambo: amasado sin cortar; velocidad máxima documentada de la Cuchara MamboMix).",
     };
   }
 
@@ -467,13 +467,13 @@ export function parseSpeed(text: string): ParsedSpeed {
     };
   }
 
-  // "velocidad máxima" → top of the shared 0-10 scale (no official figure; conservative)
+  // "velocidad máxima" → top of the shared 0-10 scale
   if (/\bvel(?:ocidad)?\.?\s+maxima\b/.test(t)) {
     return {
       ...EMPTY_SPEED,
       velocidad: LIMITES_MAMBO.velocidadMax,
       especial: true,
-      nota: "«Velocidad máxima» de Thermomix interpretada como velocidad 10 (máximo de la escala común 0-10; sin cifra oficial en el manual Mambo).",
+      nota: "«Velocidad máxima» de Thermomix → velocidad 10 (Estándar Recetas Mambo: máximo de la escala común 0-10 de la jarra Unique XL).",
     };
   }
 
@@ -534,28 +534,25 @@ export function parseTemperature(text: string): ParsedTemp {
     };
   }
 
-  // "temperatura Varoma" (Thermomix) → 120 °C (boiling/steam reference of the Mambo manual)
-  if (/\bvaroma\b/.test(t) && /\btemperatura\b/.test(t)) {
+  // "temperatura Varoma" / bare "Varoma" (Thermomix) → 120 °C in the jar.
+  // ESTÁNDAR RECETAS MAMBO: the Mambo has no Varoma mode. 120 °C is the
+  // manual's boil/steam reference temperature. Accessory contexts ("el Varoma"
+  // = the steamer dish, "la Vaporera", "al vapor") do not trigger this and are
+  // handled by parseAccesorio; a text can legitimately contain both.
+  const varomaSinAccesorio = /\bvaroma\b/.test(
+    t
+      // "luz del Varoma" is the Varoma-temperature indicator, not the steamer.
+      .replace(/\b(?:la\s+)?luz\s+(?:del?|de\s+la)\s+varoma\b/g, "varoma")
+      .replace(/\b(?:al|en\s+el|a\s+la|el|del|la|recipiente)\s+varoma\b/g, " ")
+      .replace(/\bvelocidad\s+varoma\b/g, " ")
+      .replace(/\bvaporera\b|\bal\s+vapor\b/g, " ")
+  );
+  if (/\btemperatura\s+varoma\b/.test(t) || varomaSinAccesorio) {
     return {
       ...EMPTY_TEMP,
       temperatura: 120,
-      inferida: true,
-      nota: "«Temperatura Varoma» de Thermomix ≈ 120 °C (temperatura de referencia del manual Mambo para hervor/vapor).",
-    };
-  }
-
-  // Rewritten form ("temperatura Varoma" → "120 °C con la Vaporera de dos niveles"):
-  // recognize it again so the NO-VERIFIED equivalence survives re-conversion.
-  if (
-    /\bvaporera\b/.test(t) &&
-    !/\bvaroma\b/.test(t) &&
-    (/\b120\s*(?:º|°|˚)(?:\s*c\b)?/.test(t) || /\b120\s*grados\b/.test(t))
-  ) {
-    return {
-      ...EMPTY_TEMP,
-      temperatura: 120,
-      inferida: true,
-      nota: "«Temperatura Varoma» de Thermomix ≈ 120 °C (equivalencia NO VERIFICADA; el texto reescrito no permite distinguirla de un 120 °C explícito).",
+      inferida: false,
+      nota: "«Temperatura Varoma» de Thermomix → 120 °C en la jarra (Estándar Recetas Mambo: la Mambo no tiene modo Varoma; 120 °C es la temperatura de referencia del manual para hervor/vapor, sin accesorio).",
     };
   }
 
@@ -583,8 +580,8 @@ export function parseTemperature(text: string): ParsedTemp {
         return {
           ...EMPTY_TEMP,
           temperatura: valor,
-          inferida: true,
-          nota: `${valor} °C es válido en Mambo CooKing (37-180 °C) pero no verificado en generaciones anteriores de Mambo (máx. 120 °C).`,
+          inferida: false,
+          nota: `${valor} °C: válido en Mambo Cooking Total Gourmet (37-180 °C, manual oficial). En generaciones anteriores de Mambo (máx. 120 °C) usa 120 °C y alarga el tiempo de cocción.`,
         };
       }
       return { ...EMPTY_TEMP, temperatura: valor };
@@ -602,14 +599,22 @@ export type ParsedAccesorio = {
 };
 
 export function parseAccesorio(text: string, velocidad: number | "Turbo" | null): ParsedAccesorio {
-  const t = toLower(text);
+  // "luz del Varoma" is a temperature indicator, never the steamer accessory.
+  const t = toLower(text).replace(/\bluz\s+(?:del?|de\s+la)\s+varoma\b/g, " ");
 
   if (/\bcestillo\b/.test(t)) return { accesorio: "Cestillo de hervir", inferido: false };
-  if (/\bvaporera\b|\bal\s+vapor\b|\bcocinar\s+(?:al\s+)?vapor\b|\bvaroma\b/.test(t))
+  // The steamer is an ACCESSORY context only: "el/al Varoma" (the Varoma
+  // steamer dish), "la Vaporera", "al vapor". A bare "Varoma" is the Thermomix
+  // TEMPERATURE mode and must not imply the steamer (see parseTemperature).
+  if (
+    /\bvaporera\b|\bal\s+vapor\b|\bcocinar\s+(?:al\s+)?vapor\b|\b(?:al|en\s+el|a\s+la|el|del|la|recipiente)\s+varoma\b/.test(
+      t
+    )
+  )
     return { accesorio: "Vaporera", inferido: false };
   if (/\bmariposa\b/.test(t)) return { accesorio: "Mariposa", inferido: false };
   if (
-    /\bmambo\s*mix\b|\bcuchara\s+mambo\b|\bvelocidad\s+(?:de\s+)?cuchara\b|\bespiga\b|\bgiro\s+(?:a\s+la\s+)?izquierda\b|\bgiro\s+inverso\b/.test(
+    /\bmambo\s*mix\b|\bcuchara\s+mambo\b|\bvelocidad\s+(?:de\s+)?cuchara\b|\bespiga\b|\bgiro\s+(?:a\s+la\s+)?izquierda\b|\bgiro\s+inverso\b|\bvelocidad\s+varoma\b|\bantes\s+velocidad\s+varoma\b/.test(
       t
     )
   )
@@ -643,17 +648,25 @@ export function rewriteToMambo(text: string, tipo: TipoPasoMambo = "robot"): str
   let s = text;
 
   // Thermomix parameter phrasing → Mambo phrasing.
-  // In robot steps the steamer is part of the program; in manual/horno steps the
-  // phrase usually just describes a liquid's temperature.
+  // "temperatura Varoma" is a TEMPERATURE (120 °C in the jar, no accessory):
+  // only accessory contexts get the steamer.
+  s = s.replace(/\btemperatura\s+varoma\b/gi, "120 °C");
+  s = s.replace(/\b(?:el\s+)?recipiente\s+varoma\b/gi, "la Vaporera de dos niveles");
   s = s.replace(
-    /\btemperatura\s+varoma\b/gi,
-    tipo === "robot" ? "120 °C con la Vaporera de dos niveles" : "120 °C"
+    /\bhasta\s+que\s+se\s+apague\s+la\s+luz\s+(?:del?|de\s+la)\s+varoma\b/gi,
+    "hasta que la jarra alcance los 120 °C (la Mambo no tiene este indicador: mira la temperatura en el panel)"
+  );
+  s = s.replace(
+    /\bluz\s+(?:del?|de\s+la)\s+varoma\b/gi,
+    "luz del modo de vapor de la Thermomix (en la Mambo: mira la temperatura en el panel)"
   );
   s = s.replace(/\bel\s+varoma\b/gi, "la Vaporera de dos niveles");
   s = s.replace(/\bal\s+varoma\b/gi, "a la Vaporera de dos niveles");
+  s = s.replace(/\ba\s+la\s+varoma\b/gi, "a la Vaporera de dos niveles");
+  s = s.replace(/\bla\s+varoma\b/gi, "la Vaporera de dos niveles");
   s = s.replace(/\bdel\s+varoma\b/gi, "de la Vaporera de dos niveles");
   s = s.replace(/(?<!antes )\bvelocidad\s+varoma\b/gi, "velocidad 1 (antes velocidad Varoma)");
-  s = s.replace(/(?<!velocidad )\bvaroma\b/gi, "Vaporera de dos niveles");
+  s = s.replace(/(?<!velocidad )\bvaroma\b/gi, "120 °C");
 
   s = s.replace(/\bvelocidad\s+(?:de\s+)?cuchara\b/gi, "Cuchara MamboMix, velocidad 1");
   s = s.replace(/\b(?:modo|velocidad)\s+espiga\b/gi, "Cuchara MamboMix, velocidad 3");
@@ -812,13 +825,12 @@ export function convertStep(raw: string, index: number): MamboStep {
     notas.push("Sin tiempo fijo: cocinar según el punto indicado en el texto.");
     if (confianza === "alta") confianza = "media";
   }
-  // NO-VERIFIED Thermomix equivalences, recognized also in their rewritten form
-  // so the confidence marks survive re-conversion (see the conversion doc).
+  // Thermomix terms with no official Mambo counterpart: mapped by the
+  // documented project standard (Estándar Recetas Mambo), not approximated.
   if (/\bgiro\s+(?:a\s+la\s+)?izquierda\b|\bgiro\s+inverso\b|\bfuncion\s+slowmambo\b/.test(t)) {
     notas.push(
-      "«Giro a la izquierda» de Thermomix: con la Cuchara MamboMix (función SlowMambo). El manual de la Mambo no documenta un giro inverso como tal (NO VERIFICADO)."
+      "«Giro a la izquierda» de Thermomix → Cuchara MamboMix (función SlowMambo) (Estándar Recetas Mambo: la Mambo no tiene giro inverso; la Cuchara MamboMix remueve sin cortar, que es el efecto buscado)."
     );
-    if (confianza === "alta") confianza = "media";
   }
   if (
     (/\bcon\s+la\s+espatula\s+(?:colocada|puesta|montada)\b/.test(t) ||
@@ -827,9 +839,8 @@ export function convertStep(raw: string, index: number): MamboStep {
     !speed.especial
   ) {
     notas.push(
-      "«Con la espátula» (accesorio de remover de Thermomix): Cuchara MamboMix (equivalencia NO VERIFICADA)."
+      "«Con la espátula» de Thermomix → Cuchara MamboMix (Estándar Recetas Mambo: accesorio de remover equivalente; la espátula de Thermomix no es compatible con la Mambo)."
     );
-    if (confianza === "alta") confianza = "media";
   }
 
   let velocidad: number | "Turbo" | null = speed.velocidad;
@@ -925,7 +936,7 @@ export function convertStep(raw: string, index: number): MamboStep {
         `Velocidad progresiva ${speed.progresiva.join("-")}: la Mambo no la programa; ajusta la velocidad a mano en ${tramos} ${tramos === 1 ? "tramo" : "tramos"}.`
       );
     }
-    if (speed.aproximada || speed.especial) {
+    if (speed.aproximada) {
       if (confianza === "alta") confianza = "media";
     }
     if (temp.inferida) {

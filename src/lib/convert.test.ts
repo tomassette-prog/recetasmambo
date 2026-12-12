@@ -378,23 +378,23 @@ describe("convertStep (before/after audit cases)", () => {
     expect(p.notas_conversion?.join(" ")).toContain("paquete");
   });
 
-  it("NO-VERIFIED equivalence marks survive re-conversion (no confidence laundering)", () => {
+  it("standard equivalences survive re-conversion without floating caveats", () => {
     const cuchara1 = convertStep("Removemos la crema a velocidad cuchara, 5 minutos, 90º.", 0);
     const cuchara2 = convertStep(cuchara1.instruccion, 0);
-    expect(cuchara2.confianza).toBe("media");
-    expect(cuchara2.notas_conversion?.join(" ")).toContain("Velocidad cuchara");
+    expect(cuchara2.confianza).toBe("alta");
+    expect(cuchara2.notas_conversion?.join(" ")).toContain("Estándar Recetas Mambo");
     expect(cuchara2.velocidad).toBe(1);
 
     const varoma1 = convertStep("Programamos 15 minutos, temperatura Varoma, velocidad 1.", 0);
     const varoma2 = convertStep(varoma1.instruccion, 0);
-    expect(varoma2.confianza).toBe("media");
+    expect(varoma2.confianza).toBe("alta");
     expect(varoma2.temperatura_c).toBe(120);
-    expect(varoma2.notas_conversion?.join(" ")).toContain("Varoma");
+    expect(varoma2.notas_conversion?.join(" ") ?? "").not.toContain("NO VERIFICADA");
 
     const giro1 = convertStep("Sofreímos 5 minutos, 120º, velocidad 2 y giro a la izquierda.", 0);
     const giro2 = convertStep(giro1.instruccion, 0);
-    expect(giro2.confianza).toBe("media");
-    expect(giro2.notas_conversion?.join(" ")).toContain("NO VERIFICADO");
+    expect(giro2.confianza).toBe("alta");
+    expect(giro2.notas_conversion?.join(" ")).toContain("Estándar Recetas Mambo");
 
     const media1 = convertStep("Montamos la nata, bien fría, 3 minutos, a velocidad 3 1/2.", 0);
     const media2 = convertStep(media1.instruccion, 0);
@@ -475,14 +475,27 @@ describe("convertStep (before/after audit cases)", () => {
 
   it("does not cap speeds for the steamer (no accessory limit is documented)", () => {
     const p = convertStep(
-      "Echamos en el vaso, el agua y lo programamos 10 minutos, temperatura varoma y velocidad 1.",
+      "Cocinamos al Varoma 20 minutos, temperatura Varoma, velocidad 1.",
       0
     );
     expect(p.accesorio).toBe("Vaporera");
     expect(p.velocidad).toBe(1);
-    expect(p.confianza).toBe("media"); // Varoma equivalence note, not a limit violation
+    expect(p.confianza).toBe("alta"); // defined standard equivalence, not a limit violation
     expect(p.notas_conversion?.join(" ")).not.toContain("máximo documentado");
     expect(p.instruccion).toContain("la Vaporera de dos niveles");
+  });
+
+  it("a Varoma-temperature sauté does not attach the steamer (temperature ≠ accessory)", () => {
+    const p = convertStep(
+      "Añade el aceite y sofríe 10 minutos, temperatura Varoma, velocidad cuchara.",
+      0
+    );
+    expect(p.accesorio).toBe("Cuchara MamboMix");
+    expect(p.temperatura_c).toBe(120);
+    expect(p.instruccion).not.toContain("Vaporera");
+    expect(p.instruccion).toContain("120 °C");
+    expect(p.notas_conversion?.join(" ")).toContain("Estándar Recetas Mambo");
+    expect(p.confianza).toBe("alta");
   });
 
   it("is idempotent: re-converting rewritten text keeps the same machine parameters", () => {
