@@ -103482,5 +103482,568 @@
     },
     "fuente_url": "https://www.thermorecetas.com/coctel-de-cava-y-pacharan/",
     "creado_en": "2026-12-13"
+  },
+  {
+    "id": "500b0e13-0e01-419e-9514-3c55abb9dd39",
+    "slug": "lubina-a-la-espalda-cocinada-en-el-horno-con-almejas-en-salsa",
+    "titulo": "Lubina a la espalda cocinada en el horno con almejas en salsa",
+    "descripcion": "Lubina a la espalda cocinada en el horno con almejas en salsa: receta de pescado para 4 personas con un tiempo total de 73 min. Ingredientes principales: ubinas grandes abiertas por la mitad (decid en la pescadería que os las preparen para hacer a la espalda), r de aceite de oliva virgen extra, ajo. Los 11 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/lubina-a-la-espalda-cocinada-en-el-horno-con-almejas-en-salsa.jpg",
+    "categoria": "pescados",
+    "tiempo_total_min": 73,
+    "comensales": 4,
+    "dificultad": "Difícil",
+    "ingredientes": [
+      "2 lubinas grandes abiertas por la mitad (decid en la pescadería que os las preparen para hacer a la espalda)",
+      "50 gr de aceite de oliva virgen extra",
+      "4 dientes de ajo",
+      "1/2 cucharadita pequeña de sal gorda",
+      "el cubilete lleno de hojas de perejil",
+      "500 gr de almejas",
+      "50 gr de aceite de oliva virgen extra",
+      "70 gr de cebolla",
+      "2 diente de ajo",
+      "1 cucharadita de pan rallado",
+      "70 gr de vino blanco",
+      "70 gr de agua",
+      "el zumo de medio limón",
+      "sal al gusto",
+      "medio cubilete de hojas de perejil"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Ponemos las almejas en agua y sal un mínimo de media hora, para que suelten la tierra. Frotamos unas contra otras y las enjuagamos bien bajo el chorro de agua fría. Las colocamos en el cestillo y reservamos.",
+        "accesorio": "Cestillo de hervir",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 30,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "En primer lugar vamos a preparar el aceite de ajo y perejil. Para ello echamos en la jarra los 50 gr de aceite, los 4 dientes de ajo, la 1/2 cucharadita de sal gorda y el cubilete de hojas de perejil. Trituramos 30 segundos, subiendo la velocidad de forma progresiva 5 y 7 (ajústala a mano: la Mambo no tiene velocidad progresiva). Retiramos de la jarra y no lo lavamos.",
+        "accesorio": "Cuchillas",
+        "velocidad": 7,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.5,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Velocidad progresiva 5-7: la Mambo no la programa; ajusta la velocidad a mano en 2 tramos."
+        ],
+        "velocidad_progresiva": [
+          5,
+          7
+        ]
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Colocamos las lubinas en una fuente de horno con la piel hacia abajo y echamos este aceite por encima y lo extendemos bien para que se impregne por todas partes. Dejamos macerar unos minutos mientras se precalienta el horno.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "horno",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Tiempo orientativo sin cifra exacta: guíate por la indicación del paso.",
+          "Paso de horno: se programa en el horno, no en la Mambo."
+        ]
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "Precalentamos el horno a 180 °C.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "horno",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Paso de horno: se programa en el horno, no en la Mambo.",
+          "Horno a 180 °C."
+        ]
+      },
+      {
+        "paso_numero": 5,
+        "instruccion": "Ahora vamos a prepara las almejas. Echamos en la jarra el aceite, la cebolla y los ajos para hacer el sofrito, y programamos 7 minutos, 120 °C, velocidad 3 ½.",
+        "accesorio": "Cuchillas",
+        "velocidad": 3,
+        "temperatura_c": 120,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 7,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 6,
+        "instruccion": "(Ahora metemos el pescado al horno para que se vaya haciendo mientras terminamos con las almejas).",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "horno",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Paso de horno: se programa en el horno, no en la Mambo."
+        ]
+      },
+      {
+        "paso_numero": 7,
+        "instruccion": "Seguidamente, añadimos el pan rallado, el vino, el agua, el zumo de limón y la sal, introducimos el cestillo con las almejas espolvoreadas con un poco de perejil troceado, sazonamos y programamos 15 minutos, 120 °C, velocidad 2.",
+        "accesorio": "Cestillo de hervir",
+        "velocidad": 2,
+        "temperatura_c": 120,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 15,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 8,
+        "instruccion": "Comprobamos que se han abierto las almejas, de no ser así, programamos unos minutos más.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Tiempo orientativo sin cifra exacta: guíate por la indicación del paso.",
+          "El paso no fija velocidad: ajústala según el punto descrito en el texto."
+        ]
+      },
+      {
+        "paso_numero": 9,
+        "instruccion": "Retiramos el cestillo y echamos el contenido en una fuente de servir. Rectificamos el punto de sal, y vertemos la salsa sobre las almejas y servimos muy calientes, adornándolas con el resto de perejil troceado.",
+        "accesorio": "Cestillo de hervir",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 10,
+        "instruccion": "Si deseamos hacer más cantidad de almejas, las ponemos en la Vaporera de dos niveles, y hacemos el resto de la receta igual, teniendo en cuenta que debe dejar espacio para cuando se abran las almejas.",
+        "accesorio": "Vaporera",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 11,
+        "instruccion": "Servimos el pescado acompañado de las almejas. Ojo con el punto del pescado, ya que no debemos pasarlo. Unos 15-20 minutos a 180 °C deberían ser suficientes si las lubinas no son excesivamente grandes.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 15,
+        "tiempo_max_minutos": 20,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      }
+    ],
+    "nutricion": {
+      "kcal": 345,
+      "proteinas_g": 14.6,
+      "grasas_g": 26.4,
+      "carbohidratos_g": 9.1,
+      "estimada": true
+    },
+    "fuente_url": "https://www.thermorecetas.com/lubina-la-espalda-cocinada-en-el-horno-con-almejas-en-salsa/",
+    "creado_en": "2026-12-14"
+  },
+  {
+    "id": "7dd157cf-caee-4b06-9b8b-569270f2bdf9",
+    "slug": "crema-de-lentejas-con-foie-y-laminas-de-pan",
+    "titulo": "Crema de lentejas con foie y láminas de pan",
+    "descripcion": "Crema de lentejas con foie y láminas de pan: receta de sopa o crema para 4 personas con un tiempo total de 35 min. Ingredientes principales: mantequilla, 1 chalota, lentejas. Los 5 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/crema-de-lentejas-con-foie-y-laminas-de-pan.jpg",
+    "categoria": "sopas-y-cremas",
+    "tiempo_total_min": 35,
+    "comensales": 4,
+    "dificultad": "Media",
+    "ingredientes": [
+      "25 g de mantequilla",
+      "1 chalota",
+      "140 g de lentejas",
+      "700 g de caldo de ave o de verduras",
+      "1 hoja pequeña de laurel",
+      "100 g de foie gras de pato",
+      "Perejil picado",
+      "Romero y tomillo",
+      "Sal y pimienta",
+      "Rebanadas finas de pan"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Pelar y picar la chalota durante 5 segundos, velocidad 3. Bajar los trocitos hacia las cuchillas, añadir la mantequilla y pochar durante 5 minutos, 90 °C, velocidad 1.",
+        "accesorio": "Cuchillas",
+        "velocidad": 3,
+        "temperatura_c": 90,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 5.08,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Añadir las lentejas y la hoja de laurel. Aromatizar con perejil picado, tomillo y romero seco. Agregar el caldo y programar 30 minutos, 100 °C, velocidad 1.",
+        "accesorio": "Cuchillas",
+        "velocidad": 1,
+        "temperatura_c": 100,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 30,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Transcurrido el tiempo, retirar la hoja de laurel y escurrir las lentejas reservando el caldo. Poner de nuevo las lentejas en la jarra y triturar durante 15 segundos, velocidad 7. Bajar los trocitos hacia las cuchillas. Programar velocidad 4 sin tiempo e ir añadiendo a través del abertura de la tapa el caldo hasta conseguir una crema con la textura deseada.",
+        "accesorio": "Cuchillas",
+        "velocidad": 7,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.25,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "Tostar las rebanadas de pan hasta conseguir un color tostado. Mientras, cortar el foie gran en láminas finas.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 5,
+        "instruccion": "Repartir la crema en 4 platos o cuencos bonitos, colocar las láminas encima y servir acompañado del pan tostado.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      }
+    ],
+    "nutricion": {
+      "kcal": 85,
+      "proteinas_g": 3.2,
+      "grasas_g": 5.2,
+      "carbohidratos_g": 7.1,
+      "estimada": true
+    },
+    "fuente_url": "https://www.thermorecetas.com/crema-de-lentejas-con-foie-y-laminas-de-pan/",
+    "creado_en": "2026-12-14"
+  },
+  {
+    "id": "01122ed2-d498-46c1-a295-a77d52778b68",
+    "slug": "tarta-de-nutella-crema-y-nata",
+    "titulo": "Tarta de Nutella, crema y nata",
+    "descripcion": "Tarta de Nutella, crema y nata: receta de postre para 8 personas con un tiempo total de 40 min. Ingredientes principales: Masa de hojaldre (hecha siguiendo la receta del libro base o comprada), Nutella o Nocilla, 2 yemas. Los 7 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/tarta-de-nutella-crema-y-nata.jpg",
+    "categoria": "postres",
+    "tiempo_total_min": 40,
+    "comensales": 8,
+    "dificultad": "Media",
+    "ingredientes": [
+      "Masa de hojaldre (hecha siguiendo la receta del libro base o comprada)",
+      "Nutella o Nocilla",
+      "2 yemas",
+      "40 g de azúcar",
+      "250 g de mascarpone",
+      "2 cucharadas de leche",
+      "Clara de huevo o leche para pintar el hojaldre",
+      "500 g de nata para montar",
+      "80 g de azúcar glas",
+      "Un poco de clara o de leche para pintar el hojaldre",
+      "Algo para decorar: frutos secos, frutas del bosque, chocolate en polvo…"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Encendemos el horno con una temperatura de 180 °C",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "horno",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Paso de horno: se programa en el horno, no en la Mambo.",
+          "Horno a 180 °C."
+        ]
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Empezamos la receta preparando la crema. Ponemos la Mariposa en la jarra y añadimos las yemas y el azúcar. Programamos 3 minutos, velocidad 4. Quitamos la Mariposa y añadimos el queso mascarpone y la leche. Mezclamos programando 2 minutos, velocidad 2. Reservamos en la jarra.",
+        "accesorio": "Mariposa",
+        "velocidad": 4,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 5,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Extendemos la masa de hojaldre (si es comprada, la sacamos del frigorífico 10 minutos antes de empezar la receta para que podamos desenrollarla sin problemas) y la untamos con Nutella.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 10,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "Colocamos la base (siempre sobre papel de horno), ya con la Nutella extendida, sobre un molde de unos 26 cms de diámetro, dando forma a los bordes para que quede como se ve en la foto.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 5,
+        "instruccion": "Sobre esta base versamos la crema que acabamos de hacer y pincelamos la parte del hojaldre que se ve con las claras de los huevos que hemos utilizado o con un poco de leche. Metemos nuestra tarta al horno donde estará aproximadamente 25 minutos, hasta que se dore el hojaldre.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 25,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "horno",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Paso de horno: se programa en el horno, no en la Mambo."
+        ]
+      },
+      {
+        "paso_numero": 6,
+        "instruccion": "Mientras se hornea la tarta vamos a hacer la nata. En la jarra bien limpio y seco, con la Mariposa puesta, echamos la nata bien fría. Batimos en velocidad 4 (antes velocidad 3 1/2) hasta que la nata esté montada. Una vez montada le añadimos el azúcar glas y mezclamos cuidadosamente ayudándonos con la espátula. Reservamos en la nevera.",
+        "accesorio": "Mariposa",
+        "velocidad": 4,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Sin tiempo fijo: cocinar según el punto indicado en el texto.",
+          "La Thermomix indicaba velocidad 3 1/2; la Mambo solo admite velocidades enteras (redondeado al entero más cercano)."
+        ]
+      },
+      {
+        "paso_numero": 7,
+        "instruccion": "Cuando el hojaldre esté listo lo sacamos del horno. Al enfriar colocamos en el interior nuestra nata montada y decoramos según nuestros gustos y lo que tengamos en casa (con frutos secos, frutas rojas, chocolate en polvo…).",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      }
+    ],
+    "fuente_url": "https://www.thermorecetas.com/tarta-de-nutella-crema-y-nata/",
+    "creado_en": "2026-12-14"
+  },
+  {
+    "id": "afbbdd99-87d1-4e7d-9c26-27312251ba4c",
+    "slug": "tarta-de-turron-de-jijona-y-trufa",
+    "titulo": "Tarta de turrón de Jijona y trufa",
+    "descripcion": "Tarta de turrón de Jijona y trufa: receta de postre para 4 personas con un tiempo total de 381 min. Ingredientes principales: galletas Digestive, crema de cacao y avellanas, tipo Nutella®, mantequilla a temperatura ambiente. Los 4 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/tarta-de-turron-de-jijona-y-trufa.jpg",
+    "categoria": "postres",
+    "tiempo_total_min": 381,
+    "comensales": 4,
+    "dificultad": "Fácil",
+    "ingredientes": [
+      "200 g de galletas Digestive",
+      "50 g de crema de cacao y avellanas, tipo Nutella®",
+      "80 g de mantequilla a temperatura ambiente",
+      "20 g crocanti de almendras",
+      "200 g de turrón de trufa o praliné de trufa",
+      "250 g de nata para montar",
+      "150 g de leche evaporada",
+      "120 g de queso mascarpone",
+      "70 g de azúcar",
+      "1 sobre de preparado para cuajada",
+      "2 yogures (240 g) de trufa (por ejemplo los de La Lechera - Nestlé®)",
+      "200 g de turrón blando, de Jijona",
+      "250 g de nata para montar",
+      "150 g de leche evaporada",
+      "120 g de queso mascarpone",
+      "70 g de azúcar",
+      "1 sobre de preparado para cuajada",
+      "2 natillas \"crema de turrón \" (por ejemplo las de Danone®) o 2 yogures de \"delicias de turrón\" (de La Lechera®)",
+      "fideos de chocolate",
+      "crocanti de almendras",
+      "2-3 barquillos rellenos de turrón, desmenuzados"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Ponemos las galletas en la jarra de la Mambo y programamos 8 segundos, a velocidad 10. Añadimos la mantequilla, la crema de cacao y avellanas y el crocanti de almendras. Programamos 2 minutos, 50 °C y velocidad 3. Vertemos en un molde desmoldable de 23 cm de diámetro y presionamos con una cuchara o con el cubilete para formar la base. Reservamos en el frigorífico o congelador. Con papel absorbente de cocina retiramos los restos de galleta de la jarra y de la tapa.",
+        "accesorio": "Cuchillas",
+        "velocidad": 10,
+        "temperatura_c": 50,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 2.13,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Sin lavar la jarra, ponemos el turrón de trufa en trozos y programamos 8 segundos, a velocidad 5. Añadimos la nata, la leche evaporada, el queso mascarpone, el azúcar y el sobre de cuajada. Programamos 9 minutos, 90 °C y velocidad 3. Agregamos los yogures y programamos 30 segundos, a velocidad 4. Vertemos sobre la base de galletas y dejamos enfriar. Reservamos en el frigorífico hasta que cuaje. Lavamos y secamos la jarra y la tapa.",
+        "accesorio": "Cuchillas",
+        "velocidad": 5,
+        "temperatura_c": 90,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 9.63,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Ponemos el turrón de Jijona en la jarra y programamos 8 segundos, a velocidad 5. Añadimos la nata, la leche evaporada, el queso mascarpone, el azúcar y el sobre de cuajada. Programamos 9 minutos, 90 °C y velocidad 3. Agregamos la crema de turrón y programamos 30 segundos, a velocidad 4. Cuando la crema de turrón de trufa esté completamente cuajada, con un tenedor hacemos unas marcas en la superficie (ésto lo hacemos para que las dos capas de crema se unan y no separen al desmoldar la tarta). Vertemos la crema que tenemos en la jarra en el molde, con mucho cuidado y despacio. Dejamos enfriar y guardamos en el frigorífico durante un mínimo de 6 horas (mejor si la dejamos de una día para otro).",
+        "accesorio": "Cuchillas",
+        "velocidad": 5,
+        "temperatura_c": 90,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 369.63,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "Decoramos con crocanti de almendras, fideos de chocolate y los barquillos desmenuzados. Desmoldamos, partimos en porciones y servimos.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      }
+    ],
+    "nutricion": {
+      "kcal": 1260,
+      "proteinas_g": 29.7,
+      "grasas_g": 88.4,
+      "carbohidratos_g": 87.1,
+      "estimada": true
+    },
+    "fuente_url": "https://www.misthermorecetas.com/tarta-turron-jijona-trufa/",
+    "creado_en": "2026-12-14"
   }
 ]
