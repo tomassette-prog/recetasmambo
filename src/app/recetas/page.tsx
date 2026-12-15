@@ -32,6 +32,10 @@ export default function RecipesPage() {
 
       {/* Category filter pills */}
       <div className="flex flex-wrap gap-2 mb-8">
+        <Link href="/recetas-de-navidad" className="category-pill">
+          <span className="text-base">🎄</span>
+          Navidad
+        </Link>
         {categories.map((c) => (
           <Link key={c.slug} href={`/categorias/${c.slug}`} className="category-pill">
             <span className="text-base">{c.icono}</span>
