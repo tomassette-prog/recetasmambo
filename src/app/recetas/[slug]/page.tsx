@@ -18,12 +18,17 @@ export async function generateMetadata({ params }: Props) {
   const { slug } = await params;
   const recipe = getRecipeBySlug(slug);
   if (!recipe) return { title: "Receta no encontrada" };
+  // El lenguaje de búsqueda real es "X en Mambo" / "X mambo": ponerlo en el
+  // title sube el CTR en las queries de cola larga (reparación CTR dic-2026).
+  const tituloSeo = /mambo/i.test(recipe.titulo)
+    ? `${recipe.titulo} | Recetas Mambo`
+    : `${recipe.titulo} en Mambo | Recetas Mambo`;
   return {
-    title: `${recipe.titulo} — Recetas Mambo`,
+    title: tituloSeo,
     description: recipe.descripcion,
     alternates: { canonical: `https://recetasmambo.com/recetas/${recipe.slug}` },
     openGraph: {
-      title: recipe.titulo,
+      title: tituloSeo,
       description: recipe.descripcion,
       images: [recipe.imagen],
     },

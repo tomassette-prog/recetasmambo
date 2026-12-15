@@ -18,7 +18,7 @@ export const seedRecipes: Recipe[] = [
     id: "1",
     slug: "sofrito-base-mambo",
     titulo: "Sofrito Base en Mambo",
-    descripcion: "El sofrito perfecto para paellas, arroces y guisos. Adaptado para la inducción de la Mambo Cooking Total Gourmet con mayor temperatura para un dorado perfecto.",
+    descripcion: "Sofrito base en Mambo: la receta de partida para paellas, arroces y guisos, con el dorado perfecto de cebolla, ajo y tomate gracias a la inducción de tu robot. Tiempos y velocidades exactas.",
     imagen: "/images/own/sofrito-base-mambo.jpg",
     categoria: "salsas",
     tiempo_total_min: 15,
