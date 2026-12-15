@@ -104045,5 +104045,314 @@
     },
     "fuente_url": "https://www.misthermorecetas.com/tarta-turron-jijona-trufa/",
     "creado_en": "2026-12-14"
+  },
+  {
+    "id": "fcece954-ed1e-451e-8839-52f9fca5bb6c",
+    "slug": "cuajada-de-turron",
+    "titulo": "Cuajada de turrón",
+    "descripcion": "Cuajada de turrón: receta de postre para 8 personas con un tiempo total de 188 min. Ingredientes principales: leche entera, turrón de Jijona, cuajada. Los 2 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/cuajada-de-turron.jpg",
+    "categoria": "postres",
+    "tiempo_total_min": 188,
+    "comensales": 8,
+    "dificultad": "Fácil",
+    "ingredientes": [
+      "500 ml de leche entera",
+      "150 g de turrón de Jijona",
+      "2 sobres de cuajada"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Introducir todos los ingredientes en la jarra y programar 8 minutos, 90 °C, velocidad 4.",
+        "accesorio": "Cuchillas",
+        "velocidad": 4,
+        "temperatura_c": 90,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 8,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Verter en recipientes individuales y enfriar durante al menos 3 horas en el frigorífico.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 180,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      }
+    ],
+    "fuente_url": "https://www.thermorecetas.com/cuajada-de-turron/",
+    "creado_en": "2026-12-15"
+  },
+  {
+    "id": "05345552-b738-4eb3-9c5b-0b11465d8d0d",
+    "slug": "magdalenas-crocantes-de-turron",
+    "titulo": "Magdalenas crocantes de turrón",
+    "descripcion": "Magdalenas crocantes de turrón: receta de postre para 12 personas con un tiempo total de 30 min. Ingredientes principales: 2 huevos, r. de azúcar, r. de aceite de girasol. Los 7 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/magdalenas-crocantes-de-turron.jpg",
+    "categoria": "postres",
+    "tiempo_total_min": 30,
+    "comensales": 12,
+    "dificultad": "Media",
+    "ingredientes": [
+      "2 huevos",
+      "130 gr. de azúcar",
+      "120 gr. de aceite de girasol",
+      "70 gr. de nata 35% m.g.",
+      "175 gr. de harina de repostería",
+      "1/2 sobre de levadura",
+      "la ralladura de 1 limón",
+      "1/2 tableta de turrón duro"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Ponemos la 1/2 tableta de turrón cortada en trozos grandes dentro de la jarra y trituramos 2 segundos, jarra cerrado, velocidad turbo. Deben quedar trocitos pequeños que se noten al morderlos en las magdalenas, pero no debe quedar echo polvo. Si os gusta más triturado poner un segundo más. Retirar y reservar.",
+        "accesorio": "Cuchillas",
+        "velocidad": "Turbo",
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.03,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Ponemos la Mariposa en las cuchillas y añadimos los huevos y el azúcar. Batimos durante 6 minutos, velocidad 4 (antes velocidad 3 1/2) y 37 °C.",
+        "accesorio": "Mariposa",
+        "velocidad": 4,
+        "temperatura_c": 37,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 6,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "La Thermomix indicaba velocidad 3 1/2; la Mambo solo admite velocidades enteras (redondeado al entero más cercano).",
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Echamos la ralladura de limón y batimos otros 6 minutos, velocidad 4 (antes velocidad 3 1/2), pero sin calor.",
+        "accesorio": "Cuchillas",
+        "velocidad": 4,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 6,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Sin calor: no seleccionar temperatura ni potencia calorífica.",
+          "La Thermomix indicaba velocidad 3 1/2; la Mambo solo admite velocidades enteras (redondeado al entero más cercano)."
+        ]
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "Añadimos el aceite y la nata y mezclamos durante 3 minutos, a velocidad 3.",
+        "accesorio": "Cuchillas",
+        "velocidad": 3,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 3,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 5,
+        "instruccion": "Quitamos la Mariposa y echamos la harina, el turrón que teníamos reservado y la levadura. Mezclamos durante 20 segundos, velocidad 3 (antes velocidad 2 1/2). Y si no se han incorporado bien a la mezcla, lo hacemos con la espátula y con movimientos envolventes.",
+        "accesorio": "Mariposa",
+        "velocidad": 3,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.33,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "La Thermomix indicaba velocidad 2 1/2; la Mambo solo admite velocidades enteras (redondeado al entero más cercano)."
+        ]
+      },
+      {
+        "paso_numero": 6,
+        "instruccion": "Dejamos reposar mientras precalentamos el horno a 200 °C. Vertemos la masa en las cápsulas de las magdalenas 3/4 partes de cada cápsula y echamos por encima un poco de azúcar.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "horno",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Paso de horno: se programa en el horno, no en la Mambo.",
+          "Horno a 200 °C."
+        ]
+      },
+      {
+        "paso_numero": 7,
+        "instruccion": "Metemos al horno a 180 °C, primero con sólo calor abajo durante los primeros 5 minutos y el resto del tiempo, 10-15 minutos más, con calor arriba y abajo.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 10,
+        "tiempo_max_minutos": 15,
+        "tipo_paso": "horno",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Paso de horno: se programa en el horno, no en la Mambo.",
+          "Horno a 180 °C."
+        ]
+      }
+    ],
+    "nutricion": {
+      "kcal": 216,
+      "proteinas_g": 2.8,
+      "grasas_g": 12.7,
+      "carbohidratos_g": 22.7,
+      "estimada": true
+    },
+    "fuente_url": "https://www.thermorecetas.com/magdalenas-crocantes-de-turron/",
+    "creado_en": "2026-12-15"
+  },
+  {
+    "id": "95f0534b-558b-4b78-a8eb-1a1fbdf1ec02",
+    "slug": "caldo-al-aroma-de-trufa",
+    "titulo": "Caldo al aroma de trufa",
+    "descripcion": "Caldo al aroma de trufa: receta de sopa o crema para 4 personas con un tiempo total de 33 min. Ingredientes principales: zanahoria raspada y lavada, nabo pelado y lavado, patata pelada y lavada. Los 5 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/caldo-al-aroma-de-trufa.jpg",
+    "categoria": "sopas-y-cremas",
+    "tiempo_total_min": 33,
+    "comensales": 4,
+    "dificultad": "Media",
+    "ingredientes": [
+      "40 g de zanahoria raspada y lavada",
+      "50 g de nabo pelado y lavado",
+      "50 g de patata pelada y lavada",
+      "60 g de puerro limpio",
+      "1/4 trasero de pollo",
+      "1 hueso de canilla",
+      "1 hueso de jamón",
+      "30 g de garbanzos",
+      "20 g de trufa",
+      "Sal y pimienta"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Poner en la jarra 200 g de agua mineral con la zanahoria, el nabo y el puerro en trozos. Programar 25 segundos, subiendo la velocidad de forma progresiva 5, 7 y 9 (ajústala a mano: la Mambo no tiene velocidad progresiva). Bajar los trocitos hacia las cuchillas",
+        "accesorio": "Cuchillas",
+        "velocidad": 9,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.42,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Velocidad progresiva 5-7-9: la Mambo no la programa; ajusta la velocidad a mano en 3 tramos."
+        ],
+        "velocidad_progresiva": [
+          5,
+          7,
+          9
+        ]
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Lavar tanto la carne de pollo como los huesos. Ponerlos en el cestillo junto a los garbanzos y la patata. Llenar la jarra hasta cubrir el cestillo y programar 30 minutos, 100 °C, velocidad 2.",
+        "accesorio": "Cestillo de hervir",
+        "velocidad": 2,
+        "temperatura_c": 100,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 30,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Retirar con cuidado el cestillo. Filtrar el caldo para que quede lo más claro posible utilizando un estemeña o un filtro de malla fina.",
+        "accesorio": "Cestillo de hervir",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "Con la jarra limpio, verter el caldo y añadir la trufa. Calentar durante 3 minutos, 120 °C, velocidad 1.",
+        "accesorio": "Cuchillas",
+        "velocidad": 1,
+        "temperatura_c": 120,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 3,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 5,
+        "instruccion": "Transcurrido el tiempo retirar la trufa, rectificar de sal y servir con pimienta reciente molida.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      }
+    ],
+    "nutricion": {
+      "kcal": 35,
+      "proteinas_g": 1.2,
+      "grasas_g": 0.3,
+      "carbohidratos_g": 7.3,
+      "estimada": true
+    },
+    "fuente_url": "https://www.thermorecetas.com/caldo-al-aroma-de-trufa/",
+    "creado_en": "2026-12-15"
   }
 ]
