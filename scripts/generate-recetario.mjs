@@ -10,8 +10,10 @@
 // Uso: npm run recetario   (o node scripts/generate-recetario.mjs)
 
 import fs from "node:fs";
+import os from "node:os";
 import path from "node:path";
 import PDFDocument from "pdfkit";
+import sharp from "sharp";
 
 const raiz = path.join(import.meta.dirname, "..");
 const recetas = JSON.parse(fs.readFileSync(path.join(raiz, "data", "recipes.json"), "utf8"));
@@ -46,6 +48,19 @@ if (seleccion.length === 0) {
   process.exit(1);
 }
 
+// ── Imágenes reescaladas para incrustar ──────────────────────────────────────
+// Las imágenes del catálogo pesan ~236 KB de media; a 900 px/q75 el PDF queda
+// en unos pocos MB en vez de ~12 MB.
+const carpetaTmp = fs.mkdtempSync(path.join(os.tmpdir(), "recetario-"));
+const imagenes = new Map();
+for (const r of seleccion) {
+  const origen = path.join(raiz, "public", r.imagen.replace(/^\//, ""));
+  if (!fs.existsSync(origen)) continue;
+  const destino = path.join(carpetaTmp, `${r.slug}.jpg`);
+  await sharp(origen).resize({ width: 900 }).jpeg({ quality: 75 }).toFile(destino);
+  imagenes.set(r.slug, destino);
+}
+
 const salida = path.join(raiz, "public", "recetario-mambo.pdf");
 const doc = new PDFDocument({ size: "A4", margin: 50, bufferPages: true, info: {
   Title: "Recetario Mambo: 50 recetas esenciales",
@@ -75,13 +90,6 @@ doc.fontSize(11).fillColor(GRIS).text("recetasmambo.com", { align: "center" });
 doc.addPage();
 doc.fontSize(20).fillColor(GRIS).text("Índice", { underline: true });
 doc.moveDown(1);
-let pagina = 3;
-const paginasPorReceta = new Map();
-for (const r of seleccion) {
-  paginasPorReceta.set(r.slug, pagina);
-  // estimación: una receta ocupa al menos una página en el diseño actual
-  pagina += 1;
-}
 for (const [slugCat, etiquetaCat] of Object.entries(CATEGORIAS)) {
   const delGrupo = seleccion.filter((r) => r.categoria === slugCat);
   if (delGrupo.length === 0) continue;
@@ -112,6 +120,11 @@ for (const r of seleccion) {
   doc.fontSize(10).fillColor("#666666").text(
     `Tiempo total: ${r.tiempo_total_min} min · ${r.comensales} raciones · Dificultad: ${r.dificultad}`
   );
+  const img = imagenes.get(r.slug);
+  if (img) {
+    doc.moveDown(0.6);
+    doc.image(img, { fit: [495, 230], align: "center" });
+  }
   doc.moveDown(0.8);
 
   doc.fontSize(12).fillColor(GRIS).text("Ingredientes", { underline: true });
@@ -150,6 +163,7 @@ for (let i = 0; i < rango.count; i++) {
 
 doc.end();
 doc.on("end", () => {
+  fs.rmSync(carpetaTmp, { recursive: true, force: true });
   const kb = Math.round(fs.statSync(salida).size / 1024);
   console.log(`Recetario generado: ${salida} (${seleccion.length} recetas, ${kb} KB)`);
   console.log("Selección:", seleccion.map((r) => r.slug).join(", "));
