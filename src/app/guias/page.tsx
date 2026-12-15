@@ -23,6 +23,16 @@ const GUIAS = [
     titulo: "Cocinar al vapor con Mambo",
     resumen: "Vaporera de dos niveles y Cestillo de hervir: qué accesorio usar, a qué temperatura, y cómo se traduce el «Varoma» de las recetas Thermomix.",
   },
+  {
+    href: "/guias/como-hacer-espuma-de-limon",
+    titulo: "Cómo hacer espuma de limón en la Mambo",
+    resumen: "Los tres momentos clave del postre — piel, crema a 100 °C y nata con la Mariposa — con los ajustes exactos y trucos para que quede aireada.",
+  },
+  {
+    href: "/guias/molleja-de-cordero",
+    titulo: "Molleja de cordero: qué es y cómo prepararla",
+    resumen: "Qué parte del animal es la molleja, cómo limpiarla y cómo cocinarla en la Mambo en dos fases: sofrito de ajo y perejil y dorado con la Cuchara MamboMix.",
+  },
 ];
 
 export default function GuiasPage() {

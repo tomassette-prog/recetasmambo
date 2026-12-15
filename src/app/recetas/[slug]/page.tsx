@@ -4,6 +4,18 @@ import { notFound } from "next/navigation";
 import { getAllRecipes, getRecipeBySlug } from "@/lib/store";
 import { clasificarPaso, etiquetaLugarPaso, formatTiempo } from "@/lib/convert";
 import { categories } from "@/lib/recipes-data";
+
+// Guías relacionadas con una receta (enlazado interno receta ↔ guía).
+const GUIA_RELACIONADA: Record<string, { href: string; titulo: string }> = {
+  "espuma-de-limon": {
+    href: "/guias/como-hacer-espuma-de-limon",
+    titulo: "Cómo hacer espuma de limón en la Mambo",
+  },
+  "mollejas-de-cordero": {
+    href: "/guias/molleja-de-cordero",
+    titulo: "Molleja de cordero: qué es y cómo prepararla",
+  },
+};
 import RecipeRating from "@/components/RecipeRating";
 import AffiliateProducts from "@/components/AffiliateProducts";
 import PinterestShare from "@/components/PinterestShare";
@@ -305,6 +317,22 @@ export default async function RecipePage({ params }: Props) {
         <div className="mt-12">
           <AffiliateProducts compact />
         </div>
+
+        {GUIA_RELACIONADA[recipe.slug] && (
+          <div className="mt-10 rounded-xl border border-gray-200 bg-white p-5">
+            <p className="text-sm text-gray-600 leading-relaxed">
+              ¿Quieres dominar la técnica? Te explicamos{" "}
+              <Link
+                href={GUIA_RELACIONADA[recipe.slug].href}
+                className="underline"
+                style={{ color: "#00AC46" }}
+              >
+                {GUIA_RELACIONADA[recipe.slug].titulo.toLowerCase()}
+              </Link>{" "}
+              paso a paso.
+            </p>
+          </div>
+        )}
 
         {/* Fuente */}
         {recipe.fuente_url && (

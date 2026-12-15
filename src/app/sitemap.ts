@@ -30,6 +30,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/guias`, changeFrequency: "weekly", priority: 0.7 },
     { url: `${base}/guias/velocidad-progresiva`, changeFrequency: "monthly", priority: 0.6 },
     { url: `${base}/guias/cocinar-al-vapor`, changeFrequency: "monthly", priority: 0.6 },
+    { url: `${base}/guias/como-hacer-espuma-de-limon`, changeFrequency: "monthly", priority: 0.6 },
+    { url: `${base}/guias/molleja-de-cordero`, changeFrequency: "monthly", priority: 0.6 },
     { url: `${base}/modelos`, changeFrequency: "weekly", priority: 0.7 },
     { url: `${base}/modelos/mambo-touch`, changeFrequency: "weekly", priority: 0.7 },
     { url: `${base}/modelos/mambo-12090`, changeFrequency: "weekly", priority: 0.7 },
