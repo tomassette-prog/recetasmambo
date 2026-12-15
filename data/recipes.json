@@ -4567,7 +4567,7 @@
       },
       {
         "paso_numero": 4,
-        "instruccion": "Agregamos el sobre de azafrán molido, el vino blanco y caldo hirviendo (yo lo calenté muy bien en el microondas, pero podéis ponerlo al fuego también). Programamos 16 minutos, 100 °C, con la Cuchara MamboMix (función SlowMambo) y Cuchara MamboMix, velocidad 1.",
+        "instruccion": "Agregamos el sobre de azafrán molido, el vino blanco y el caldo caliente. Programamos 16 minutos, 100 °C, con la Cuchara MamboMix (función SlowMambo), velocidad 1.",
         "accesorio": "Cuchara MamboMix",
         "velocidad": 1,
         "temperatura_c": 100,
@@ -9727,7 +9727,7 @@
       },
       {
         "paso_numero": 7,
-        "instruccion": "Vierta el caldo hirviendo (yo lo caliento en el microondas o en el fuego), el azafrán y la sal. Programe 13 minutos, 100 °C, con la Cuchara MamboMix (función SlowMambo), velocidad 1. (Comprobad el punto del arroz, yo siempre lo pongo 2 o 3 minutos más).",
+        "instruccion": "Vierta el caldo hirviendo, el azafrán y la sal. Programe 13 minutos, 100 °C, con la Cuchara MamboMix (función SlowMambo), velocidad 1. Compruebe el punto del arroz y, si lo prefiere, programe 2 o 3 minutos más.",
         "accesorio": "Cuchara MamboMix",
         "velocidad": 1,
         "temperatura_c": 100,
@@ -53987,7 +53987,7 @@
       },
       {
         "paso_numero": 6,
-        "instruccion": "En la jarra limpio ponemos todos los ingredientes de los crepes y mezclamos programando 15 segundos, velocidad 6. En una sartén antiadherente, ayudándonos con un cacito, las vamos cocinando, uno a uno.",
+        "instruccion": "En la jarra limpia ponemos todos los ingredientes de los crepes y mezclamos programando 15 segundos, velocidad 6.",
         "accesorio": "Cuchillas",
         "velocidad": 6,
         "temperatura_c": null,
@@ -54001,6 +54001,21 @@
       },
       {
         "paso_numero": 7,
+        "instruccion": "Cocinamos las crepes en una sartén antiadherente, una a una, ayudándonos con un cacito.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [],
+        "instruccion_original": "En una sartén antiadherente, ayudándonos con un cacito, las vamos cocinando, uno a uno."
+      },
+      {
+        "paso_numero": 8,
         "instruccion": "Cogemos un crepe, le ponemos un par de cucharadas del relleno y cerramos en forma de paquetitos. Para cerrarlo podemos utilizar cebollino fresco o unos hilos de puerro. Hacemos lo mismo con el resto de los crepes.",
         "accesorio": "Ninguno",
         "velocidad": null,
@@ -59388,7 +59403,7 @@
       },
       {
         "paso_numero": 6,
-        "instruccion": "Pasado este tiempo formamos las albóndigas y las vamos colocando en la bandeja del recipiente Vaporera de dos niveles. Luego las cocemos. Para ello, ponemos 500 g de agua en la jarra, la bandeja Vaporera de dos niveles en su posición, y programamos 25 minutos, 120 °C, velocidad 1. También podemos freirías utilizando una sartén y abundante aceite.",
+        "instruccion": "Pasado este tiempo formamos las albóndigas y las colocamos en la bandeja del recipiente Vaporera de dos niveles. Luego las cocemos: ponemos 500 g de agua en la jarra, colocamos la bandeja Vaporera de dos niveles y programamos 25 minutos, 120 °C, velocidad 1.",
         "accesorio": "Vaporera",
         "velocidad": 1,
         "temperatura_c": 120,
@@ -79353,7 +79368,7 @@
       },
       {
         "paso_numero": 5,
-        "instruccion": "Colocamos el redondo en una bolsa de asar con el jugo de la sartén y cerramos bien y ponemos en la Vaporera de dos niveles, llenamos la jarra con 2 litros de agua y programamos 60 minutos, velocidad 2, 120 °C.",
+        "instruccion": "Colocamos el redondo en una bolsa de asar con sus jugos, cerramos bien y lo ponemos en la Vaporera de dos niveles. Llenamos la jarra con 2 litros de agua y programamos 60 minutos, velocidad 2, 120 °C.",
         "accesorio": "Vaporera",
         "velocidad": 2,
         "temperatura_c": 120,
@@ -83563,7 +83578,7 @@
       },
       {
         "paso_numero": 4,
-        "instruccion": "Agregamos el sobre de azafrán molido, el vino blanco y caldo hirviendo (yo lo calenté muy bien en el microondas, pero podéis ponerlo al fuego también). Programamos 17 minutos, 100 °C, con la Cuchara MamboMix (función SlowMambo), Cuchara MamboMix, velocidad 1.",
+        "instruccion": "Agregamos el sobre de azafrán molido, el vino blanco y el caldo caliente. Programamos 17 minutos, 100 °C, con la Cuchara MamboMix (función SlowMambo), velocidad 1.",
         "accesorio": "Cuchara MamboMix",
         "velocidad": 1,
         "temperatura_c": 100,

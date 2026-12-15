@@ -16,6 +16,9 @@ import {
   sumarTiempos,
   normalizaMarcaRobot,
 } from "./convert";
+import { seedRecipes } from "./recipes-data";
+import persistedJson from "../../data/recipes.json";
+import type { Recipe } from "./types";
 
 // Real broken examples from data/recipes.json ("Tarta brownie con crema de queso")
 // before the engine rewrite, plus additional patterns.
@@ -724,5 +727,36 @@ describe("normalizaMarcaRobot", () => {
   it("is idempotent", () => {
     const once = normalizaMarcaRobot("Trituramos en la thermomix 20 segundos");
     expect(normalizaMarcaRobot(once)).toBe(once);
+  });
+});
+
+// ── Content rules ────────────────────────────────────────────────────────────
+// Un paso que se programa en la máquina no puede hablar de cocina tradicional
+// ("Programar a fuego lento"): suena absurdo en una receta de robot. El texto
+// heredado de fuentes de cocina clásica vive en los pasos tipo manual/horno.
+describe("machine steps stay in machine language", () => {
+  // Cero vocabulario de cocina tradicional en un paso programado en la máquina:
+  // el texto de fogón pertenece a los pasos tipo manual/horno.
+  const FOGON = /\bfuego\b|\bcacerola\b|\bcazo\b|\bsart[ée]n\b|\bfog[óo]n\b|vitrocer/i;
+
+  it("has no stove wording in steps programmed on the machine", () => {
+    const catalogo = persistedJson as unknown as Recipe[];
+    const fuentes = [
+      ...seedRecipes.map((r) => ({ fuente: "recipes-data.ts", r })),
+      ...catalogo.map((r) => ({ fuente: "data/recipes.json", r })),
+    ];
+
+    const casos: string[] = [];
+    for (const { fuente, r } of fuentes) {
+      for (const p of r.pasos_mambo ?? []) {
+        const programado =
+          p.velocidad != null || p.temperatura_c != null || p.tiempo_minutos != null;
+        const fueraDeLaMaquina = p.tipo_paso === "manual" || p.tipo_paso === "horno";
+        if (programado && !fueraDeLaMaquina && FOGON.test(p.instruccion ?? "")) {
+          casos.push(`${fuente} › ${r.slug} › paso ${p.paso_numero}: ${p.instruccion}`);
+        }
+      }
+    }
+    expect(casos).toEqual([]);
   });
 });
