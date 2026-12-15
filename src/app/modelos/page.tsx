@@ -25,6 +25,16 @@ const MODELOS = [
     detalle: "Generación conectada, control desde la app Mambo Touch.",
   },
   {
+    href: "/modelos/mambo-8590",
+    nombre: "Mambo 8590",
+    detalle: "Modelo clásico sin app: se programa con los mandos. Recetas y recetario en PDF.",
+  },
+  {
+    href: "/modelos/mambo-10090",
+    nombre: "Mambo 10090",
+    detalle: "Modelo clásico sin app: se programa con los mandos. Recetas y recetario en PDF.",
+  },
+  {
     href: "/modelos/mambo-clasica",
     nombre: "Mambo clásica: 6090 · 7090 · 8090 · 8590 · 9090 · 9590 · 10070 · 10090",
     detalle: "Los modelos sin conexión de la gama. Se programan igual de bien paso a paso.",

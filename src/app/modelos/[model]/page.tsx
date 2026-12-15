@@ -56,6 +56,30 @@ const MODELOS: Record<
     conectada: true,
     offset: 30,
   },
+  "mambo-8590": {
+    nombre: "Mambo 8590",
+    tituloSeo: "Recetas para Cecotec Mambo 8590",
+    descripcion:
+      "Recetas para Cecotec Mambo 8590: recetario convertido a los ajustes de tu robot, con tiempo, temperatura, velocidad y accesorio en cada paso.",
+    intro: [
+      "La Mambo 8590 es uno de los modelos clásicos de la gama Cecotec: se programa con los mandos del robot, sin app. Nuestro recetario aprovecha ese formato: recetas convertidas a los ajustes exactos que necesitas, paso a paso.",
+      "Cada paso indica si se hace en la robot o fuera de ella, con los ajustes listos para programar. Y si prefieres papel, descarga el recetario en PDF gratis desde la página del libro de recetas.",
+    ],
+    conectada: false,
+    offset: 60,
+  },
+  "mambo-10090": {
+    nombre: "Mambo 10090",
+    tituloSeo: "Recetas para Mambo 10090",
+    descripcion:
+      "Recetas para Mambo 10090 y recetario en PDF: recetas convertidas a los ajustes de tu robot Cecotec, con tiempo, temperatura, velocidad y accesorio por paso.",
+    intro: [
+      "La Mambo 10090 cierra la generación clásica de la gama Cecotec: se programa con los mandos del robot, sin app. Nuestras recetas están convertidas a sus ajustes para que solo tengas que seguir el paso y programar.",
+      "Cada paso indica si se hace en la robot o fuera de ella. Si buscas el recetario de la Mambo 10090 en PDF, también lo tienes: 50 recetas esenciales para descargar gratis.",
+    ],
+    conectada: false,
+    offset: 75,
+  },
   "mambo-clasica": {
     nombre: "Mambo clásica (6090–10090)",
     tituloSeo: "Recetas para Mambo clásica (6090, 7090, 8090, 9090, 9590, 10090)",
@@ -166,6 +190,9 @@ export default async function ModelPage({ params }: Props) {
         <Link href="/convertir" className="rounded-lg border border-gray-300 px-6 py-3 text-gray-700 hover:border-[#00AC46] hover:text-[#00AC46] transition-colors">
           Convertir otra receta
         </Link>
+        <a href="/recetario-mambo.pdf" className="rounded-lg border border-gray-300 px-6 py-3 text-gray-700 hover:border-[#00AC46] hover:text-[#00AC46] transition-colors">
+          Descargar recetario PDF
+        </a>
       </div>
     </div>
   );

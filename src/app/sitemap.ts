@@ -34,6 +34,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/modelos/mambo-touch`, changeFrequency: "weekly", priority: 0.7 },
     { url: `${base}/modelos/mambo-12090`, changeFrequency: "weekly", priority: 0.7 },
     { url: `${base}/modelos/mambo-11090`, changeFrequency: "weekly", priority: 0.7 },
+    { url: `${base}/modelos/mambo-8590`, changeFrequency: "weekly", priority: 0.7 },
+    { url: `${base}/modelos/mambo-10090`, changeFrequency: "weekly", priority: 0.7 },
     { url: `${base}/modelos/mambo-clasica`, changeFrequency: "weekly", priority: 0.7 },
     { url: `${base}/categorias`, changeFrequency: "weekly", priority: 0.7 },
     { url: `${base}/convertir`, changeFrequency: "monthly", priority: 0.5 },
