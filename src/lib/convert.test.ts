@@ -1,9 +1,11 @@
 import { describe, expect, it } from "vitest";
 import {
   cleanText,
+  clasificarPaso,
   convertScrapedRecipe,
   convertStep,
   convertToMambo,
+  etiquetaLugarPaso,
   fixMojibake,
   formatTiempo,
   generarDescripcion,
@@ -758,5 +760,27 @@ describe("machine steps stay in machine language", () => {
       }
     }
     expect(casos).toEqual([]);
+  });
+});
+
+// El lector siempre debe saber si un paso se hace en la Mambo o fuera de ella.
+describe("clasificarPaso", () => {
+  it("respects explicit tipo_paso", () => {
+    expect(clasificarPaso({ tipo_paso: "horno", velocidad: null, temperatura_c: null })).toBe("horno");
+    expect(clasificarPaso({ tipo_paso: "manual", velocidad: 3, temperatura_c: null })).toBe("manual");
+  });
+
+  it("deduces machine steps from their params when tipo_paso is missing", () => {
+    expect(clasificarPaso({ velocidad: 4, temperatura_c: null })).toBe("robot");
+    expect(clasificarPaso({ velocidad: "Turbo", temperatura_c: null })).toBe("robot");
+    expect(clasificarPaso({ velocidad: 0, temperatura_c: 120 })).toBe("robot");
+  });
+
+  it("treats param-less steps as done by hand", () => {
+    expect(clasificarPaso({ velocidad: 0, temperatura_c: null })).toBe("manual");
+    expect(clasificarPaso({ velocidad: null, temperatura_c: null })).toBe("manual");
+    expect(etiquetaLugarPaso("robot")).toBe("En la Mambo");
+    expect(etiquetaLugarPaso("manual")).toContain("Fuera de la Mambo");
+    expect(etiquetaLugarPaso("horno")).toContain("Fuera de la Mambo");
   });
 });

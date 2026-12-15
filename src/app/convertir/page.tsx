@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { formatTiempo } from "@/lib/convert";
+import { clasificarPaso, etiquetaLugarPaso, formatTiempo } from "@/lib/convert";
 import { saveMiReceta } from "@/lib/mis-recetas";
 import type { Recipe } from "@/lib/types";
 
@@ -210,15 +210,22 @@ export default function ConvertPage() {
             <div>
               <h3 className="font-semibold mb-3">Pasos adaptados a Mambo</h3>
               <div className="space-y-4">
-              {result.pasos_mambo.map((paso) => (
+              {result.pasos_mambo.map((paso) => {
+                const tipo = clasificarPaso(paso);
+                const enMaquina = tipo === "robot";
+                return (
                 <div key={paso.paso_numero} className="rounded-xl border border-gray-200 p-4">
                   <div className="flex items-center gap-2 mb-2">
-                    <span className="flex h-7 w-7 items-center justify-center rounded-full text-white text-xs font-bold" style={{ background: "#00AC46" }}>
+                    <span className="flex h-7 w-7 items-center justify-center rounded-full text-white text-xs font-bold" style={{ background: enMaquina ? "#00AC46" : "#d97706" }}>
                       {paso.paso_numero}
                     </span>
                     <span className="text-sm font-medium">Paso {paso.paso_numero}</span>
+                    <span className={`ml-auto rounded-full px-2.5 py-1 text-xs font-semibold ${enMaquina ? "bg-green-50 text-green-700" : "bg-amber-50 text-amber-700"}`}>
+                      {enMaquina ? "🔧" : "✋"} {etiquetaLugarPaso(tipo)}
+                    </span>
                   </div>
                   <p className="text-sm text-gray-700 mb-3">{paso.instruccion}</p>
+                  {enMaquina && (
                   <div className="grid grid-cols-4 gap-2 text-xs">
                     <div className="rounded bg-gray-50 p-2 text-center">
                       <div className="text-gray-400">Accesorio</div>
@@ -241,6 +248,7 @@ export default function ConvertPage() {
                       <div className="font-medium">{formatTiempo(paso.tiempo_minutos, paso.tiempo_max_minutos)}</div>
                     </div>
                   </div>
+                  )}
                   {(paso.sin_convertir || (paso.notas_conversion && paso.notas_conversion.length > 0)) && (
                     <div className="mt-2 rounded bg-amber-50 p-2 text-xs text-amber-800">
                       {paso.confianza && paso.confianza !== "alta" && (
@@ -255,7 +263,8 @@ export default function ConvertPage() {
                     </div>
                   )}
                 </div>
-              ))}
+                );
+              })}
             </div>
           </div>
           )}

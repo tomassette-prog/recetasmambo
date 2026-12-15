@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getAllRecipes, getRecipeBySlug } from "@/lib/store";
-import { formatTiempo } from "@/lib/convert";
+import { clasificarPaso, etiquetaLugarPaso, formatTiempo } from "@/lib/convert";
 import { categories } from "@/lib/recipes-data";
 import RecipeRating from "@/components/RecipeRating";
 import AffiliateProducts from "@/components/AffiliateProducts";
@@ -206,11 +206,14 @@ export default async function RecipePage({ params }: Props) {
           <div className="md:col-span-2">
             <h2 className="text-lg mb-5" style={{ fontWeight: 500, color: "#23282A" }}>Preparación</h2>
             <div className="space-y-6">
-              {recipe.pasos_mambo.map((paso) => (
+              {recipe.pasos_mambo.map((paso) => {
+                const tipo = clasificarPaso(paso);
+                const enMaquina = tipo === "robot";
+                return (
                 <div key={paso.paso_numero} className="rounded-xl border border-gray-200 bg-white overflow-hidden shadow-sm">
                   {/* Step header */}
                   <div className="flex items-center gap-4 px-5 py-4" style={{ background: "#f8faf8" }}>
-                    <span className="flex h-10 w-10 items-center justify-center rounded-full text-white text-base font-bold" style={{ background: "#00AC46" }}>
+                    <span className="flex h-10 w-10 items-center justify-center rounded-full text-white text-base font-bold" style={{ background: enMaquina ? "#00AC46" : "#d97706" }}>
                       {paso.paso_numero}
                     </span>
                     <div className="flex-1">
@@ -218,8 +221,14 @@ export default async function RecipePage({ params }: Props) {
                         {paso.instruccion}
                       </p>
                     </div>
+                    <span
+                      className={`shrink-0 rounded-full px-3 py-1 text-xs font-semibold ${enMaquina ? "bg-green-50 text-green-700" : "bg-amber-50 text-amber-700"}`}
+                    >
+                      {enMaquina ? "🔧" : "✋"} {etiquetaLugarPaso(tipo)}
+                    </span>
                   </div>
                   {/* Mambo settings — clean grid like Cookidoo */}
+                  {enMaquina && (
                   <div className="grid grid-cols-5 divide-x divide-gray-100 border-t border-gray-100">
                     <div className="px-3 py-3 text-center">
                       <div className="text-[11px] text-gray-400 uppercase tracking-wide mb-1">Accesorio</div>
@@ -266,6 +275,7 @@ export default async function RecipePage({ params }: Props) {
                       </div>
                     </div>
                   </div>
+                  )}
                   {(paso.sin_convertir || (paso.notas_conversion && paso.notas_conversion.length > 0)) && (
                     <div className="border-t border-gray-100 px-5 py-3 text-xs" style={{ color: "#8a6d3b", background: "#fffaf0" }}>
                       {paso.confianza && paso.confianza !== "alta" && (
@@ -280,7 +290,8 @@ export default async function RecipePage({ params }: Props) {
                     </div>
                   )}
                 </div>
-              ))}
+                );
+              })}
             </div>
           </div>
         </div>

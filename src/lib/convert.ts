@@ -1291,3 +1291,27 @@ export function formatTiempo(minutos: number | null, maxMinutos?: number | null)
   if (maxMinutos != null && maxMinutos > minutos) return `${uno(minutos)}-${uno(maxMinutos)}`;
   return uno(minutos);
 }
+
+/**
+ * Dónde se ejecuta un paso: en la Mambo o fuera de ella. Los pasos sin
+ * `tipo_paso` (recetas antiguas) se deducen por sus parámetros: solo la máquina
+ * programa velocidad, turbo o temperatura.
+ */
+export function clasificarPaso(paso: {
+  tipo_paso?: TipoPasoMambo;
+  velocidad?: number | string | null;
+  temperatura_c?: number | null;
+}): "robot" | "horno" | "manual" {
+  if (paso.tipo_paso) return paso.tipo_paso;
+  const enMaquina =
+    paso.velocidad === "Turbo" ||
+    (typeof paso.velocidad === "number" && paso.velocidad > 0) ||
+    paso.temperatura_c != null;
+  return enMaquina ? "robot" : "manual";
+}
+
+/** Chip visible por paso: el lector siempre sabe si se hace en la Mambo o no. */
+export function etiquetaLugarPaso(tipo: "robot" | "horno" | "manual"): string {
+  if (tipo === "robot") return "En la Mambo";
+  return tipo === "horno" ? "Fuera de la Mambo · en el horno" : "Fuera de la Mambo · a mano";
+}
