@@ -6,9 +6,9 @@ import { getAllRecipes } from "@/lib/store";
 import { categories } from "@/lib/recipes-data";
 
 export const metadata: Metadata = {
-  title: "Libro de recetas Mambo — el recetario definitivo | Recetas Mambo",
+  title: "Libro de recetas Mambo: recetario en PDF gratis | Recetas Mambo",
   description:
-    "El libro de recetas Mambo y Cecotec: cientos de recetas organizadas por categoría, con tiempo, temperatura, velocidad y accesorio listos para tu robot de cocina.",
+    "El recetario de la Cecotec Mambo en PDF: 50 recetas esenciales para descargar gratis y más de 750 recetas organizadas por categoría, con tiempo, temperatura y velocidad para tu robot de cocina.",
 };
 
 export default function LibroRecetasPage() {
@@ -34,7 +34,26 @@ export default function LibroRecetasPage() {
       <p className="text-gray-600 leading-relaxed max-w-3xl mb-10">
         A diferencia de un libro en papel, este recetario se actualiza solo: cada día entran recetas
         nuevas adaptadas de las recetas Thermomix más populares, con imágenes propias y valor nutricional.
+        Y si prefieres algo en papel, también puedes{" "}
+        <a href="/recetario-mambo.pdf" className="underline" style={{ color: "#00AC46" }}>
+          descargar el recetario en PDF gratis
+        </a>
+        .
       </p>
+
+      <div className="rounded-2xl p-8 mb-12" style={{ background: "#f8faf8" }}>
+        <h2 className="text-2xl mb-2" style={{ fontWeight: 600, color: "#23282A" }}>
+          Descarga el recetario en PDF (gratis)
+        </h2>
+        <p className="text-gray-600 mb-4 max-w-2xl">
+          <strong>Recetario Mambo: 50 recetas esenciales</strong>, una selección de imprescindibles por
+          categoría con los ajustes de cada paso y su etiqueta de{" "}
+          <strong>«En la Mambo» o «Fuera de la Mambo»</strong>. Listo para imprimir y tenerlo en la cocina.
+        </p>
+        <a href="/recetario-mambo.pdf" className="btn-primary inline-block rounded-lg px-6 py-3">
+          Descargar el PDF (50 recetas) →
+        </a>
+      </div>
 
       <h2 className="text-2xl mb-5" style={{ fontWeight: 600, color: "#23282A" }}>
         Explora el libro por categorías

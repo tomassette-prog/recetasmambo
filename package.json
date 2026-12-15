@@ -8,6 +8,7 @@
     "start": "next start",
     "lint": "eslint src && node scripts/check-content.mjs",
     "check:live": "node scripts/check-live.mjs",
+    "recetario": "node scripts/generate-recetario.mjs",
     "test": "vitest run"
   },
   "dependencies": {
@@ -24,6 +25,7 @@
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.3.0",
+    "pdfkit": "^0.21.0",
     "tailwindcss": "^4",
     "typescript": "^5",
     "vitest": "^3.2.7"
