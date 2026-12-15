@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import { categories } from "@/lib/recipes-data";
 
 const NAV_ITEMS = [
   { href: "/", label: "Inicio" },
@@ -23,7 +24,7 @@ export default function Header() {
           {/* Left: Menu button */}
           <button
             onClick={() => setMenuOpen(true)}
-            className="flex items-center gap-2 text-sm font-semibold text-gray-700 hover:text-[#00AC46] transition-colors"
+            className="lg:hidden flex items-center gap-2 text-sm font-semibold text-gray-700 hover:text-[#00AC46] transition-colors"
             aria-label="Abrir menú"
           >
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
@@ -55,6 +56,37 @@ export default function Header() {
             </Link>
           </div>
         </div>
+
+        {/* Main navigation — always visible on desktop */}
+        <nav className="hidden lg:block border-t border-gray-100">
+          <div className="mx-auto max-w-7xl flex items-center justify-center gap-6 px-6 py-2">
+            {NAV_ITEMS.map((item) => (
+              <Link
+                key={item.href}
+                href={item.href}
+                className="text-sm font-medium text-gray-700 hover:text-[#00AC46] transition-colors whitespace-nowrap"
+              >
+                {item.label}
+              </Link>
+            ))}
+          </div>
+        </nav>
+
+        {/* Category strip — always visible */}
+        <div className="border-t border-gray-100 overflow-x-auto">
+          <div className="mx-auto max-w-7xl flex items-center gap-1 px-4 sm:px-6 py-2 whitespace-nowrap">
+            {categories.map((c) => (
+              <Link
+                key={c.slug}
+                href={`/categorias/${c.slug}`}
+                className="flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs sm:text-sm font-medium text-gray-700 hover:bg-gray-50 hover:text-[#00AC46] transition-colors"
+              >
+                <span>{c.icono}</span>
+                {c.nombre}
+              </Link>
+            ))}
+          </div>
+        </div>
       </header>
 
       {/* Sidebar overlay */}
@@ -80,7 +112,7 @@ export default function Header() {
                 </svg>
               </button>
             </div>
-            <div className="flex-1 py-2">
+            <div className="flex-1 py-2 overflow-y-auto">
               {NAV_ITEMS.map((item) => (
                 <Link
                   key={item.href}
@@ -91,6 +123,22 @@ export default function Header() {
                   {item.label}
                 </Link>
               ))}
+              <div className="border-t border-gray-100 mt-2 px-5 pt-3 pb-2">
+                <span className="text-xs font-bold uppercase tracking-wide text-gray-400">Categorías</span>
+                <div className="mt-2 grid grid-cols-2 gap-1">
+                  {categories.map((c) => (
+                    <Link
+                      key={c.slug}
+                      href={`/categorias/${c.slug}`}
+                      onClick={() => setMenuOpen(false)}
+                      className="flex items-center gap-1.5 px-2 py-2 text-sm text-[#23282A] hover:bg-gray-50 hover:text-[#00AC46] rounded transition-colors"
+                    >
+                      <span>{c.icono}</span>
+                      {c.nombre}
+                    </Link>
+                  ))}
+                </div>
+              </div>
             </div>
             <div className="border-t border-gray-100 px-5 py-4 space-y-2">
               <Link

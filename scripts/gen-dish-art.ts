@@ -26,7 +26,7 @@ import sharp from "sharp";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
 const RECIPES_PATH = path.join(ROOT, "data", "recipes.json");
-const REF_DIR = path.join(ROOT, "public", "images", "recipes");
+const REF_DIR = path.join(ROOT, "assets", "referencias");
 const ART_DIR = path.join(ROOT, "assets", "own-art");
 const OUT_DIR = path.join(ROOT, "public", "images", "own");
 

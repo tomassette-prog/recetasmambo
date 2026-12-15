@@ -12,7 +12,10 @@ import fs from "node:fs";
 import path from "node:path";
 
 const DATA_PATH = path.join(process.cwd(), "data", "recipes.json");
-const IMAGES_DIR = path.join(process.cwd(), "public", "images", "recipes");
+// Fotos de referencia de terceros: FUERA de public/ (no se sirven por la web).
+// El valor que se escribe en recipe.imagen es transitorio: generate-recipe-images
+// lo normaliza a /images/own/ al final del mismo run.
+const IMAGES_DIR = path.join(process.cwd(), "assets", "referencias");
 
 function loadRecipes(): any[] {
   return JSON.parse(fs.readFileSync(DATA_PATH, "utf-8"));

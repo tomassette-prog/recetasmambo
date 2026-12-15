@@ -173,9 +173,8 @@ async function main() {
       continue;
     }
 
-    // For now, use the recipe image URL (Pinterest card would need to be hosted)
-    // In production, you'd upload the card to a CDN or use the recipe image
-    const imageUrl = `${BASE_URL}/images/recipes/${recipe.slug}.jpg`;
+    // Siempre arte propio: las fotos de terceros no se publican (reference-only).
+    const imageUrl = recipe.imagen?.startsWith("http") ? recipe.imagen : `${BASE_URL}${recipe.imagen}`;
 
     const pin: PinterestPin = {
       title: `${recipe.titulo} — Receta Mambo`,

@@ -600,7 +600,7 @@ async function generateOne(r: Recipe): Promise<void> {
 
 /** The rescued source photo of the recipe's real dish, if it exists. */
 function findRescuedPhoto(slug: string): string | null {
-  const dir = path.join(process.cwd(), "public", "images", "recipes");
+  const dir = path.join(process.cwd(), "assets", "referencias");
   for (const ext of ["jpg", "jpeg", "png", "webp"]) {
     const p = path.join(dir, `${slug}.${ext}`);
     if (fs.existsSync(p)) return p;
