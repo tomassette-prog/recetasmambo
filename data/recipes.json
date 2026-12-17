@@ -104770,5 +104770,397 @@
     },
     "fuente_url": "https://www.thermorecetas.com/roscon-de-reyes-relleno-de-crema-y-nata/",
     "creado_en": "2026-12-16"
+  },
+  {
+    "id": "f6cf0f37-e043-46cf-bee2-fc126bddb46f",
+    "slug": "zumo-de-pina-naranja-y-zanahoria",
+    "titulo": "Zumo de piña, naranja y zanahoria",
+    "descripcion": "Zumo de piña, naranja y zanahoria: receta de bebida para 2 personas con un tiempo total de 2 min. Ingredientes principales: zanahoria raspada y lavada, piña natural pelada y sin corazón, 1 naranja de zumo. Los 3 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/zumo-de-pina-naranja-y-zanahoria.jpg",
+    "categoria": "bebidas",
+    "tiempo_total_min": 2,
+    "comensales": 2,
+    "dificultad": "Fácil",
+    "ingredientes": [
+      "100 g de zanahoria raspada y lavada.",
+      "250 g de piña natural pelada y sin corazón",
+      "1 naranja de zumo"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Rallar las zanahorias durante 7 segundos, velocidad 5.",
+        "accesorio": "Cuchillas",
+        "velocidad": 5,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.12,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Pelar la naranja y trocear la fruta de un tamaño similar. Poner los trozos en la jarra y triturar durante 2 minutos, subiendo la velocidad de forma progresiva 5, 7 y 9 (ajústala a mano: la Mambo no tiene velocidad progresiva).",
+        "accesorio": "Cuchillas",
+        "velocidad": 9,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 2,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Velocidad progresiva 5-7-9: la Mambo no la programa; ajusta la velocidad a mano en 3 tramos."
+        ],
+        "velocidad_progresiva": [
+          5,
+          7,
+          9
+        ]
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Verter en vasos y servir enseguida.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      }
+    ],
+    "nutricion": {
+      "kcal": 114,
+      "proteinas_g": 1.7,
+      "grasas_g": 0.3,
+      "carbohidratos_g": 29.1,
+      "estimada": true
+    },
+    "fuente_url": "https://www.thermorecetas.com/zumo-de-pina-naranja-y-zanahoria/",
+    "creado_en": "2026-12-17"
+  },
+  {
+    "id": "cc21cd6f-03c6-4b43-b3b9-dd386987c660",
+    "slug": "focaccia",
+    "titulo": "Focaccia",
+    "descripcion": "Focaccia: receta de pan o masa para 12 personas con un tiempo total de 34 min. Ingredientes principales: agua, leche templada, levadura fresca de panadería. Los 5 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/focaccia.jpg",
+    "categoria": "panes-masas",
+    "tiempo_total_min": 34,
+    "comensales": 12,
+    "dificultad": "Media",
+    "ingredientes": [
+      "200 g de agua",
+      "100 g de leche templada",
+      "25 g de levadura fresca de panadería",
+      "10 g de azúcar",
+      "600 g de harina de repostería",
+      "50 g de aceite de oliva virgen extra",
+      "10 g de sal",
+      "50 g de agua",
+      "45 g de aceite de oliva virgen extra",
+      "5 g de sal"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Ponemos en la jarra todos los ingredientes y amasamos 4 minutos, jarra cerrado, Cuchara MamboMix, velocidad 3.",
+        "accesorio": "Cuchara MamboMix",
+        "velocidad": 3,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 4,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "«Modo espiga» de Thermomix → Cuchara MamboMix a velocidad 3 (Estándar Recetas Mambo: amasado sin cortar; velocidad máxima documentada de la Cuchara MamboMix)."
+        ]
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Extendemos la masa ayudándonos con las manos y la ponemos sobre la placa de horno que habremos cubierto antes con papel de hornear. Hacemos sobre ella agujeritos con la punta del mango de un tenedor o con los dedos, lo cubrimos con un paño y dejamos que leve durante una hora aproximadamente.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Tiempo orientativo sin cifra exacta: guíate por la indicación del paso."
+        ]
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Cuando pase esa hora, emulsionamos el agua, el aceite y la sal poniendo estos ingredientes en la jarra y programando 10 segundos, velocidad 4. Distribuimos uniformemente este líquido sobre la focaccia.",
+        "accesorio": "Cuchillas",
+        "velocidad": 4,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.17,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "Metemos la focaccia en el horno, previamente precalentado a 200 °C, durante 30 minutos.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 30,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "horno",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Paso de horno: se programa en el horno, no en la Mambo.",
+          "Horno a 200 °C."
+        ]
+      },
+      {
+        "paso_numero": 5,
+        "instruccion": "Servimos inmediatamente.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      }
+    ],
+    "nutricion": {
+      "kcal": 262,
+      "proteinas_g": 5.4,
+      "grasas_g": 8.7,
+      "carbohidratos_g": 39.4,
+      "estimada": true
+    },
+    "fuente_url": "https://www.thermorecetas.com/focaccia/",
+    "creado_en": "2026-12-17"
+  },
+  {
+    "id": "e9745ff2-3b11-4c89-a2c5-6b31f754c0ac",
+    "slug": "cookies-con-pasas-y-miel",
+    "titulo": "Cookies con pasas y miel",
+    "descripcion": "Cookies con pasas y miel: receta de postre para 20 personas con un tiempo total de 55 min. Ingredientes principales: pasas de corinto o pasas sultanas (podéis sustituirlas por pepitas de chocolate), mantequilla, azúcar moreno. Los 12 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/cookies-con-pasas-y-miel.jpg",
+    "categoria": "postres",
+    "tiempo_total_min": 55,
+    "comensales": 20,
+    "dificultad": "Difícil",
+    "ingredientes": [
+      "75 g de pasas de corinto o pasas sultanas (podéis sustituirlas por pepitas de chocolate)",
+      "100 g de mantequilla",
+      "100 g de azúcar moreno",
+      "2 cucharadas de miel",
+      "225 g de harina",
+      "1/2 sobre de levadura",
+      "1 huevo",
+      "un poquito de aceite para engrasar el papel de hornear"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Pon a remojo las pasas en un cuenco con agua caliente.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Introduce la mantequilla en la jarra y derrítela programando 3 minutos, 100 °C, velocidad 1. Sacamos y reservamos.",
+        "accesorio": "Cuchillas",
+        "velocidad": 1,
+        "temperatura_c": 100,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 3,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Sin lavar la jarra, pon la Mariposa e introduce el azúcar moreno, el huevo y la miel. Bate durante 40 segundos a velocidad 3.",
+        "accesorio": "Mariposa",
+        "velocidad": 3,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.67,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "Quita la Mariposa y añade la harina, la levadura y la mantequilla reservada. Mezclamos durante 2 minutos a velocidad 2.",
+        "accesorio": "Mariposa",
+        "velocidad": 2,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 2,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 5,
+        "instruccion": "Quedará una masa homogénea y bastante pegajosa. Ahora tenemos que sacarla de la jarra y ponerla en un recipiente. Para facilitar la tarea, un truquillo: dale la vuelta a la jarra, quita la pieza inferior de sujeción de las cuchillas y, con la jarra siempre boca abajo, empuja las cuchillas para que ellas a su vez empujen la masa hacia el recipiente (ojo con el recipiente, no vayan a caer las cuchillas de golpe y se rompa). El resto de la masa que quede en las paredes y en las mismas cuchillas ya es más sencillo retirarlo con la mano (si te mojas las manos, se vuelve todo muy fácil).",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 6,
+        "instruccion": "Ahora escurre las pasas y mézclalas con la masa (con una espátula o con las manos)",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 7,
+        "instruccion": "Envuelve la masa en film transparente y déjala reposar durante 15 minutos a temperatura ambiente.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 15,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 8,
+        "instruccion": "Saca la rejilla del horno y enciéndelo para precalentarlo a 180 °C.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 9,
+        "instruccion": "Destapa la masa y forma bolitas (recuerda humedecer tus manos) que aplastarás ligeramente con la palma.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 10,
+        "instruccion": "Pon un papel de hornear sobre la rejilla del horno, engrasa el papel con un poco de aceite, y deposita las galletas sobre el mismo. Guarda cierta distancia de separación entre ellas, pues crecerán aproximadamente la mitad de su tamaño.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 11,
+        "instruccion": "Introduce la rejilla en el horno precalentado a 180 °C y hornéalas durante 10/12 minutos. El tiempo depende del horno. Si ves que a los 10 minutos empiezan a dorarse, sácalas. No las dejes más de 12 minutos. Cuando las saques del horno estarán un poco blandas, es normal, se endurecen al enfriarse.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 34,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "horno",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Paso de horno: se programa en el horno, no en la Mambo.",
+          "Horno a 180 °C."
+        ]
+      },
+      {
+        "paso_numero": 12,
+        "instruccion": "Deja que se enfrien sobre la rejilla y ¡a disfrutarlas!. Si las guardas en un bote hermético, pueden conservarse durante 4/5 días en perfecto estado.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      }
+    ],
+    "nutricion": {
+      "kcal": 115,
+      "proteinas_g": 1.6,
+      "grasas_g": 4.4,
+      "carbohidratos_g": 17.7,
+      "estimada": true
+    },
+    "fuente_url": "https://www.thermorecetas.com/cookies-con-pasas-y-miel/",
+    "creado_en": "2026-12-17"
   }
 ]
