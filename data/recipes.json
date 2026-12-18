@@ -105162,5 +105162,380 @@
     },
     "fuente_url": "https://www.thermorecetas.com/cookies-con-pasas-y-miel/",
     "creado_en": "2026-12-17"
+  },
+  {
+    "id": "630c43c6-7751-4499-b9ba-8c34a5fa2c24",
+    "slug": "tempura-de-verduras-japonesa",
+    "titulo": "Tempura de verduras japonesa",
+    "descripcion": "Tempura de verduras japonesa: receta de verduras para 6 personas con un tiempo total de 3 min. Ingredientes principales: r agua, muy fría, r hielo, 1 yema de huevo. Los 6 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/tempura-de-verduras-japonesa.jpg",
+    "categoria": "verduras",
+    "tiempo_total_min": 3,
+    "comensales": 6,
+    "dificultad": "Media",
+    "ingredientes": [
+      "130 gr agua, muy fría",
+      "50 gr hielo",
+      "1 yema de huevo",
+      "1/2 cucharadita sal",
+      "1/2 cucharadita azúcar",
+      "100 gr harina de trigo",
+      "50 gr harina de arroz",
+      "1/2 cucharadita levadura química",
+      "1/2 pimiento rojo cortado en tiras",
+      "1/2 pimiento verde cortado en tiras",
+      "1/2 calabacín cortado en tiras",
+      "unos trozos de calabaza cortada en tiras",
+      "1 cebolla cortada por la mitad y luego en juliana",
+      "1 zanahoria cortada en bastones",
+      "Aceite de girasol"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Primero dejamos las verduras cortadas y preparadas.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Ponemos el agua y el hielo en la jarra y programamos 10 segundos, velocidad 5. Comprobamos que el hielo se haya disuelto completamente (es imprescindible utilizar agua muy fría, por ello sugerimos triturar hielo con agua). Si preferís podéis utilizar agua muy muy fría.",
+        "accesorio": "Cuchillas",
+        "velocidad": 5,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.17,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Añadimos la yema de huevo y programamos 4 segundos, velocidad 3.",
+        "accesorio": "Cuchillas",
+        "velocidad": 3,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.07,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "Incorporamos el resto de los ingredientes y mezclamos 10 segundos, velocidad 6. La textura quedará grumosa.",
+        "accesorio": "Cuchillas",
+        "velocidad": 6,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.17,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 5,
+        "instruccion": "Colocamos la masa en un bol grande.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 6,
+        "instruccion": "En una sartén profunda ponemos abundante aceite de girasol (o en una freidura) y calentamos el aceite. Vamos rebozando directamente en el bol poco a poco las verduras (podemos hacerlo en pequeños montoncitos con varias verduras) y escurrimos un poco el rebozado. Lo echamos en el aceite muy caliente y freímos durante 3 minutos.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 3,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      }
+    ],
+    "nutricion": {
+      "kcal": 111,
+      "proteinas_g": 3.1,
+      "grasas_g": 0.3,
+      "carbohidratos_g": 23.6,
+      "estimada": true
+    },
+    "fuente_url": "https://www.thermorecetas.com/tempura-de-verduras-japonesa/",
+    "creado_en": "2026-12-18"
+  },
+  {
+    "id": "095961df-11be-4f0f-be41-c32a40074d2c",
+    "slug": "crema-de-hortalizas-asadas",
+    "titulo": "Crema de hortalizas asadas",
+    "descripcion": "Crema de hortalizas asadas: receta de sopa o crema para 3 personas con un tiempo total de 83 min. Ingredientes principales: calabaza violín pelada, sin semillas y cortada en cubos, boniato pelado y cortado en cubos, 1 zanahoria. Los 6 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/crema-de-hortalizas-asadas.jpg",
+    "categoria": "sopas-y-cremas",
+    "tiempo_total_min": 83,
+    "comensales": 3,
+    "dificultad": "Media",
+    "ingredientes": [
+      "500 g de calabaza violín pelada, sin semillas y cortada en cubos",
+      "380 g de boniato pelado y cortado en cubos",
+      "1 zanahoria",
+      "1 cebolla",
+      "2 dientos de ajo",
+      "2 cucharadas de postre de concentrado de verduras",
+      "250 g de agua",
+      "1 cucharada (de café) de canela molida",
+      "1/4 de cucharada de nuez moscada",
+      "20 g de aceite de oliva",
+      "Sal y pimienta",
+      "Piñones"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Precalentar el horno a 200 °C. Poner la calabaza, el boniato y la zanahoria sobre papel de hornear. Regar con unos hilos de aceite, remover hasta que los ingredientes estén bien impregnados. Salpimentar y hornear durante unos 40-45 minutos, removiendo cada 15 minutos.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 40,
+        "tiempo_max_minutos": 45,
+        "tipo_paso": "horno",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Paso de horno: se programa en el horno, no en la Mambo.",
+          "Horno a 200 °C."
+        ]
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Mientras, poner la cebolla pelada en la jarra. Picar durante 5 segundos a velocidad 5. Bajar los trocitos hacia las cuchillas, añadir los 20 g de aceite y programar 10 minutos, 100 °C, velocidad 1. A continuación añadir el ajo y prolongar durante 2 minutos, 100 °C, velocidad 1.",
+        "accesorio": "Cuchillas",
+        "velocidad": 5,
+        "temperatura_c": 100,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 12.08,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Añadir los vegetales horneados, saltear durante 5 minutos, 100 °C, velocidad 2.",
+        "accesorio": "Cuchillas",
+        "velocidad": 2,
+        "temperatura_c": 100,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 5,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "Agregar el agua y el concentrado de verdura. Aromatizar con la canela, el nuez moscada y salpimentar. Programar 20 minutos, 100 °C, velocidad 4.",
+        "accesorio": "Cuchillas",
+        "velocidad": 4,
+        "temperatura_c": 100,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 20,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 5,
+        "instruccion": "Transcurrido el tiempo de cocción, dejar que la temperatura baje hasta los 80 °C y triturar 1 minuto, velocidad 9.",
+        "accesorio": "Cuchillas",
+        "velocidad": 9,
+        "temperatura_c": 80,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 1,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 6,
+        "instruccion": "Verter la crema en cuencos, distribuir unos piñones por encima y servir enseguida.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      }
+    ],
+    "nutricion": {
+      "kcal": 237,
+      "proteinas_g": 4.3,
+      "grasas_g": 7.1,
+      "carbohidratos_g": 41.3,
+      "estimada": true
+    },
+    "fuente_url": "https://www.thermorecetas.com/crema-de-hortalizas-asadas/",
+    "creado_en": "2026-12-18"
+  },
+  {
+    "id": "2681b91d-6ee2-467e-96c4-ef057b0aec2f",
+    "slug": "pan-toscano-pan-sin-sal",
+    "titulo": "Pan toscano: pan sin sal",
+    "descripcion": "Pan toscano: pan sin sal: receta de pan o masa para 4 personas con un tiempo total de 102 min. Ingredientes principales: agua templada, levadura de panadero, azúcar. Los 6 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/pan-toscano-pan-sin-sal.jpg",
+    "categoria": "panes-masas",
+    "tiempo_total_min": 102,
+    "comensales": 4,
+    "dificultad": "Media",
+    "ingredientes": [
+      "360 g de agua templada",
+      "25 g de levadura de panadero",
+      "1 cucharadita de azúcar",
+      "600 g de harina de fuerza",
+      "Un poco de aceite de oliva (solo para el recipiente)"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Ponemos en la jarra el agua, la levadura y el azúcar. Mezclamos durante 20 segundos en velocidad 2.",
+        "accesorio": "Cuchillas",
+        "velocidad": 2,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.33,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Añadimos la harina y amasamos 2 minutos, jarra cerrado, Cuchara MamboMix, velocidad 3.",
+        "accesorio": "Cuchara MamboMix",
+        "velocidad": 3,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 2,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "«Modo espiga» de Thermomix → Cuchara MamboMix a velocidad 3 (Estándar Recetas Mambo: amasado sin cortar; velocidad máxima documentada de la Cuchara MamboMix)."
+        ]
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Sacamos la masa y la ponemos en un recipiente que antes habremos untado con un poco de aceite. Cubrimos el recipiente con film transparente o con un paño y dejamos levar nuestra masa durante 40 minutos en un lugar cálido (a unos 25 °C de temperatura) y sin corrientes de aire (yo lo meto en el horno a 30 °C).",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 40,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "horno",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Paso de horno: se programa en el horno, no en la Mambo.",
+          "Horno a 25 °C."
+        ]
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "Cuando haya levado trabajamos un poco la masa con las manos. Le damos la forma deseada.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 5,
+        "instruccion": "Ponemos papel de horno en la bandeja, colocamos en ella el pan y lo dejamos levar de nuevo otros 30 minutos, como habíamos hecho antes.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 30,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 6,
+        "instruccion": "Pasado el tiempo cocemos el pan en en el horno. Si es con ventilador cocemos a 210 °C y si es horno estático a 220 °C. En unos 30 minutos estará listo.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 30,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "horno",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Paso de horno: se programa en el horno, no en la Mambo.",
+          "Horno a 210 °C."
+        ]
+      }
+    ],
+    "nutricion": {
+      "kcal": 556,
+      "proteinas_g": 15.5,
+      "grasas_g": 1.6,
+      "carbohidratos_g": 115.8,
+      "estimada": true
+    },
+    "fuente_url": "https://www.thermorecetas.com/pan-toscano-pan-sin-sal/",
+    "creado_en": "2026-12-18"
   }
 ]
