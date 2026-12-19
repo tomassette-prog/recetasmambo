@@ -105537,5 +105537,304 @@
     },
     "fuente_url": "https://www.thermorecetas.com/pan-toscano-pan-sin-sal/",
     "creado_en": "2026-12-18"
+  },
+  {
+    "id": "7e4eb4fd-d077-41df-8f65-ecda70896d2e",
+    "slug": "arroz-integral-con-verduras",
+    "titulo": "Arroz integral con verduras",
+    "descripcion": "Arroz integral con verduras: receta de arroces para 2 personas con un tiempo total de 62 min. Ingredientes principales: arroz integral, ajo, aceite. Los 4 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/arroz-integral-con-verduras.jpg",
+    "categoria": "arroces",
+    "tiempo_total_min": 62,
+    "comensales": 2,
+    "dificultad": "Fácil",
+    "ingredientes": [
+      "100 g de arroz integral",
+      "2 dientes de ajo",
+      "25 ml de aceite",
+      "50 g de puerro",
+      "60 g de calabaza pelada y troceada",
+      "40 g de pimiento amarillo",
+      "sal y pimienta"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Cocemos el arroz integral en abundante agua con sal. Yo lo hice en una cacerola porque así aprovechaba el tiempo de cocción para ir haciendo las verduras. Ponemos un litro de agua con dos cucharaditas de sal a hervir. Cuando empieza a hervir el agua, echamos el arroz y tardará unos 20/25 minutos en estar listo. El arroz integral tarda más en cocerse que el blanco y, según la marca, puede variar el tiempo de cocción, así que, que os sirva este tiempo como referencia, pero observad también las indicaciones del fabricante. Probadlo y según vuestro gusto lo podéis dejar unos minutos más hirviendo. Si preferís cocerlo en la Mambo, ponemos un litro de agua en la jarra junto a la sal, colocamos el cestillo e introducimos el arroz y programamos 25 minutos, 100 °C y velocidad 4 (igual que en cazuela, el tiempo sirve de referencia, pero observad las indicaciones del fabricante respecto al tiempo de cocción)",
+        "accesorio": "Cestillo de hervir",
+        "velocidad": 4,
+        "temperatura_c": 100,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 50,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "baja",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Velocidad 4 por encima del máximo documentado del accesorio Cestillo de hervir (máx. 3).",
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Para las verduras, introducimos en la jarra los dientes de ajo pelados, el aceite, el puerro troceado, la calabaza pelada y troceada, el pimiento amarillo troceado, media cucharadita (de las de café) de sal y pimienta al gusto. Troceamos 7 segundos, velocidad 4.",
+        "accesorio": "Cuchillas",
+        "velocidad": 4,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.12,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "A continuación, rehogamos durante 12 minutos, 120 °C, Cuchara MamboMix, velocidad 1, con la Cuchara MamboMix (función SlowMambo).",
+        "accesorio": "Cuchara MamboMix",
+        "velocidad": 1,
+        "temperatura_c": 120,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 12,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "«Giro a la izquierda» de Thermomix → Cuchara MamboMix (función SlowMambo) (Estándar Recetas Mambo: la Mambo no tiene giro inverso; la Cuchara MamboMix remueve sin cortar, que es el efecto buscado).",
+          "«Velocidad cuchara» de Thermomix → Cuchara MamboMix a velocidad 1 (Estándar Recetas Mambo: remueve sin cortar, función SlowMambo; el accesorio admite hasta velocidad 3).",
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "Cuando esté listo el arroz, lo escurrimos. Servimos el plato con el arroz, las verduras coronándolo y un generoso chorro de aceite de oliva regando el plato.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      }
+    ],
+    "nutricion": {
+      "kcal": 321,
+      "proteinas_g": 4.7,
+      "grasas_g": 13,
+      "carbohidratos_g": 47.2,
+      "estimada": true
+    },
+    "fuente_url": "https://www.thermorecetas.com/arroz-integral-con-verduras/",
+    "creado_en": "2026-12-19"
+  },
+  {
+    "id": "34af420e-351f-4b38-9d5e-53a0fff57663",
+    "slug": "crema-de-kiwi-con-muesli",
+    "titulo": "Crema de kiwi con muesli",
+    "descripcion": "Crema de kiwi con muesli: receta de sopa o crema para 1 persona con un tiempo total de 1 min. Ingredientes principales: 1 kiwi, 1 yogur griego natural (puedes ver la receta ), muesli. Los 4 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/crema-de-kiwi-con-muesli.jpg",
+    "categoria": "sopas-y-cremas",
+    "tiempo_total_min": 0,
+    "comensales": 1,
+    "dificultad": "Fácil",
+    "ingredientes": [
+      "1 kiwi",
+      "1 yogur griego natural (puedes ver la receta )",
+      "30 g de muesli",
+      "10 g de miel"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Pelar el kiwi y cortarlo en rodas no muy finas. Reservar una de ellas y poner el resto en la jarra. Triturar durante 10 segundos a velocidad 5.",
+        "accesorio": "Cuchillas",
+        "velocidad": 5,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.17,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Mezclar el puré de kiwi con la miel y el yogur cremoso durante 10 segundos, velocidad 3.",
+        "accesorio": "Cuchillas",
+        "velocidad": 3,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.17,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Poner el muesli en el fondo de una jarra o copa, reservando una cucharada pequeña. Verter la crema de kiwi y terminar decorando con el muesli restante y la rodaja de kiwi cortada en trocitos.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "Servir enseguida.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      }
+    ],
+    "nutricion": {
+      "kcal": 197,
+      "proteinas_g": 12.1,
+      "grasas_g": 6.6,
+      "carbohidratos_g": 24.5,
+      "estimada": true
+    },
+    "fuente_url": "https://www.thermorecetas.com/crema-de-kiwi-con-muesli/",
+    "creado_en": "2026-12-19"
+  },
+  {
+    "id": "92741c34-96d3-4133-a7e6-094ae877d24a",
+    "slug": "lentejas-con-chorizo-morcilla-y-panceta",
+    "titulo": "Lentejas con chorizo, morcilla y panceta",
+    "descripcion": "Lentejas con chorizo, morcilla y panceta: receta de carne para 4 personas con un tiempo total de 37 min. Ingredientes principales: lentejas pardinas, cebolla, ajo. Los 5 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/lentejas-con-chorizo-morcilla-y-panceta.jpg",
+    "categoria": "carnes",
+    "tiempo_total_min": 37,
+    "comensales": 4,
+    "dificultad": "Media",
+    "ingredientes": [
+      "300 g de lentejas pardinas",
+      "100 g de cebolla",
+      "2 dientes de ajo",
+      "1 zanahoria pelada y partida en 3 ó 4 trozos",
+      "70 g de aceite de oliva virgen extra",
+      "1 chorizo",
+      "1 morcilla",
+      "1 trozo de panceta",
+      "1 patata pelada y partida en trozos no muy pequeños",
+      "1 cucharadita de pimentón",
+      "1 hoja de laurel",
+      "900 g de agua",
+      "Sal"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Dos horas antes de que las vayamos a cocinar,ponemos las lentejas en remojo, en abundante agua fría. Podemos ponerlas en el propio jarra de Mambo, así manchamos menos.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Tiempo orientativo sin cifra exacta: guíate por la indicación del paso.",
+          "El paso no fija velocidad: ajústala según el punto descrito en el texto."
+        ]
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Pasadas esas dos horas, escurrimos las lentejas con ayuda del cestillo. Ponemos ahora en la jarra la cebolla, el ajo y la zanahoria. Troceamos 6 segundos, velocidad 4 (o incluso en velocidad 5, si queremos que no se note la verdura). Bajamos con la espátula lo que haya quedado en las paredes de la jarra. Añadimos el aceite y programamos 5 minutos, 120 °C, velocidad 1.",
+        "accesorio": "Cestillo de hervir",
+        "velocidad": 4,
+        "temperatura_c": 120,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 5.1,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "baja",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Velocidad 4 por encima del máximo documentado del accesorio Cestillo de hervir (máx. 3).",
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Incorporamos el chorizo, la morcilla y la panceta (también podemos poner solo chorizo o solo morcilla…), y programamos 2 minutos 100 °C, con la Cuchara MamboMix (función SlowMambo), velocidad 1. Acabado el tiempo, abrimos la tapa, añadimos el pimentón alrededor de las cuchillas y volvemos a programar 15 segundos, 100 °C, con la Cuchara MamboMix (función SlowMambo), velocidad 1.",
+        "accesorio": "Cuchara MamboMix",
+        "velocidad": 1,
+        "temperatura_c": 100,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 2.25,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "«Giro a la izquierda» de Thermomix → Cuchara MamboMix (función SlowMambo) (Estándar Recetas Mambo: la Mambo no tiene giro inverso; la Cuchara MamboMix remueve sin cortar, que es el efecto buscado).",
+          "«Velocidad cuchara» de Thermomix → Cuchara MamboMix a velocidad 1 (Estándar Recetas Mambo: remueve sin cortar, función SlowMambo; el accesorio admite hasta velocidad 3).",
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "Ponemos las lentejas escurridas, los trozos de patata, la hoja de laurel, el agua y la sal. Programamos 30 minutos, 100 °C, con la Cuchara MamboMix (función SlowMambo), Cuchara MamboMix, velocidad 1.",
+        "accesorio": "Cuchara MamboMix",
+        "velocidad": 1,
+        "temperatura_c": 100,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 30,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "«Giro a la izquierda» de Thermomix → Cuchara MamboMix (función SlowMambo) (Estándar Recetas Mambo: la Mambo no tiene giro inverso; la Cuchara MamboMix remueve sin cortar, que es el efecto buscado).",
+          "«Velocidad cuchara» de Thermomix → Cuchara MamboMix a velocidad 1 (Estándar Recetas Mambo: remueve sin cortar, función SlowMambo; el accesorio admite hasta velocidad 3).",
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 5,
+        "instruccion": "Servimos inmediatamente.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      }
+    ],
+    "nutricion": {
+      "kcal": 293,
+      "proteinas_g": 8.1,
+      "grasas_g": 17.9,
+      "carbohidratos_g": 26.5,
+      "estimada": true
+    },
+    "fuente_url": "https://www.thermorecetas.com/lentejas-con-chorizo-morcilla-y-panceta/",
+    "creado_en": "2026-12-19"
   }
 ]
