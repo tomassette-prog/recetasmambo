@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { getAllRecipes, getRecipeBySlug } from "@/lib/store";
 import { clasificarPaso, etiquetaLugarPaso, formatTiempo } from "@/lib/convert";
 import { categories } from "@/lib/recipes-data";
+import { getAggregateRating } from "@/lib/ratings-schema";
 
 // Guías relacionadas con una receta (enlazado interno receta ↔ guía).
 const GUIA_RELACIONADA: Record<string, { href: string; titulo: string }> = {
@@ -54,12 +55,28 @@ export default async function RecipePage({ params }: Props) {
 
   const cat = categories.find((c) => c.slug === recipe.categoria);
 
+  const canonical = `https://recetasmambo.com/recetas/${recipe.slug}`;
+  const imagenAbsoluta = recipe.imagen
+    ? new URL(recipe.imagen, "https://recetasmambo.com").href
+    : undefined;
+  // Ratings REALES de Upstash: solo se emite aggregateRating si hay votos.
+  const aggregateRating = await getAggregateRating(recipe.slug);
+
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Recipe",
+    "@id": `${canonical}#recipe`,
     name: recipe.titulo,
     description: recipe.descripcion,
-    image: recipe.imagen,
+    image: imagenAbsoluta,
+    url: canonical,
+    author: {
+      "@type": "Organization",
+      name: "Recetas Mambo",
+      url: "https://recetasmambo.com",
+    },
+    datePublished: recipe.creado_en,
+    ...(recipe.fuente_url ? { isBasedOn: recipe.fuente_url } : {}),
     recipeCategory: cat?.nombre,
     recipeCuisine: "Española",
     keywords: `Mambo, Cooking Total Gourmet, ${recipe.titulo}`,
@@ -68,8 +85,12 @@ export default async function RecipePage({ params }: Props) {
     recipeIngredient: recipe.ingredientes,
     recipeInstructions: recipe.pasos_mambo.map((s) => ({
       "@type": "HowToStep",
+      name: `Paso ${s.paso_numero}`,
       text: s.instruccion,
+      url: `${canonical}#paso-${s.paso_numero}`,
+      ...(imagenAbsoluta ? { image: imagenAbsoluta } : {}),
     })),
+    ...(aggregateRating ? { aggregateRating } : {}),
     ...(recipe.nutricion
       ? {
           nutrition: {
@@ -91,11 +112,40 @@ export default async function RecipePage({ params }: Props) {
       : {}),
   };
 
+  const breadcrumbJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Inicio", item: "https://recetasmambo.com" },
+      { "@type": "ListItem", position: 2, name: "Recetas", item: "https://recetasmambo.com/recetas" },
+      ...(cat
+        ? [
+            {
+              "@type": "ListItem",
+              position: 3,
+              name: cat.nombre,
+              item: `https://recetasmambo.com/categorias/${cat.slug}`,
+            },
+          ]
+        : []),
+      {
+        "@type": "ListItem",
+        position: cat ? 4 : 3,
+        name: recipe.titulo,
+        item: canonical,
+      },
+    ],
+  };
+
   return (
     <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
 
       {/* Hero image — full width */}
@@ -149,6 +199,11 @@ export default async function RecipePage({ params }: Props) {
           {cat && (
             <span className="inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-sm font-medium" style={{ background: "#e6f7ed", color: "#00AC46" }}>
               {cat.icono} {cat.nombre}
+            </span>
+          )}
+          {recipe.nutricion?.kcal !== undefined && (
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-gray-100 px-3 py-1.5 text-sm text-gray-600">
+              🔥 {recipe.nutricion.kcal} kcal
             </span>
           )}
         </div>
@@ -227,7 +282,7 @@ export default async function RecipePage({ params }: Props) {
                 const tipo = clasificarPaso(paso);
                 const enMaquina = tipo === "robot";
                 return (
-                <div key={paso.paso_numero} className="rounded-xl border border-gray-200 bg-white overflow-hidden shadow-sm">
+                <div key={paso.paso_numero} id={`paso-${paso.paso_numero}`} className="scroll-mt-24 rounded-xl border border-gray-200 bg-white overflow-hidden shadow-sm">
                   {/* Step header */}
                   <div className="flex items-center gap-4 px-5 py-4" style={{ background: "#f8faf8" }}>
                     <span className="flex h-10 w-10 items-center justify-center rounded-full text-white text-base font-bold" style={{ background: enMaquina ? "#00AC46" : "#d97706" }}>
@@ -315,7 +370,19 @@ export default async function RecipePage({ params }: Props) {
 
         {/* Affiliate sidebar at bottom */}
         <div className="mt-12">
-          <AffiliateProducts compact />
+          <AffiliateProducts
+            compact
+            accesorios={[
+              ...new Set(
+                recipe.pasos_mambo
+                  .map((p) => p.accesorio)
+                  // "Ninguno" no es una herramienta; "Pala MamboMix" es alias
+                  // legado de "Cuchara MamboMix" (mismo criterio que la UI).
+                  .filter((a) => a !== "Ninguno")
+                  .map((a) => (a === "Pala MamboMix" ? "Cuchara MamboMix" : a)),
+              ),
+            ]}
+          />
         </div>
 
         {GUIA_RELACIONADA[recipe.slug] && (

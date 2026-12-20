@@ -19,8 +19,17 @@ const PRODUCTS = [
   },
 ];
 
-export default function AffiliateProducts({ compact = false }: { compact?: boolean }) {
-  // Schema.org Product markup for rich snippets
+export default function AffiliateProducts({
+  compact = false,
+  accesorios = [],
+}: {
+  compact?: boolean;
+  /** Accesorios reales que usa la receta (de sus pasos), para contextualizar. */
+  accesorios?: string[];
+}) {
+  // ItemList válido: los productos NO llevan @type Product porque no emitimos
+  // offers/reviews/aggregateRating (sería fabricar datos) y Google los marcaba
+  // como elementos no válidos. La lista referencia los productos por nombre+URL.
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "ItemList",
@@ -28,12 +37,16 @@ export default function AffiliateProducts({ compact = false }: { compact?: boole
       "@type": "ListItem",
       position: i + 1,
       item: {
-        "@type": "Product",
         name: p.name,
         description: p.description,
+        url: p.url,
       },
     })),
   };
+
+  const accesoriosTexto = accesorios.length
+    ? `Para esta receta usarás: ${[...new Set(accesorios)].join(", ")}.`
+    : null;
 
   if (compact) {
     return (
@@ -42,7 +55,10 @@ export default function AffiliateProducts({ compact = false }: { compact?: boole
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
-        <h4 className="font-semibold text-sm mb-4" style={{ color: "#23282A" }}>🛒 Accesorios recomendados</h4>
+        <h4 className="font-semibold text-sm mb-2" style={{ color: "#23282A" }}>🛒 Herramientas Mambo para esta receta</h4>
+        {accesoriosTexto && (
+          <p className="text-xs text-gray-500 mb-3 leading-relaxed">{accesoriosTexto}</p>
+        )}
         <div className="space-y-3">
           {PRODUCTS.map((p) => (
             <a

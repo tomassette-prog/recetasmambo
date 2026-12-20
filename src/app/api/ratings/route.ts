@@ -5,9 +5,13 @@
 // Redis layout: HASH `ratings:{slug}` — field: voterId, value: stars (1..5).
 
 const UPSTASH_URL =
-  process.env.UPSTASH_REDIS_REST_URL ?? process.env.UPSTASH_REDIS_REST_KV_REST_API_URL;
+  process.env.UPSTASH_REDIS_REST_URL ??
+  process.env.UPSTASH_REDIS_KV_REST_API_URL ??
+  process.env.UPSTASH_REDIS_REST_KV_REST_API_URL;
 const UPSTASH_TOKEN =
-  process.env.UPSTASH_REDIS_REST_TOKEN ?? process.env.UPSTASH_REDIS_REST_KV_REST_API_TOKEN;
+  process.env.UPSTASH_REDIS_REST_TOKEN ??
+  process.env.UPSTASH_REDIS_KV_REST_API_TOKEN ??
+  process.env.UPSTASH_REDIS_REST_KV_REST_API_TOKEN;
 
 function storageConfigured(): boolean {
   return Boolean(UPSTASH_URL && UPSTASH_TOKEN);
