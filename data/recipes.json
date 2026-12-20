@@ -105836,5 +105836,579 @@
     },
     "fuente_url": "https://www.thermorecetas.com/lentejas-con-chorizo-morcilla-y-panceta/",
     "creado_en": "2026-12-19"
+  },
+  {
+    "id": "2644abb9-e36e-4142-b54a-bb180db8694c",
+    "slug": "tarta-de-chocolate",
+    "titulo": "Tarta de chocolate",
+    "descripcion": "Tarta de chocolate: receta de postre para 8 personas con un tiempo total de 179 min. Ingredientes principales: chocolate negro (o chocolate con leche), chocolate de cobertura (o chocolate para postres) negro o blanco, como prefirais el acabado exterior, mantequilla. Los 11 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/tarta-de-chocolate.jpg",
+    "categoria": "postres",
+    "tiempo_total_min": 179,
+    "comensales": 8,
+    "dificultad": "Difícil",
+    "ingredientes": [
+      "200 g de chocolate negro (o chocolate con leche)",
+      "150 g de chocolate de cobertura (o chocolate para postres) negro o blanco, como prefirais el acabado exterior",
+      "250 g de mantequilla",
+      "150 g de azúcar moreno (puede ser blanca)",
+      "5 huevos",
+      "1 cucharada de harina de trigo",
+      "media cucharadita (de las de café) de sal",
+      "50 ml (medio cubilete) de nata líquida para cocinar",
+      "1 cucharada de miel (es para que la cobertura quede brillante)",
+      "10 ml de agua"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Precalentamos el horno, a 170 °C, con calor arriba y abajo.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "horno",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Paso de horno: se programa en el horno, no en la Mambo.",
+          "Horno a 170 °C."
+        ]
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Ponemos el chocolate negro (o el chocolate con leche) en la jarra y pulverizamos a golpe de turbo.",
+        "accesorio": "Cuchillas",
+        "velocidad": "Turbo",
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "«Golpes de turbo»: pulsaciones de Turbo (máx. 5 s por pulsación, solo cuchillas); el paso no lleva tiempo programado."
+        ]
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Bajamos los restos de las paredes, añadimos 180 g de mantequilla (reservamos los 70 g restantes para la cobertura y para untar el molde) y programamos 5 minutos, 37 °C, velocidad 2.",
+        "accesorio": "Cuchillas",
+        "velocidad": 2,
+        "temperatura_c": 37,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 5,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "Añadimos el azúcar, los huevos, la sal y la harina. Batimos todo junto durante 15 segundos a velocidad 4.",
+        "accesorio": "Cuchillas",
+        "velocidad": 4,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.25,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 5,
+        "instruccion": "Embadurnamos el molde que vayamos a usar con un poco de mantequilla por los laterales y por las juntas con la base. En la base le ponemos papel de horno que recortamos a medida. Si no tienes papel de horno, úntalo entero con la mantequilla, pero con el papel resulta más fácil el desmoldado.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 6,
+        "instruccion": "Vertemos la mezcla en el molde. Con el horno precalentado, introducimos la tarta en la bandeja central. Bajamos la temperatura a 160 °C y horneamos durante 35 minutos.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 35,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "horno",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Paso de horno: se programa en el horno, no en la Mambo.",
+          "Horno a 160 °C."
+        ]
+      },
+      {
+        "paso_numero": 7,
+        "instruccion": "La tarta sube por los bordes y queda más hundida en el centro. Es así. Si quieres comprobar si ya está lista, introduce un cuchillo o un palo de brocheta en los bordes. Si sale limpio, está ya lista. No lo metas en el centro, que saldrá impregnado, pero luego, cuando reposa, se queda con el punto perfecto.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 8,
+        "instruccion": "Sacamos al tarta del horno y la dejamos reposar en su molde durante 15 minutos.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 15,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 9,
+        "instruccion": "Para la cobertura, introducimos en la jarra el chocolate de cobertura, 50 g de mantequilla, la nata, la miel y el agua. Fundimos el chocolate durante 4 minutos, 37 °C, velocidad 2.",
+        "accesorio": "Cuchillas",
+        "velocidad": 2,
+        "temperatura_c": 37,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 4,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 10,
+        "instruccion": "Desmoldamos la tarta (tiene que estar templada) y la cubrimos con la cobertura.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 11,
+        "instruccion": "Antes de servir, debe enfriarse en la nevera durante, al menos, 2 horas.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 120,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      }
+    ],
+    "nutricion": {
+      "kcal": 609,
+      "proteinas_g": 6.7,
+      "grasas_g": 45.1,
+      "carbohidratos_g": 45.4,
+      "estimada": true
+    },
+    "fuente_url": "https://www.thermorecetas.com/tarta-de-chocolate-2/",
+    "creado_en": "2026-12-20"
+  },
+  {
+    "id": "100f32ed-f5f7-4c3b-a574-1e9a7c806269",
+    "slug": "pollo-al-ajillo-cocinado-en-el-varoma",
+    "titulo": "Pollo al ajillo cocinado en el varoma",
+    "descripcion": "Pollo al ajillo cocinado en el varoma: receta de carne para 4 personas con un tiempo total de 79 min. Ingredientes principales: 8 muslos de pollo sin piel pequeños, 1 ramita de perejil picado o (1 cucharadita de perejil deshidratado), 1 cebolla cortada en juliana. Los 6 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/pollo-al-ajillo-cocinado-en-el-varoma.jpg",
+    "categoria": "carnes",
+    "tiempo_total_min": 79,
+    "comensales": 4,
+    "dificultad": "Media",
+    "ingredientes": [
+      "8 muslos de pollo sin piel pequeños",
+      "1 ramita de perejil picado o (1 cucharadita de perejil deshidratado)",
+      "1 cebolla cortada en juliana",
+      "4 dientes de ajo",
+      "50 g de aceite de oliva virgen extra",
+      "2 ramitas de tomillo",
+      "30 g de vinagre",
+      "50 g de vino blanco",
+      "½ cucharadita de pimienta",
+      "1 cubito de caldo concentrado",
+      "1/2 cubilete de agua"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Ponemos en la jarra todos los ingredientes menos el pollo.Programamos 5 segundos, velocidad 5.",
+        "accesorio": "Cuchillas",
+        "velocidad": 5,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.08,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Introducimos el pollo en una bolsa de asar junto con el adobo preparado. Cerramos la bolsa y la colocamos en la Vaporera de dos niveles.",
+        "accesorio": "Vaporera",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Ponemos 1.500 gr de agua en la jarra (no es necesario lavarlo). Colocamos la Vaporera de dos niveles en su posición y programamos 40 minutos, 120 °C, velocidad 1.",
+        "accesorio": "Vaporera",
+        "velocidad": 1,
+        "temperatura_c": 120,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 40,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "Cuando termine el tiempo programado, abrimos la tapa del la Vaporera de dos niveles hacia el lado opuesto a nosotros, para evitar quemarnos con el vapor y damos la vuelta a la bolsa con el pollo. Programamos nuevamente 35 minutos, 120 °C, velocidad 1.",
+        "accesorio": "Vaporera",
+        "velocidad": 1,
+        "temperatura_c": 120,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 35,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 5,
+        "instruccion": "Quitamos los muslitos de la bolsa y los ponemos en la fuente donde los vayamos a servir. Vaciamos el agua que quede en la jarra y echamos dentro el jugo. Trituramos subiendo la velocidad de forma progresiva 5, 7 y 10 (ajústala a mano: la Mambo no tiene velocidad progresiva) durante 1 minuto. Si ha quedado muy espesa la salsa podemos añadirle un poquito de agua. Calentamos durante 3 minutos, 120 °C, velocidad 2.",
+        "accesorio": "Cuchillas",
+        "velocidad": 10,
+        "temperatura_c": 120,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 4,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Velocidad progresiva 5-7-10: la Mambo no la programa; ajusta la velocidad a mano en 3 tramos.",
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ],
+        "velocidad_progresiva": [
+          5,
+          7,
+          10
+        ]
+      },
+      {
+        "paso_numero": 6,
+        "instruccion": "Servimos la salsa por encima del pollo y lo acompañamos de arroz o patatas.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      }
+    ],
+    "nutricion": {
+      "kcal": 141,
+      "proteinas_g": 0.6,
+      "grasas_g": 12.6,
+      "carbohidratos_g": 4.8,
+      "estimada": true
+    },
+    "fuente_url": "https://www.thermorecetas.com/pollo-al-ajillo-cocinado-en-el-varoma/",
+    "creado_en": "2026-12-20"
+  },
+  {
+    "id": "49263632-8dec-4ccf-b752-3cbf0608da26",
+    "slug": "zanahorias-gratinadas",
+    "titulo": "Zanahorias gratinadas",
+    "descripcion": "Zanahorias gratinadas: receta de sopa o crema para 2 personas con un tiempo total de 24 min. Ingredientes principales: zanahorias, aceite de oliva, cominos molidos. Los 7 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/zanahorias-gratinadas.jpg",
+    "categoria": "sopas-y-cremas",
+    "tiempo_total_min": 24,
+    "comensales": 2,
+    "dificultad": "Media",
+    "ingredientes": [
+      "300 g de zanahorias",
+      "10 g de aceite de oliva",
+      "1 pellizco de cominos molidos",
+      "1 pellizco de orégano",
+      "10 g de mantequilla",
+      "10 g de harina",
+      "110 g de leche semi o desnatada a temperatura ambiente",
+      "15 g de queso rallado",
+      "1 pellizco de sal",
+      "1 pellizco de nuez moscada"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Poner un litro de agua en la jarra y calentar durante 8 minutos, 100 °C, velocidad 1.",
+        "accesorio": "Cuchillas",
+        "velocidad": 1,
+        "temperatura_c": 100,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 8,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Mientras raspar y lavar las zanahorias. Desechar los extremos y cortarlas al biés con un grosor de 2 cm. Reservar dentro del cestillo.",
+        "accesorio": "Cestillo de hervir",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Cuando el agua haya alcanzado la temperatura, retirar la tapa y colocar el cestillo dentro de la jarra. Cerrar y programar 5 minutos, 100 °C, velocidad 4.",
+        "accesorio": "Cestillo de hervir",
+        "velocidad": 4,
+        "temperatura_c": 100,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 5,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "baja",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Velocidad 4 por encima del máximo documentado del accesorio Cestillo de hervir (máx. 3).",
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "Transcurrido el tiempo retirar el cestillo y poner las zanahorias en un bol. Aliñar con el aceite, los cominos y el orégano. Mezclar con una cuchara para que todos los trocitos de zanahoria queden bien impregnados.",
+        "accesorio": "Cestillo de hervir",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 5,
+        "instruccion": "Desechar el agua de cocción y, sin lavar la jarra, derretir la mantequilla durante 1 minuto, 100 °C, velocidad 1. Añadir la harina y mezclar durante 30 segundos a velocidad 2. Verter la leche, el pellizco de nuez moscada y de sal. Programar 4 minutos, 100 °C, velocidad 3.",
+        "accesorio": "Cuchillas",
+        "velocidad": 1,
+        "temperatura_c": 100,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 5.5,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 6,
+        "instruccion": "Colocar las rodajas de zanahoria en un plato o fuente que pueda ir al horno. Cubrir con la bechamel y espolvorear el queso rallado. Gratinar unos 5 minutos a 180 °C, vigilando que no se tueste demasiado.",
+        "accesorio": "Cuchillas",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 5,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "horno",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Paso de horno: se programa en el horno, no en la Mambo.",
+          "Horno a 180 °C."
+        ]
+      },
+      {
+        "paso_numero": 7,
+        "instruccion": "Retirar y servir enseguida.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      }
+    ],
+    "nutricion": {
+      "kcal": 220,
+      "proteinas_g": 5.5,
+      "grasas_g": 13.2,
+      "carbohidratos_g": 21.6,
+      "estimada": true
+    },
+    "fuente_url": "https://www.thermorecetas.com/zanahorias-gratinadas/",
+    "creado_en": "2026-12-20"
+  },
+  {
+    "id": "43dad8ce-bc67-4efc-b61a-7d2b889896ec",
+    "slug": "solomillo-wellington-o-solomillo-de-cerdo-en-costra-de-hojaldre",
+    "titulo": "Solomillo Wellington o Solomillo de cerdo en costra de hojaldre",
+    "descripcion": "Solomillo Wellington o Solomillo de cerdo en costra de hojaldre: receta de carne para 10 personas con un tiempo total de 34 min. Ingredientes principales: chalotas o cebolla, mantequilla, aceite de oliva virgen extra (y un poco más para sellar los solomillos). Los 4 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/solomillo-wellington-o-solomillo-de-cerdo-en-costra-de-hojaldre.jpg",
+    "categoria": "carnes",
+    "tiempo_total_min": 34,
+    "comensales": 10,
+    "dificultad": "Fácil",
+    "ingredientes": [
+      "80 g de chalotas o cebolla",
+      "40 g de mantequilla",
+      "10 g de aceite de oliva virgen extra (y un poco más para sellar los solomillos)",
+      "250 g de setas frescas de temporada (champiñón, setas de cardo, boletus,...)",
+      "sal y pimienta negra molida",
+      "20 g de brandy",
+      "2 láminas de hojaldre rectangulares",
+      "2 solomillos de cerdo de 300-400 g cada uno",
+      "120 g de foie mi-cuit de pato, en trozos",
+      "300 g de mermelada de frambuesas",
+      "1 huevo batido, para pintar el hojaldre"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Precalentamos el horno a 220 °C.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "horno",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Paso de horno: se programa en el horno, no en la Mambo.",
+          "Horno a 220 °C."
+        ]
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "En la jarra del Mambo, ponemos las chalotas, la mantequilla y el aceite. Programamos 4 segundos, a velocidad 5. Bajamos los restos que hayan quedado en las paredes y en la tapa de la jarra hacia las cuchillas, con ayuda de la espátula. Programamos 4 minutos, 120 °C y Cuchara MamboMix, velocidad 1, poniendo el cestillo sobre la tapa en lugar del cubilete. Añadimos las setas, 1 pellizco de sal y 1 pellizco de pimienta molida. Programamos 4 segundos, a velocidad 4. Seguidamente, sofreímos durante 3 minutos, 120 °C, con la Cuchara MamboMix (función SlowMambo) y Cuchara MamboMix, velocidad 1, poniendo el cestillo sobre la tapa en lugar del cubilete. Incorporamos el brandy y programamos 2 minutos, 120 °C, con la Cuchara MamboMix (función SlowMambo), Cuchara MamboMix, velocidad 1, sin poner el cubilete para que se evapore el alcohol mejor. Retiramos de la jarra y reservamos.",
+        "accesorio": "Cestillo de hervir",
+        "velocidad": 1,
+        "temperatura_c": 120,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 9.13,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "«Giro a la izquierda» de Thermomix → Cuchara MamboMix (función SlowMambo) (Estándar Recetas Mambo: la Mambo no tiene giro inverso; la Cuchara MamboMix remueve sin cortar, que es el efecto buscado).",
+          "«Velocidad cuchara» de Thermomix → Cuchara MamboMix a velocidad 1 (Estándar Recetas Mambo: remueve sin cortar, función SlowMambo; el accesorio admite hasta velocidad 3).",
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "En una sartén grande ponemos un chorro de aceite y, a fuego fuerte, sellamos los solomillos por todos los lados (tienen que dorarse bien por fuera). Salpimentamos y reservamos.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "En una bandeja de horno, colocamos papel vegetal y las dos láminas de hojaldre de modo que quede la mitad de cada lámina fuera de la bandeja. Es decir, colocamos una lámina de modo que quede la mitad dentro de la bandeja y la otra mitad fuera, en el otro lado de la bandeja hacemos lo mismo con la otra lámina de hojaldre. Colocamos los solomillos sobre la parte de la lámina que está dentro de la bandeja (uno en cada lámina), a unos 2 o 3 cm del borde. Distribuimos el sofrito de setas por encima de los solomillos (si tiene mucho líquido, lo pasamos por un colador primero para eliminarlo), colocamos unos trozos o rodajas de foie encima del sofrito y echamos dos cucharada de mermelada en cada solomillo y sobre los trozos o rodajas de foie. Mojamos el borde de la masa con un poco de agua y cubrimos los solomillos con las partes de masa que quedaban por fuera de la bandeja. Recortamos lo que sobra de masa, presionamos un poco para sellar los bordes y doblamos la masa para formar un cordón. Con los recortes hacemos figuras o formas para decorar la superficie. Pincelamos con huevo batido los hojaldres y horneamos durante 20-25 minutos, a 220 °C 0 hasta que el hojaldre está bien dorado. Retiramos del horno, cortamos en rodajas y servimos con un poco de mermelada de fresa.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 20,
+        "tiempo_max_minutos": 25,
+        "tipo_paso": "horno",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Paso de horno: se programa en el horno, no en la Mambo.",
+          "Horno a 220 °C."
+        ]
+      }
+    ],
+    "nutricion": {
+      "kcal": 205,
+      "proteinas_g": 9.6,
+      "grasas_g": 8.8,
+      "carbohidratos_g": 21.1,
+      "estimada": true
+    },
+    "fuente_url": "https://www.misthermorecetas.com/solomillo-wellington-thermomix/",
+    "creado_en": "2026-12-20"
   }
 ]
