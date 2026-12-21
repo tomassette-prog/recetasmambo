@@ -78,9 +78,10 @@ function parseNumberAt(text: string): ParsedNumber | null {
   let match = MIXED_RE.exec(text);
   if (match) {
     const value = parseFractionValue(Number(match[2]), Number(match[3]));
-    if (value !== null) {
-      return { value: Number(match[1]) + value, style: "mixed", length: match[0].length };
-    }
+    // A fraction-shaped mixed number that fails to parse (e.g. "2 1/13")
+    // leaves the line verbatim instead of half-scaling the integer part.
+    if (value === null) return null;
+    return { value: Number(match[1]) + value, style: "mixed", length: match[0].length };
   }
 
   match = MIXED_UNICODE_RE.exec(text);
@@ -102,9 +103,10 @@ function parseNumberAt(text: string): ParsedNumber | null {
   match = FRACTION_RE.exec(text);
   if (match) {
     const value = parseFractionValue(Number(match[1]), Number(match[2]));
-    if (value !== null) {
-      return { value, style: "fraction", length: match[0].length };
-    }
+    // Same contract as mixed numbers: an unparseable fraction ("3/16")
+    // must not fall through to a bare-integer parse of its numerator.
+    if (value === null) return null;
+    return { value, style: "fraction", length: match[0].length };
   }
 
   match = THOUSANDS_RE.exec(text);
@@ -172,7 +174,9 @@ function formatInteger(value: number): string {
 
 function formatDecimalValue(value: number): string {
   const decimals = Math.abs(value) < 10 ? 2 : Math.abs(value) < 100 ? 1 : 0;
-  const rounded = quantize(value, decimals);
+  let rounded = quantize(value, decimals);
+  // A non-zero quantity must never render as "0" (deep down-scaling).
+  if (rounded === 0 && value !== 0) rounded = quantize(value, 4);
   if (Number.isInteger(rounded)) return formatInteger(rounded);
   const [integerPart, fractionPart] = String(rounded).split(".");
   return `${formatInteger(Number(integerPart))},${fractionPart}`;
@@ -195,13 +199,23 @@ function toNiceFraction(value: number): string | null {
   return null;
 }
 
-function formatScaledNumber(original: ParsedNumber, scaled: number, rangeEnd: boolean): string {
+function formatScaledNumber(
+  original: ParsedNumber,
+  scaled: number,
+  rangeEnd: boolean,
+  forceDecimal = false
+): string {
   // Ranges are approximate by nature: whole-number endpoints stay whole.
-  if (rangeEnd && original.style === "integer") {
+  // Below 1, integer rounding would fabricate "0" or distort the endpoint,
+  // so scaled values under 1 always keep decimal/fraction rendering.
+  if (forceDecimal) return formatDecimalValue(scaled);
+  if (rangeEnd && original.style === "integer" && scaled >= 1) {
     return formatInteger(Math.round(scaled));
   }
   const nearest = Math.round(scaled);
-  if (Math.abs(scaled - nearest) < INTEGER_SNAP_EPSILON) return formatInteger(nearest);
+  if (nearest >= 1 && Math.abs(scaled - nearest) < INTEGER_SNAP_EPSILON) {
+    return formatInteger(nearest);
+  }
   if (original.style === "fraction" || original.style === "mixed") {
     const fraction = toNiceFraction(scaled);
     if (fraction) return fraction;
@@ -219,10 +233,23 @@ export function scaleIngredientLine(line: string, factor: number): string {
   const parsed = parseLeadingQuantity(line);
   if (!parsed) return line;
 
-  const from = formatScaledNumber(parsed.from, parsed.from.value * factor, false);
-  const to = parsed.to
-    ? formatScaledNumber(parsed.to, parsed.to.value * factor, true)
-    : null;
+  const fromScaled = parsed.from.value * factor;
+  const toScaled = parsed.to ? parsed.to.value * factor : null;
+
+  // An integer range end rounded below the scaled start would render a
+  // reversed range ("3,1-3"); fall back to decimals for both endpoints.
+  const endRoundsBelowStart =
+    toScaled !== null &&
+    parsed.to !== null &&
+    parsed.to.style === "integer" &&
+    toScaled >= 1 &&
+    Math.round(toScaled) < fromScaled;
+
+  const from = formatScaledNumber(parsed.from, fromScaled, false, endRoundsBelowStart);
+  const to =
+    toScaled !== null && parsed.to !== null
+      ? formatScaledNumber(parsed.to, toScaled, true, endRoundsBelowStart)
+      : null;
 
   return `${parsed.prefix}${from}${to !== null ? parsed.rangeSeparator + to : ""}${parsed.rest}`;
 }

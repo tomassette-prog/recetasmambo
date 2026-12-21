@@ -100,4 +100,23 @@ describe("scaleIngredientLine", () => {
       "jamón york picado (cantidad a gusto)"
     );
   });
+
+  it("keeps lines with out-of-range fractions verbatim instead of half-scaling", () => {
+    expect(scaleIngredientLine("3/16 cucharadita de sal", 1.5)).toBe("3/16 cucharadita de sal");
+    expect(scaleIngredientLine("2 1/13 tazas de leche", 2)).toBe("2 1/13 tazas de leche");
+  });
+
+  it("never renders scaled quantities as 0 when scaling down", () => {
+    expect(scaleIngredientLine("1/4 cucharadita de sal", 1 / 20)).toBe("0,01 cucharadita de sal");
+    expect(scaleIngredientLine("1-2 pellizcos de pimienta molida", 1 / 6)).toBe(
+      "0,17-0,33 pellizcos de pimienta molida"
+    );
+    expect(scaleIngredientLine("2-3 dientes de ajo laminados", 1 / 6)).toBe(
+      "0,33-0,5 dientes de ajo laminados"
+    );
+  });
+
+  it("falls back to decimals when an integer range end would drop below the start", () => {
+    expect(scaleIngredientLine("31-34 g de arroz", 0.1)).toBe("3,1-3,4 g de arroz");
+  });
 });
