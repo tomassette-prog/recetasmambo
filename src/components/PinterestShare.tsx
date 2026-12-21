@@ -22,7 +22,7 @@ export default function PinterestShare({ slug, title, description, imageUrl }: P
       {/* Floating Pinterest button */}
       <button
         onClick={() => setIsOpen(true)}
-        className="fixed bottom-6 right-6 z-50 flex items-center gap-2 rounded-full px-5 py-3 text-white font-semibold shadow-lg transition-all hover:scale-105 hover:shadow-xl"
+        className="fixed bottom-6 right-6 z-50 flex items-center gap-2 rounded-full px-5 py-3 text-white font-semibold shadow-lg transition-all hover:scale-105 hover:shadow-xl print:hidden"
         style={{ background: "#E60023" }}
         aria-label="Guardar en Pinterest"
       >
@@ -34,7 +34,7 @@ export default function PinterestShare({ slug, title, description, imageUrl }: P
 
       {/* Preview modal */}
       {isOpen && (
-        <div className="fixed inset-0 z-[60] flex items-center justify-center bg-black/60 p-4" onClick={() => setIsOpen(false)}>
+        <div className="fixed inset-0 z-[60] flex items-center justify-center bg-black/60 p-4 print:hidden" onClick={() => setIsOpen(false)}>
           <div className="relative bg-white rounded-2xl max-w-lg w-full p-6 shadow-2xl" onClick={(e) => e.stopPropagation()}>
             <button
               onClick={() => setIsOpen(false)}

@@ -448,3 +448,61 @@ h1, h2, h3, h4, h5, h6 {
   .recipe-info-bar { gap: 8px; }
   .recipe-info-pill { font-size: 0.75rem; padding: 6px 12px; }
 }
+
+/* ---- Print ---- */
+/* Recipe printing (P2 recipe UX): keep title, chips, ingredients and steps;
+   hide nav, footer and interactive chrome (marked `print:hidden` in markup). */
+
+@media print {
+  @page {
+    margin: 1.5cm;
+  }
+
+  body {
+    background: #fff;
+    font-size: 11pt;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .site-header,
+  footer {
+    display: none !important;
+  }
+
+  /* Flatten the hero into a plain title block: drop photo, overlay and dark bg. */
+  .hero-banner {
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    background: #fff !important;
+    overflow: visible;
+  }
+
+  .hero-banner::after {
+    display: none !important;
+  }
+
+  .hero-banner-content {
+    position: static !important;
+    padding: 0 0 12pt !important;
+  }
+
+  .hero-banner h1 {
+    color: #000 !important;
+    text-shadow: none !important;
+  }
+
+  .hero-banner p {
+    color: #333 !important;
+  }
+
+  .ingredients-sidebar {
+    position: static !important;
+  }
+
+  a {
+    color: inherit !important;
+    text-decoration: none !important;
+  }
+}

@@ -5,6 +5,7 @@ import { getAllRecipes, getRecipeBySlug } from "@/lib/store";
 import { clasificarPaso, etiquetaLugarPaso, formatTiempo } from "@/lib/convert";
 import { categories } from "@/lib/recipes-data";
 import { getAggregateRating } from "@/lib/ratings-schema";
+import type { Recipe } from "@/lib/types";
 
 // Guías relacionadas con una receta (enlazado interno receta ↔ guía).
 const GUIA_RELACIONADA: Record<string, { href: string; titulo: string }> = {
@@ -20,8 +21,28 @@ const GUIA_RELACIONADA: Record<string, { href: string; titulo: string }> = {
 import RecipeRating from "@/components/RecipeRating";
 import AffiliateProducts from "@/components/AffiliateProducts";
 import PinterestShare from "@/components/PinterestShare";
+import PrintButton from "@/components/PrintButton";
+import RelatedRecipes from "@/components/RelatedRecipes";
+import { ServingsProvider } from "@/components/ServingsProvider";
+import ServingsChip from "@/components/ServingsChip";
+import ServingsIngredients from "@/components/ServingsIngredients";
 
 type Props = { params: Promise<{ slug: string }> };
+
+// Related recipes: same category first, padded with the latest recipes when
+// the category has fewer than 3 alternatives (P2 recipe UX).
+function selectRelatedRecipes(recipe: Recipe, all: Recipe[]) {
+  const sameCategory = all.filter((r) => r.categoria === recipe.categoria && r.slug !== recipe.slug);
+  const picked = sameCategory.slice(0, 4);
+  if (picked.length < 3) {
+    const seen = new Set(picked.map((r) => r.slug));
+    const latest = all
+      .filter((r) => r.slug !== recipe.slug && !seen.has(r.slug))
+      .sort((a, b) => (a.creado_en < b.creado_en ? 1 : a.creado_en > b.creado_en ? -1 : 0));
+    picked.push(...latest.slice(0, 4 - picked.length));
+  }
+  return { recipes: picked, sameCategoryCount: sameCategory.length };
+}
 
 export async function generateStaticParams() {
   return getAllRecipes().map((r) => ({ slug: r.slug }));
@@ -54,6 +75,9 @@ export default async function RecipePage({ params }: Props) {
   if (!recipe) return notFound();
 
   const cat = categories.find((c) => c.slug === recipe.categoria);
+
+  const relacionadas = selectRelatedRecipes(recipe, getAllRecipes());
+  const relacionadasPorCategoria = cat !== undefined && relacionadas.sameCategoryCount >= 3;
 
   const canonical = `https://recetasmambo.com/recetas/${recipe.slug}`;
   const imagenAbsoluta = recipe.imagen
@@ -155,17 +179,17 @@ export default async function RecipePage({ params }: Props) {
             src={recipe.imagen}
             alt={recipe.titulo}
             fill
-            className="object-cover"
+            className="object-cover print:hidden"
             priority
             quality={90}
             sizes="(max-width: 1536px) 100vw, 1536px"
           />
         ) : (
-          <div className="w-full h-full flex items-center justify-center text-7xl" style={{ background: "#f5f5f5" }}>{cat?.icono ?? "🍽️"}</div>
+          <div className="w-full h-full flex items-center justify-center text-7xl print:hidden" style={{ background: "#f5f5f5" }}>{cat?.icono ?? "🍽️"}</div>
         )}
         <div className="hero-banner-content mx-auto max-w-7xl">
           {/* Breadcrumb */}
-          <nav className="breadcrumb mb-3 text-white/70">
+          <nav className="breadcrumb mb-3 text-white/70 print:hidden">
             <Link href="/" className="hover:text-white">Inicio</Link>
             <span className="separator mx-1">›</span>
             <Link href="/recetas" className="hover:text-white">Recetas</Link>
@@ -182,6 +206,7 @@ export default async function RecipePage({ params }: Props) {
       </div>
 
       <div className="mx-auto max-w-7xl px-4 sm:px-6 py-8">
+        <ServingsProvider originalServings={recipe.comensales}>
         {/* Meta info bar — Cookidoo style */}
         <div className="flex flex-wrap items-center gap-3 mb-8">
           <span className="inline-flex items-center gap-1.5 rounded-full bg-gray-100 px-3 py-1.5 text-sm font-medium text-gray-700">
@@ -190,9 +215,7 @@ export default async function RecipePage({ params }: Props) {
           <span className="inline-flex items-center gap-1.5 rounded-full bg-gray-100 px-3 py-1.5 text-sm text-gray-600">
             ⏱ {recipe.tiempo_total_min} min
           </span>
-          <span className="inline-flex items-center gap-1.5 rounded-full bg-gray-100 px-3 py-1.5 text-sm text-gray-600">
-            👥 {recipe.comensales} comensales
-          </span>
+          <ServingsChip />
           <span className="inline-flex items-center gap-1.5 rounded-full bg-gray-100 px-3 py-1.5 text-sm text-gray-600">
             {recipe.dificultad === "Fácil" ? "🟢" : recipe.dificultad === "Media" ? "🟡" : "🔴"} {recipe.dificultad}
           </span>
@@ -208,7 +231,11 @@ export default async function RecipePage({ params }: Props) {
           )}
         </div>
 
-        <RecipeRating slug={recipe.slug} />
+        {/* Actions: rating + print */}
+        <div className="flex flex-wrap items-center gap-3 mb-8 print:hidden">
+          <RecipeRating slug={recipe.slug} />
+          <PrintButton label="Imprimir receta" />
+        </div>
 
         {/* Two-column: ingredients + steps */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -217,15 +244,7 @@ export default async function RecipePage({ params }: Props) {
             <div className="ingredients-sidebar sticky top-20">
               <h2 className="text-lg mb-4" style={{ fontWeight: 500, color: "#23282A" }}>Ingredientes</h2>
               <div className="bg-white rounded-xl border border-gray-200 p-5 shadow-sm">
-                <p className="text-xs text-gray-400 mb-3">Para {recipe.comensales} comensales</p>
-                <ul className="space-y-3">
-                  {recipe.ingredientes.map((ing, i) => (
-                    <li key={i} className="flex items-start gap-3 text-sm leading-relaxed" style={{ color: "#23282A" }}>
-                      <span className="mt-1.5 h-2 w-2 rounded-full flex-shrink-0" style={{ background: "#00AC46" }} />
-                      {ing}
-                    </li>
-                  ))}
-                </ul>
+                <ServingsIngredients ingredientes={recipe.ingredientes} />
               </div>
 
               {recipe.nutricion && (
@@ -282,7 +301,7 @@ export default async function RecipePage({ params }: Props) {
                 const tipo = clasificarPaso(paso);
                 const enMaquina = tipo === "robot";
                 return (
-                <div key={paso.paso_numero} id={`paso-${paso.paso_numero}`} className="scroll-mt-24 rounded-xl border border-gray-200 bg-white overflow-hidden shadow-sm">
+                <div key={paso.paso_numero} id={`paso-${paso.paso_numero}`} className="scroll-mt-24 rounded-xl border border-gray-200 bg-white overflow-hidden shadow-sm print:break-inside-avoid">
                   {/* Step header */}
                   <div className="flex items-center gap-4 px-5 py-4" style={{ background: "#f8faf8" }}>
                     <span className="flex h-10 w-10 items-center justify-center rounded-full text-white text-base font-bold" style={{ background: enMaquina ? "#00AC46" : "#d97706" }}>
@@ -368,8 +387,10 @@ export default async function RecipePage({ params }: Props) {
           </div>
         </div>
 
+        </ServingsProvider>
+
         {/* Affiliate sidebar at bottom */}
-        <div className="mt-12">
+        <div className="mt-12 print:hidden">
           <AffiliateProducts
             compact
             accesorios={[
@@ -386,7 +407,7 @@ export default async function RecipePage({ params }: Props) {
         </div>
 
         {GUIA_RELACIONADA[recipe.slug] && (
-          <div className="mt-10 rounded-xl border border-gray-200 bg-white p-5">
+          <div className="mt-10 rounded-xl border border-gray-200 bg-white p-5 print:hidden">
             <p className="text-sm text-gray-600 leading-relaxed">
               ¿Quieres dominar la técnica? Te explicamos{" "}
               <Link
@@ -400,6 +421,13 @@ export default async function RecipePage({ params }: Props) {
             </p>
           </div>
         )}
+
+        <RelatedRecipes
+          title={relacionadasPorCategoria ? `Más recetas de ${cat?.nombre}` : "También te pueden gustar"}
+          moreHref={relacionadasPorCategoria ? `/categorias/${cat?.slug}` : "/recetas"}
+          moreLabel={relacionadasPorCategoria ? "Ver todas" : "Ver todas las recetas"}
+          recipes={relacionadas.recipes}
+        />
 
         {/* Fuente */}
         {recipe.fuente_url && (
