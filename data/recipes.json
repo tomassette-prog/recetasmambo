@@ -81214,7 +81214,7 @@
     "titulo": "Tomate frito",
     "descripcion": "Tomate frito casero en Mambo: receta fácil con tomate triturado, aceite de oliva y azúcar. Listo en 50 min y apto para conservar. Pasos convertidos.",
     "imagen": "/images/own/tomate-frito.jpg",
-    "categoria": "salsas",
+    "categoria": "sopas-y-cremas",
     "tiempo_total_min": 50,
     "comensales": 20,
     "dificultad": "Fácil",
@@ -86080,7 +86080,7 @@
     "titulo": "Tomate “frito” sin aceite (Tomate cocido apto para conserva)",
     "descripcion": "Tomate “frito” sin aceite en Mambo: receta de tomate cocido apto para conservar, con tomates maduros, cebolla y albahaca. Listo en 51 min, paso a paso.",
     "imagen": "/images/own/tomate-frito-sin-aceite-tomate-cocido-apto-para-conserva.jpg",
-    "categoria": "salsas",
+    "categoria": "legumbres",
     "tiempo_total_min": 51,
     "comensales": 4,
     "dificultad": "Fácil",
@@ -106410,5 +106410,273 @@
     },
     "fuente_url": "https://www.misthermorecetas.com/solomillo-wellington-thermomix/",
     "creado_en": "2026-12-20"
+  },
+  {
+    "id": "c1728583-f9c8-489f-9e95-69ab1da0f12f",
+    "slug": "bizcocho-de-requeson-y-almendras",
+    "titulo": "Bizcocho de requesón y almendras",
+    "descripcion": "Bizcocho de requesón y almendras: receta de postre para 8 personas con un tiempo total de 41 min. Ingredientes principales: harina de repostería, azúcar y una cucharada más para la superficie, requesón o de ricotta. Los 5 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/bizcocho-de-requeson-y-almendras.jpg",
+    "categoria": "postres",
+    "tiempo_total_min": 41,
+    "comensales": 8,
+    "dificultad": "Media",
+    "ingredientes": [
+      "300 g de harina de repostería",
+      "230 g de azúcar y una cucharada más para la superficie",
+      "300 g de requesón o de ricotta",
+      "100 g de mantequilla blanda, en trozos y un poco más para untar el molde",
+      "3 huevos",
+      "50 g de leche entera",
+      "10 g de licor de anís",
+      "1 sobre de levadura tipo Royal",
+      "80 g de almendras crudas y peladas, en láminas o en trozos (para poner en la superficie)"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Precalentamos el horno a 160 °C.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "horno",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Paso de horno: se programa en el horno, no en la Mambo.",
+          "Horno a 160 °C."
+        ]
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Ponemos todos los ingredientes en la jarra, excepto las almendras, y programamos 50 segundos, velocidad 5. Acabado el tiempo, comprobamos que todo esté bien mezclado y, si es necesario, programamos algún segundo más.",
+        "accesorio": "Cuchillas",
+        "velocidad": 5,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.83,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Enharinamos un molde desmoldable de unos 28 centímetros de diámetro y ponemos en él la masa que acabamos de hacer.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "Ponemos las almendras en la superficie y sobre ellas espolvoreamos una cucharada de azúcar.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 5,
+        "instruccion": "Horneamos a 160 °C durante 25 minutos. Luego subimos el horno a 180 °C y seguimos con el horneado durante 15 minutos aproximadamente. Antes de sacarlo, comprobamos que está hecho pinchándolo en el centro.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 40,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "horno",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Paso de horno: se programa en el horno, no en la Mambo.",
+          "Horno a 160 °C."
+        ]
+      }
+    ],
+    "nutricion": {
+      "kcal": 471,
+      "proteinas_g": 12.8,
+      "grasas_g": 19.1,
+      "carbohidratos_g": 61.7,
+      "estimada": true
+    },
+    "fuente_url": "https://www.thermorecetas.com/bizcocho-de-requeson-y-almendras/",
+    "creado_en": "2026-12-21"
+  },
+  {
+    "id": "24e71884-4e8d-4c8d-984c-4d3b49a51e31",
+    "slug": "sandwich-de-queso-con-tomate-y-sandwich-de-queso-con-nueces",
+    "titulo": "Sandwich de queso con tomate y sandwich de queso con nueces",
+    "descripcion": "Sandwich de queso con tomate y sandwich de queso con nueces: receta de pan o masa para 20 personas con un tiempo total de 1 min. Ingredientes principales: 8 rebanadas de pan de molde, 1 tarrina de queso para untar tipo Philadelphia, tomate concentrado. Los 3 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/sandwich-de-queso-con-tomate-y-sandwich-de-queso-con-nueces.jpg",
+    "categoria": "panes-masas",
+    "tiempo_total_min": 1,
+    "comensales": 20,
+    "dificultad": "Fácil",
+    "ingredientes": [
+      "8 rebanadas de pan de molde",
+      "1 tarrina de queso para untar tipo Philadelphia",
+      "1 cucharada de tomate concentrado",
+      "2 cucharadas de margarina",
+      "8 rebanadas de pan de molde",
+      "1 tarrina de queso para untar tipo Philadelphia",
+      "200 g de nueces peladas",
+      "2 cucharadas de margarina"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "En ambos casos, se introducen todos los ingredientes en la jarra y se baten (o trituran) durante 30 segundos a velocidad 4.",
+        "accesorio": "Cuchillas",
+        "velocidad": 4,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.5,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "En el de nueces, puedes necesitar bajar los restos de las paredes y volver a triturar durante 10 segundos más a velocidad 4.",
+        "accesorio": "Cuchillas",
+        "velocidad": 4,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.17,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Untamos el pan de molde con la pasta resultante (mejor si dejas mayor cantidad en el centro de la rebanada) y cortamos en 2 o 4 triángulos.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      }
+    ],
+    "nutricion": {
+      "kcal": 140,
+      "proteinas_g": 3.1,
+      "grasas_g": 9.5,
+      "carbohidratos_g": 11.5,
+      "estimada": true
+    },
+    "fuente_url": "https://www.thermorecetas.com/sandwich-de-queso-con-tomate-y-sandwich-de-queso-con-nueces/",
+    "creado_en": "2026-12-21"
+  },
+  {
+    "id": "86aece33-948f-4b29-ae4c-2699951063eb",
+    "slug": "espirales-de-mantequilla-de-anchoas",
+    "titulo": "Espirales de mantequilla de anchoas",
+    "descripcion": "Espirales de mantequilla de anchoas: receta de pescado para 20 personas con un tiempo total de 30 min. Ingredientes principales: ajo, r de perejil fresco (sólo las hojas), ata pequeña de anchoas en aceite (30-50gr). Los 4 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/espirales-de-mantequilla-de-anchoas.jpg",
+    "categoria": "pescados",
+    "tiempo_total_min": 30,
+    "comensales": 20,
+    "dificultad": "Fácil",
+    "ingredientes": [
+      "1 diente de ajo",
+      "15 gr de perejil fresco (sólo las hojas)",
+      "1 lata pequeña de anchoas en aceite (30-50gr)",
+      "100 gr de mantequilla a temperatura ambiente",
+      "8 – 10 rebanadas de pan de molde sin bordes/corteza"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Ponemos en la jarra el ajo y el perejil y programamos 6 segundos, velocidad 7. Con la espátula, bajamos los restos de verduras de la tapa y del interior de la jarra hacia las cuchillas. Añadimos las anchoas y la mantequilla y programamos 5 segundos, velocidad 7.",
+        "accesorio": "Cuchillas",
+        "velocidad": 7,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.18,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Con un rodillo aplanamos las rebanadas de pan de una en una.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Untamos cada rebanada con una capa de mantequilla preparada y enrollamos la rebanada sin apretar demasiado. Envolvemos con film transparente el rulo formado, sin apretarlo, y cerrando bien los bordes como si fueran envoltorios de caramelos. Los guardamos en el frigorífico durante unos 30 minutos.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 30,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "Antes de servir, cortamos cada rulo en rodajitas de 1 cm de grosor.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      }
+    ],
+    "nutricion": {
+      "kcal": 39,
+      "proteinas_g": 0.6,
+      "grasas_g": 4.2,
+      "carbohidratos_g": 0.1,
+      "estimada": true
+    },
+    "fuente_url": "https://www.thermorecetas.com/espirales-de-mantequilla-de-anchoas/",
+    "creado_en": "2026-12-21"
   }
 ]
