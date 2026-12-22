@@ -106678,5 +106678,466 @@
     },
     "fuente_url": "https://www.thermorecetas.com/espirales-de-mantequilla-de-anchoas/",
     "creado_en": "2026-12-21"
+  },
+  {
+    "id": "15f86214-c355-4a44-9033-3aab2d5ee52f",
+    "slug": "mousse-de-limon-con-uvas-y-peras",
+    "titulo": "Mousse de limón con uvas y peras",
+    "descripcion": "Mousse de limón con uvas y peras: receta de postre para 4 personas con un tiempo total de 185 min. Ingredientes principales: zumo de limón filtrado, azúcar, yogur natural (1 unidad). Los 9 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/mousse-de-limon-con-uvas-y-peras.jpg",
+    "categoria": "postres",
+    "tiempo_total_min": 185,
+    "comensales": 4,
+    "dificultad": "Difícil",
+    "ingredientes": [
+      "80 g de zumo de limón filtrado",
+      "60 g de azúcar",
+      "125 g de yogur natural (1 unidad)",
+      "80 g de leche evaporada",
+      "2 claras de huevo",
+      "2 hojas de gelatina",
+      "1 pera",
+      "uvas",
+      "2 tiras de piel de naranja (opcional)"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Poner la Mariposa en las cuchillas, incorporar las claras de huevo y batir durante 2 minutos a velocidad 4 (antes velocidad 3 1/2). Incorporar 2 cucharadas de azúcar y batir 15 segundos, velocidad 4 (antes velocidad 3 1/2). Retirar y reservar.",
+        "accesorio": "Mariposa",
+        "velocidad": 4,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 2.25,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "La Thermomix indicaba velocidad 3 1/2; la Mambo solo admite velocidades enteras (redondeado al entero más cercano)."
+        ]
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Hidratar las hojas de gelatina en agua fría.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Sin lavar la jarra, poner de nuevo la Mariposa. Agregar la leche evaporada y el resto del azúcar. Batir durante 2 minutos a velocidad 4 (antes velocidad 3 1/2).",
+        "accesorio": "Mariposa",
+        "velocidad": 4,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 2,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "La Thermomix indicaba velocidad 3 1/2; la Mambo solo admite velocidades enteras (redondeado al entero más cercano)."
+        ]
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "Calentar 2 cucharadas del zumo de limón durante 10 segundos en el microondas. Escurrir bien la gelatina y diluirla en el zumo de limón caliente.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.17,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 5,
+        "instruccion": "Agregar el resto de zumo de limón y verter esta mezcla en la jarra de la Mambo. Agregar también el yogur y mezclar durante 10 segundos, velocidad 4 (antes velocidad 3 1/2). Retirar a un cuenco amplio.",
+        "accesorio": "Cuchillas",
+        "velocidad": 4,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.17,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "La Thermomix indicaba velocidad 3 1/2; la Mambo solo admite velocidades enteras (redondeado al entero más cercano)."
+        ]
+      },
+      {
+        "paso_numero": 6,
+        "instruccion": "Incorporar las claras que teníamos montadas a la crema de leche evaporada y limón. Usar varillas manuales y hacer movimientos envolventes y delicados.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 7,
+        "instruccion": "Repartir la crema resultante en 4 cuencos y dejar enfriar como mínimo 3 horas en la nevera.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 180,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 8,
+        "instruccion": "A la hora de servir, lavar y pelar la fruta. Cortarla en trocitos pequeños y repartirla en los cuencos.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Tiempo orientativo sin cifra exacta: guíate por la indicación del paso."
+        ]
+      },
+      {
+        "paso_numero": 9,
+        "instruccion": "Trocear bien la piel de naranja y espolvorear encima de las mousses.",
+        "accesorio": "Cuchillas",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "El paso no fija velocidad: ajústala según el punto descrito en el texto.",
+          "Sin tiempo fijo: cocina según el punto indicado en el texto."
+        ]
+      }
+    ],
+    "nutricion": {
+      "kcal": 130,
+      "proteinas_g": 2.7,
+      "grasas_g": 2.7,
+      "carbohidratos_g": 25,
+      "estimada": true
+    },
+    "fuente_url": "https://www.thermorecetas.com/mousse-de-limon-con-uvas-y-peras/",
+    "creado_en": "2026-12-22"
+  },
+  {
+    "id": "1f1b5f6b-bec5-4f48-819a-d370e20aea73",
+    "slug": "pasta-con-ragu-de-salchichas",
+    "titulo": "Pasta con ragú de salchichas",
+    "descripcion": "Pasta con ragú de salchichas: receta de pan o masa para 4 personas con un tiempo total de 34 min. Ingredientes principales: cebolla, ajo, salchicha de cerdo. Los 8 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/pasta-con-ragu-de-salchichas.jpg",
+    "categoria": "panes-masas",
+    "tiempo_total_min": 34,
+    "comensales": 4,
+    "dificultad": "Difícil",
+    "ingredientes": [
+      "30 g de cebolla",
+      "1 diente de ajo",
+      "200 g de salchicha de cerdo",
+      "50 g de vino blanco",
+      "400 g de tomates maduros pelados y troceados",
+      "Sal",
+      "Pimienta (opcional)",
+      "Agua con un poco de sal para cocer la pasta",
+      "320 g de pasta (mejor si es pasta fresca)",
+      "40 g de queso rallado",
+      "30 g de aceite virgen extra",
+      "Orégano (opcional)"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Ponemos en la jarra la cebolla y el ajo pelado. Trituramos durante 5 segundos en velocidad 7. Bajamos con la espátula lo que haya quedado en las paredes.",
+        "accesorio": "Cuchillas",
+        "velocidad": 7,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.08,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Le quitamos la piel a las salchichas y ponemos el interior (la carne) en la jarra. Programamos 2 minutos, 100 °C, con la Cuchara MamboMix (función SlowMambo), velocidad 1.",
+        "accesorio": "Cuchara MamboMix",
+        "velocidad": 1,
+        "temperatura_c": 100,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 2,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "«Giro a la izquierda» de Thermomix → Cuchara MamboMix (función SlowMambo) (Estándar Recetas Mambo: la Mambo no tiene giro inverso; la Cuchara MamboMix remueve sin cortar, que es el efecto buscado).",
+          "«Velocidad cuchara» de Thermomix → Cuchara MamboMix a velocidad 1 (Estándar Recetas Mambo: remueve sin cortar, función SlowMambo; el accesorio admite hasta velocidad 3).",
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Añadimos el vino y programamos de nuevo otros 2 minutos, 100 °C, con la Cuchara MamboMix (función SlowMambo), velocidad 1.",
+        "accesorio": "Cuchara MamboMix",
+        "velocidad": 1,
+        "temperatura_c": 100,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 2,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "«Giro a la izquierda» de Thermomix → Cuchara MamboMix (función SlowMambo) (Estándar Recetas Mambo: la Mambo no tiene giro inverso; la Cuchara MamboMix remueve sin cortar, que es el efecto buscado).",
+          "«Velocidad cuchara» de Thermomix → Cuchara MamboMix a velocidad 1 (Estándar Recetas Mambo: remueve sin cortar, función SlowMambo; el accesorio admite hasta velocidad 3).",
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "En ese tiempo podemos ir pelando los tomates y troceándolos. Los añadimos a la preparación anterior, añadimos sal y pimienta y programamos 30 minutos, 100 °C, con la Cuchara MamboMix (función SlowMambo), velocidad 1.",
+        "accesorio": "Cuchara MamboMix",
+        "velocidad": 1,
+        "temperatura_c": 100,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 30,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "«Giro a la izquierda» de Thermomix → Cuchara MamboMix (función SlowMambo) (Estándar Recetas Mambo: la Mambo no tiene giro inverso; la Cuchara MamboMix remueve sin cortar, que es el efecto buscado).",
+          "«Velocidad cuchara» de Thermomix → Cuchara MamboMix a velocidad 1 (Estándar Recetas Mambo: remueve sin cortar, función SlowMambo; el accesorio admite hasta velocidad 3).",
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 5,
+        "instruccion": "Unos minutos antes de que termine el tiempo programado cocemos nuestra pasta. En una cacerola ponemos abundante agua. Cuando hierva ponemos sal y a continuación la pasta (mejor si es pasta fresca) y esperamos los minutos que indique el fabricante.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Tiempo orientativo sin cifra exacta: guíate por la indicación del paso.",
+          "El paso no fija velocidad: ajústala según el punto descrito en el texto."
+        ]
+      },
+      {
+        "paso_numero": 6,
+        "instruccion": "Para presentar tenemos dos opciones:",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 7,
+        "instruccion": "Por separado, como en la foto: ponemos la pasta por un lado y la salsa por otro. Luego cada uno le añade el queso y el aceite que quiera.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 8,
+        "instruccion": "Servirlo ya condimentado: colamos la pasta, la ponemos en una fuente y ponemos sobre ella la salsa, el queso y el aceite. Lo mezclamos todo bien y servimos inmediatamente.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      }
+    ],
+    "nutricion": {
+      "kcal": 572,
+      "proteinas_g": 20.7,
+      "grasas_g": 24.1,
+      "carbohidratos_g": 64.1,
+      "estimada": true
+    },
+    "fuente_url": "https://www.thermorecetas.com/pasta-con-ragu-de-salchichas/",
+    "creado_en": "2026-12-22"
+  },
+  {
+    "id": "075633d8-cbde-4c11-9515-d40c679f9df7",
+    "slug": "estofado-de-carrilladas-con-salsa-de-higos",
+    "titulo": "Estofado de carrilladas con salsa de higos",
+    "descripcion": "Estofado de carrilladas con salsa de higos: receta de carne para 4 personas con un tiempo total de 66 min. Ingredientes principales: carrilladas (o carrilleras) de cerdo cortadas en 2 trozos cada una, ajos pelados, (2 cubiletes y medio) de Pedro Ximénez. Los 6 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/estofado-de-carrilladas-con-salsa-de-higos.jpg",
+    "categoria": "carnes",
+    "tiempo_total_min": 66,
+    "comensales": 4,
+    "dificultad": "Media",
+    "ingredientes": [
+      "800 g de carrilladas (o carrilleras) de cerdo cortadas en 2 trozos cada una",
+      "100 g de ajos pelados",
+      "250 ml (2 cubiletes y medio) de Pedro Ximénez",
+      "30 g de zumo de naranja natural",
+      "1 cucharada de zumo de limón",
+      "1 pastilla de caldo de carne (si no tienes, la puedes obviar, pero entonces pon una cucharadita de sal)",
+      "50 ml de agua",
+      "10 higos secos",
+      "2 hojas de laurel",
+      "70 g de aceite de oliva",
+      "sal y pimienta",
+      "Puré de patata para acompañar (con arroz blanco, o con patatas fritas, también queda muy bien)"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Calentamos el aceite durante 3 minutos, 120 °C, velocidad 1.",
+        "accesorio": "Cuchillas",
+        "velocidad": 1,
+        "temperatura_c": 120,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 3,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Añadimos los ajos y los freímos durante 3 minutos, 120 °C, velocidad 1.",
+        "accesorio": "Cuchillas",
+        "velocidad": 1,
+        "temperatura_c": 120,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 3,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Salpimentamos las carrilleras y las introducimos en la jarra junto al laurel, el vino, los zumos, el agua, los higos y la pastilla de caldo (o la sal). Programamos 50 minutos, 120 °C, Cuchara MamboMix, velocidad 1, con la Cuchara MamboMix (función SlowMambo).",
+        "accesorio": "Cuchara MamboMix",
+        "velocidad": 1,
+        "temperatura_c": 120,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 50,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "«Giro a la izquierda» de Thermomix → Cuchara MamboMix (función SlowMambo) (Estándar Recetas Mambo: la Mambo no tiene giro inverso; la Cuchara MamboMix remueve sin cortar, que es el efecto buscado).",
+          "«Velocidad cuchara» de Thermomix → Cuchara MamboMix a velocidad 1 (Estándar Recetas Mambo: remueve sin cortar, función SlowMambo; el accesorio admite hasta velocidad 3).",
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "Así los higos quedan deshechos y blanditos, se mezclan con la salsa. Si os gustan más enteros y la salsa más ligera, podéis añadirlos 10 minutos antes de finalizar la cocción.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 10,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 5,
+        "instruccion": "Servimos la carne con su salsa y acompañada de puré de patatas, arroz o patatas fritas.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 6,
+        "instruccion": "Y a disfrutar, está riquísimo.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      }
+    ],
+    "nutricion": {
+      "kcal": 556,
+      "proteinas_g": 41.7,
+      "grasas_g": 37.6,
+      "carbohidratos_g": 9.2,
+      "estimada": true
+    },
+    "fuente_url": "https://www.thermorecetas.com/estofado-de-carrilladas-con-salsa-de-higos/",
+    "creado_en": "2026-12-22"
   }
 ]
