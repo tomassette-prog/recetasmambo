@@ -100,6 +100,31 @@ const RECIPE_OVERRIDES = {
   "/sopas-y-cremas-con-mambo/crema-de-calabaza-y-zanahoria": "/recetas/crema-de-calabaza",
   "/carne-con-mambo/alitas-de-pollo-con-mambo": "/recetas/alitas-de-pollo-con-salsa-de-caramelo",
   "/legumbres-y-verduras-con-mambo/potaje-de-garbanzos": "/recetas/potaje-de-garbanzos-y-acelgas",
+  // 21 recetas legacy recuperadas del Wayback y añadidas a data/recipes.json
+  // (2026-12-23). matchRecipe() ya resuelve sus slugs, pero solo contra el
+  // sitemap publicado: hasta que el catálogo nuevo se despliegue, el override
+  // fija el destino correcto. Mismo destino con y sin despliegue.
+  "/bebida-y-coctel-con-mambo/sorbete-de-limon-con-mambo": "/recetas/sorbete-de-limon-mambo",
+  "/carne-con-mambo/caldereta-de-cordero-con-mambo": "/recetas/caldereta-de-cordero-mambo",
+  "/carne-con-mambo/conejo-guisado-con-mambo": "/recetas/conejo-guisado-mambo",
+  "/carne-con-mambo/pulled-pork-con-mambo": "/recetas/pulled-pork-mambo",
+  "/carne-con-mambo/steak-tartar-con-mambo": "/recetas/steak-tartar-mambo",
+  "/legumbres-y-verduras-con-mambo/champinones-al-ajillo-con-mambo": "/recetas/champinones-al-ajillo-mambo",
+  "/legumbres-y-verduras-con-mambo/ensalada-campera": "/recetas/ensalada-campera",
+  "/legumbres-y-verduras-con-mambo/menestra-de-verduras": "/recetas/menestra-de-verduras",
+  "/legumbres-y-verduras-con-mambo/musaka-con-mambo": "/recetas/musaka-mambo",
+  "/legumbres-y-verduras-con-mambo/pisto-manchego-con-mambo": "/recetas/pisto-manchego-mambo",
+  "/mariscos-y-pescado-con-mambo/dorada-a-la-sal-con-mambo": "/recetas/dorada-a-la-sal-mambo",
+  "/mariscos-y-pescado-con-mambo/merluza-en-salsa-verde": "/recetas/merluza-en-salsa-verde",
+  "/masas-y-pan-con-mambo/pan-brioche-con-mambo": "/recetas/pan-brioche-mambo",
+  "/masas-y-pan-con-mambo/pan-de-pita-con-mambo": "/recetas/pan-de-pita-mambo",
+  "/masas-y-pan-con-mambo/pan-integral-con-mambo": "/recetas/pan-integral-mambo",
+  "/masas-y-pan-con-mambo/pan-rapido-con-mambo": "/recetas/pan-rapido-mambo",
+  "/masas-y-pan-con-mambo/pizza-con-mambo": "/recetas/pizza-mambo",
+  "/pastas-y-arroz-con-mambo/lasana-de-verduras": "/recetas/lasana-de-verduras",
+  "/postres-con-mambo/flan-de-huevo-casero": "/recetas/flan-de-huevo-casero",
+  "/postres-con-mambo/french-toast": "/recetas/french-toast",
+  "/postres-con-mambo/tarta-de-queso-sin-horno": "/recetas/tarta-de-queso-sin-horno",
 };
 
 const LEGACY_CATS = new Set(

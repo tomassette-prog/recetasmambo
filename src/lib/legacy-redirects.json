@@ -13,7 +13,7 @@
   },
   {
     "source": "/bebida-y-coctel-con-mambo/sorbete-de-limon-con-mambo",
-    "destination": "/"
+    "destination": "/recetas/sorbete-de-limon-mambo"
   },
   {
     "source": "/carne-con-mambo",
@@ -25,19 +25,19 @@
   },
   {
     "source": "/carne-con-mambo/caldereta-de-cordero-con-mambo",
-    "destination": "/"
+    "destination": "/recetas/caldereta-de-cordero-mambo"
   },
   {
     "source": "/carne-con-mambo/conejo-guisado-con-mambo",
-    "destination": "/"
+    "destination": "/recetas/conejo-guisado-mambo"
   },
   {
     "source": "/carne-con-mambo/pulled-pork-con-mambo",
-    "destination": "/"
+    "destination": "/recetas/pulled-pork-mambo"
   },
   {
     "source": "/carne-con-mambo/steak-tartar-con-mambo",
-    "destination": "/"
+    "destination": "/recetas/steak-tartar-mambo"
   },
   {
     "source": "/category/carne-con-mambo",
@@ -125,11 +125,11 @@
   },
   {
     "source": "/legumbres-y-verduras-con-mambo/champinones-al-ajillo-con-mambo",
-    "destination": "/"
+    "destination": "/recetas/champinones-al-ajillo-mambo"
   },
   {
     "source": "/legumbres-y-verduras-con-mambo/ensalada-campera",
-    "destination": "/"
+    "destination": "/recetas/ensalada-campera"
   },
   {
     "source": "/legumbres-y-verduras-con-mambo/lentejas-con-mambo",
@@ -137,15 +137,15 @@
   },
   {
     "source": "/legumbres-y-verduras-con-mambo/menestra-de-verduras",
-    "destination": "/"
+    "destination": "/recetas/menestra-de-verduras"
   },
   {
     "source": "/legumbres-y-verduras-con-mambo/musaka-con-mambo",
-    "destination": "/"
+    "destination": "/recetas/musaka-mambo"
   },
   {
     "source": "/legumbres-y-verduras-con-mambo/pisto-manchego-con-mambo",
-    "destination": "/"
+    "destination": "/recetas/pisto-manchego-mambo"
   },
   {
     "source": "/legumbres-y-verduras-con-mambo/potaje-de-garbanzos",
@@ -161,11 +161,11 @@
   },
   {
     "source": "/mariscos-y-pescado-con-mambo/dorada-a-la-sal-con-mambo",
-    "destination": "/"
+    "destination": "/recetas/dorada-a-la-sal-mambo"
   },
   {
     "source": "/mariscos-y-pescado-con-mambo/merluza-en-salsa-verde",
-    "destination": "/"
+    "destination": "/recetas/merluza-en-salsa-verde"
   },
   {
     "source": "/masas-y-pan-con-mambo",
@@ -173,23 +173,23 @@
   },
   {
     "source": "/masas-y-pan-con-mambo/pan-brioche-con-mambo",
-    "destination": "/"
+    "destination": "/recetas/pan-brioche-mambo"
   },
   {
     "source": "/masas-y-pan-con-mambo/pan-de-pita-con-mambo",
-    "destination": "/"
+    "destination": "/recetas/pan-de-pita-mambo"
   },
   {
     "source": "/masas-y-pan-con-mambo/pan-integral-con-mambo",
-    "destination": "/"
+    "destination": "/recetas/pan-integral-mambo"
   },
   {
     "source": "/masas-y-pan-con-mambo/pan-rapido-con-mambo",
-    "destination": "/"
+    "destination": "/recetas/pan-rapido-mambo"
   },
   {
     "source": "/masas-y-pan-con-mambo/pizza-con-mambo",
-    "destination": "/"
+    "destination": "/recetas/pizza-mambo"
   },
   {
     "source": "/pastas-y-arroz-con-mambo",
@@ -197,7 +197,7 @@
   },
   {
     "source": "/pastas-y-arroz-con-mambo/lasana-de-verduras",
-    "destination": "/"
+    "destination": "/recetas/lasana-de-verduras"
   },
   {
     "source": "/politica-de-cookies",
@@ -217,15 +217,15 @@
   },
   {
     "source": "/postres-con-mambo/flan-de-huevo-casero",
-    "destination": "/"
+    "destination": "/recetas/flan-de-huevo-casero"
   },
   {
     "source": "/postres-con-mambo/french-toast",
-    "destination": "/"
+    "destination": "/recetas/french-toast"
   },
   {
     "source": "/postres-con-mambo/tarta-de-queso-sin-horno",
-    "destination": "/"
+    "destination": "/recetas/tarta-de-queso-sin-horno"
   },
   {
     "source": "/salsas-con-mambo",
