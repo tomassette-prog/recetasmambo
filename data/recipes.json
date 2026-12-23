@@ -105542,10 +105542,10 @@
     "id": "7e4eb4fd-d077-41df-8f65-ecda70896d2e",
     "slug": "arroz-integral-con-verduras",
     "titulo": "Arroz integral con verduras",
-    "descripcion": "Arroz integral con verduras: receta de arroces para 2 personas con un tiempo total de 62 min. Ingredientes principales: arroz integral, ajo, aceite. Los 4 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "descripcion": "Arroz integral con verduras: receta de arroces para 2 personas con un tiempo total de 37 min. Ingredientes principales: arroz integral, ajo, aceite. Los 4 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
     "imagen": "/images/own/arroz-integral-con-verduras.jpg",
     "categoria": "arroces",
-    "tiempo_total_min": 62,
+    "tiempo_total_min": 37,
     "comensales": 2,
     "dificultad": "Fácil",
     "ingredientes": [
@@ -105560,12 +105560,12 @@
     "pasos_mambo": [
       {
         "paso_numero": 1,
-        "instruccion": "Cocemos el arroz integral en abundante agua con sal. Yo lo hice en una cacerola porque así aprovechaba el tiempo de cocción para ir haciendo las verduras. Ponemos un litro de agua con dos cucharaditas de sal a hervir. Cuando empieza a hervir el agua, echamos el arroz y tardará unos 20/25 minutos en estar listo. El arroz integral tarda más en cocerse que el blanco y, según la marca, puede variar el tiempo de cocción, así que, que os sirva este tiempo como referencia, pero observad también las indicaciones del fabricante. Probadlo y según vuestro gusto lo podéis dejar unos minutos más hirviendo. Si preferís cocerlo en la Mambo, ponemos un litro de agua en la jarra junto a la sal, colocamos el cestillo e introducimos el arroz y programamos 25 minutos, 100 °C y velocidad 4 (igual que en cazuela, el tiempo sirve de referencia, pero observad las indicaciones del fabricante respecto al tiempo de cocción)",
+        "instruccion": "Ponemos un litro de agua con dos cucharaditas de sal en la jarra, colocamos el cestillo con el arroz integral y programamos 25 minutos, 100 °C y velocidad 4. El tiempo es orientativo: observa las indicaciones del fabricante del arroz.",
         "accesorio": "Cestillo de hervir",
         "velocidad": 4,
         "temperatura_c": 100,
         "potencia_calorifica": null,
-        "tiempo_minutos": 50,
+        "tiempo_minutos": 25,
         "tiempo_max_minutos": null,
         "tipo_paso": "robot",
         "confianza": "baja",
