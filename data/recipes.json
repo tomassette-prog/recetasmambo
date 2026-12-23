@@ -107139,5 +107139,446 @@
     },
     "fuente_url": "https://www.thermorecetas.com/estofado-de-carrilladas-con-salsa-de-higos/",
     "creado_en": "2026-12-22"
+  },
+  {
+    "id": "82ee137d-7e34-422e-86c9-0e51936c0186",
+    "slug": "zumo-natural-de-citricos-y-zanahoria-en-3-minutos",
+    "titulo": "Zumo natural de cítricos y zanahoria en 3 minutos",
+    "descripcion": "Zumo natural de cítricos y zanahoria en 3 minutos: receta de bebida para 4 personas con un tiempo total de 2 min. Ingredientes principales: 2 zanahorias, 2 naranjas peladas, sin nada de parte blanca y sin huesos, imón pelado, sin nada de parte blanca y sin huesos. Los 4 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/zumo-natural-de-citricos-y-zanahoria-en-3-minutos.jpg",
+    "categoria": "bebidas",
+    "tiempo_total_min": 2,
+    "comensales": 4,
+    "dificultad": "Fácil",
+    "ingredientes": [
+      "2 zanahorias",
+      "2 naranjas peladas, sin nada de parte blanca y sin huesos",
+      "1 limón pelado, sin nada de parte blanca y sin huesos",
+      "4 cucharadas grandes rasas de azúcar",
+      "400 gr de agua"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Pelamos las zanahorias y las ponemos dentro de la jarra troceadas. Trituramos 10 segundos, velocidad 6. Bajamos los restos de tapa y paredes y repetimos la operación.",
+        "accesorio": "Cuchillas",
+        "velocidad": 6,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.17,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Añadimos las naranjas y los limones a trozos, y el azúcar. Trituramos 1 minuto, subiendo la velocidad de forma progresiva 5, 7 y 10 (ajústala a mano: la Mambo no tiene velocidad progresiva).",
+        "accesorio": "Cuchillas",
+        "velocidad": 10,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 1,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Velocidad progresiva 5-7-10: la Mambo no la programa; ajusta la velocidad a mano en 3 tramos."
+        ],
+        "velocidad_progresiva": [
+          5,
+          7,
+          10
+        ]
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Agregamos el agua y trituramos 20 segundos, velocidad 7.",
+        "accesorio": "Cuchillas",
+        "velocidad": 7,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.33,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "Comprobamos el espesor. Si nos gusta más líquido, añadimos agua al gusto.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      }
+    ],
+    "nutricion": {
+      "kcal": 111,
+      "proteinas_g": 1.1,
+      "grasas_g": 0.2,
+      "carbohidratos_g": 28.2,
+      "estimada": true
+    },
+    "fuente_url": "https://www.thermorecetas.com/zumo-natural-de-citricos-y-zanahoria-en-3-minutos/",
+    "creado_en": "2026-12-23"
+  },
+  {
+    "id": "3d59fda3-221a-41c2-bce8-42f2d94585f9",
+    "slug": "arroz-al-horno-con-pollo-y-alcachofas",
+    "titulo": "Arroz al horno con pollo y alcachofas",
+    "descripcion": "Arroz al horno con pollo y alcachofas: receta de arroces para 3 personas con un tiempo total de 46 min. Ingredientes principales: arroz bomba, 2 alcachofas, pollo troceado. Los 10 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/arroz-al-horno-con-pollo-y-alcachofas.jpg",
+    "categoria": "arroces",
+    "tiempo_total_min": 46,
+    "comensales": 3,
+    "dificultad": "Difícil",
+    "ingredientes": [
+      "150 g de arroz bomba",
+      "2 alcachofas",
+      "150 g de pollo troceado",
+      "100 g de cebolla",
+      "2 tomates medianos",
+      "400 g de caldo de pollo o verduras caliente",
+      "1 diente de ajo",
+      "1/2 cabeza de ajos",
+      "50 g de garbanzos cocidos",
+      "20 g de aceite de oliva",
+      "1 cucharadita de pequeña rasa de pimentón de La Vera",
+      "Unas hebras de azafrán",
+      "Zumo de limón",
+      "Sal y pimienta"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Pelar la cebolla y el diente de ajo. Picarlo durante 5 segundos a velocidad 5. Bajar los trocitos hacia las cuchillas e incorporar el aceite. Dorar durante 10 minutos, 100 °C, velocidad 1.",
+        "accesorio": "Cuchillas",
+        "velocidad": 5,
+        "temperatura_c": 100,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 10.08,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "A continuación incorporar los trocitos de pollo y cocinarlos durante 10 minutos, 100 °C, velocidad 1, con la Cuchara MamboMix (función SlowMambo).",
+        "accesorio": "Cuchara MamboMix",
+        "velocidad": 1,
+        "temperatura_c": 100,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 10,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "«Giro a la izquierda» de Thermomix → Cuchara MamboMix (función SlowMambo) (Estándar Recetas Mambo: la Mambo no tiene giro inverso; la Cuchara MamboMix remueve sin cortar, que es el efecto buscado).",
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Precalentar el horno a 200 °C.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "horno",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Paso de horno: se programa en el horno, no en la Mambo.",
+          "Horno a 200 °C."
+        ]
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "Mientras quitar las hojas externas de las alcachofas, cortar las puntas duras y partirlas en cuartos. Retirar el heno central y rociarlas con unas gotas de zumo de limón para que no se pongan negras.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 5,
+        "instruccion": "Lavar, secar y rallar los tomates.",
+        "accesorio": "Cuchillas",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "El paso no fija velocidad: ajústala según el punto descrito en el texto.",
+          "Sin tiempo fijo: cocina según el punto indicado en el texto."
+        ]
+      },
+      {
+        "paso_numero": 6,
+        "instruccion": "Terminado el tiempo, agregar las alcachofas, los tomates rallados y el pimentón. Salpimentar y programar 5 minutos, 100 °C, velocidad 1, con la Cuchara MamboMix (función SlowMambo).",
+        "accesorio": "Cuchara MamboMix",
+        "velocidad": 1,
+        "temperatura_c": 100,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 5,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "«Giro a la izquierda» de Thermomix → Cuchara MamboMix (función SlowMambo) (Estándar Recetas Mambo: la Mambo no tiene giro inverso; la Cuchara MamboMix remueve sin cortar, que es el efecto buscado).",
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 7,
+        "instruccion": "A continuación incorporar el arroz y sofreírlo durante 1 minuto, 100 °C, velocidad 1, con la Cuchara MamboMix (función SlowMambo).",
+        "accesorio": "Cuchara MamboMix",
+        "velocidad": 1,
+        "temperatura_c": 100,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 1,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "«Giro a la izquierda» de Thermomix → Cuchara MamboMix (función SlowMambo) (Estándar Recetas Mambo: la Mambo no tiene giro inverso; la Cuchara MamboMix remueve sin cortar, que es el efecto buscado).",
+          "Potencia calorífica: deja la configuración por defecto de la Mambo (la Thermomix no controla la potencia)."
+        ]
+      },
+      {
+        "paso_numero": 8,
+        "instruccion": "Verter el caldo caliente y las hebras de azafrán, rectificar de sal si hiciera falta y volcar el contenido en una cazuela o recipiente apto para el horno. Intentando que el pollo y las alcachofas queden repartidas por todo el recipiente.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "horno",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Paso de horno: se programa en el horno, no en la Mambo."
+        ]
+      },
+      {
+        "paso_numero": 9,
+        "instruccion": "Colocar en el centro la media cabeza de ajos y repartir los garbanzos cocidos de manera que queden bien distribuidos.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 10,
+        "instruccion": "Bajar la temperatura del horno a 170 °C y hornear unos 15-20 minutos, hasta que el arroz haya absorbido el caldo. Apargar el horno y dejar reposar 5 minutos dentro del horno. Servir inmediatamente.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 15,
+        "tiempo_max_minutos": 20,
+        "tipo_paso": "horno",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Paso de horno: se programa en el horno, no en la Mambo.",
+          "Horno a 170 °C."
+        ]
+      }
+    ],
+    "nutricion": {
+      "kcal": 371,
+      "proteinas_g": 17.5,
+      "grasas_g": 10.3,
+      "carbohidratos_g": 52.2,
+      "estimada": true
+    },
+    "fuente_url": "https://www.thermorecetas.com/arroz-al-horno-con-pollo-y-alcachofas/",
+    "creado_en": "2026-12-23"
+  },
+  {
+    "id": "0b9e74eb-1af2-49f7-a4e9-5c9c604cd3ff",
+    "slug": "fruta-frita",
+    "titulo": "Fruta frita",
+    "descripcion": "Fruta frita: receta de postre para 3 personas con un tiempo total de 30 min. Ingredientes principales: harina, agua, azúcar. Los 8 pasos están adaptados a la Mambo Cooking Total Gourmet con tiempos, temperaturas y velocidades convertidas.",
+    "imagen": "/images/own/fruta-frita.jpg",
+    "categoria": "postres",
+    "tiempo_total_min": 30,
+    "comensales": 3,
+    "dificultad": "Difícil",
+    "ingredientes": [
+      "300 g de harina",
+      "200 g de agua",
+      "100 g de azúcar",
+      "60 g de mantequilla a temperatura ambiente",
+      "2 huevos",
+      "10 g de levadura fresca de panadero",
+      "Fruta fresca",
+      "Jengibre en polvo",
+      "Aceite de girasol",
+      "Azúcar o azúcar vainillado"
+    ],
+    "pasos_mambo": [
+      {
+        "paso_numero": 1,
+        "instruccion": "Ponemos en la jarra la harina, el agua, el azúcar, la mantequilla, los huevos y la levadura. Programamos 10 segundos, velocidad 5. Comprobamos que está todo bien mezclado y, si es necesario, removemos todo con la espátula y programamos unos segundos más en la misma velocidad.",
+        "accesorio": "Cuchillas",
+        "velocidad": 5,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 0.17,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 2,
+        "instruccion": "Ponemos la mezcla en un bol y la dejamos reposar unos 30 minutos.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": 30,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 3,
+        "instruccion": "Unos minutos antes de que pase este tiempo vamos preparando la fruta. Pelamos el plátano, la manzana y/o la pera y los troceamos en cuadrados medianos (para que os hagáis una idea del tamaño, pensad que cada trozo de fruta irá dentro de un buñuelo). Sobre los trozos de fruta ponemos jengibre en polvo y, si os gustan los dulces muy dulces, también azúcar (sobre todo en los trozos de manzana y de pera, no tanto en los de plátano).",
+        "accesorio": "Cuchillas",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "robot",
+        "confianza": "media",
+        "sin_convertir": false,
+        "notas_conversion": [
+          "Tiempo orientativo sin cifra exacta: guíate por la indicación del paso.",
+          "El paso no fija velocidad: ajústala según el punto descrito en el texto."
+        ]
+      },
+      {
+        "paso_numero": 4,
+        "instruccion": "Ponemos a calentar abundante aceite de girasol en una sartén (también se puede utilizar la freidora).",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 5,
+        "instruccion": "Ahora, ayudándonos de una o dos cucharas, vamos formando nuestros buñuelos: ponemos un trozo de plátano, por ejemplo, dentro de la masa, lo rebozamos en ella, y lo sacamos con la cuchara junto a una buena cantidad de masa.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 6,
+        "instruccion": "Los freímos, dejando espacio entre ellos.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 7,
+        "instruccion": "Cuando estén dorados los vamos sacando a un plato cubierto con papel absorbente. Luego los rebozamos en azúcar vainillado o en azúcar normal.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      },
+      {
+        "paso_numero": 8,
+        "instruccion": "Servimos calientes o fríos, que también están muy buenos.",
+        "accesorio": "Ninguno",
+        "velocidad": null,
+        "temperatura_c": null,
+        "potencia_calorifica": null,
+        "tiempo_minutos": null,
+        "tiempo_max_minutos": null,
+        "tipo_paso": "manual",
+        "confianza": "alta",
+        "sin_convertir": false,
+        "notas_conversion": []
+      }
+    ],
+    "nutricion": {
+      "kcal": 691,
+      "proteinas_g": 14.6,
+      "grasas_g": 20.4,
+      "carbohidratos_g": 110,
+      "estimada": true
+    },
+    "fuente_url": "https://www.thermorecetas.com/fruta-frita/",
+    "creado_en": "2026-12-23"
   }
 ]
