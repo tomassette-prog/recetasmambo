@@ -11,15 +11,22 @@
 - Schema `Recipe` en las páginas de receta ✅
 - Pipeline diario funcionando (661 recetas en `data/recipes.json`)
 
-**Roto / pendiente:**
-- `www.recetasmambo.com` con certificado TLS inválido (error de seguridad para el visitante)
-- 661/661 descripciones son la MISMA plantilla ("Receta de X adaptada de Thermomix…")
-- Sin canonical en las páginas de receta
-- 45 recetas finas (<3 pasos o ingredientes cortos)
-- 4 grupos de imágenes duplicadas (fallbacks de categoría)
-- `AffiliateProducts` con precios hardcodeados y enlaces de búsqueda (tag biohackdose-21)
-- Sitemaps de 2021 (WordPress) con error en GSC; URLs legacy sin redirect
-- Deploy de Vercel por git falla en silencio (requiere deploy manual)
+**Roto / pendiente — estado re-verificado el 23/12/2026 contra código y producción:**
+
+> Este resumen estaba desactualizado y provocó trabajo repetido. Regla: comprobar el estado real antes de planificar.
+
+| Ítem | Estado |
+|---|---|
+| TLS de `www` | ✅ Hecho (sección 0.2) |
+| Descripciones plantilla | ✅ Hecho — 794 recetas, 0 plantillas y 0 duplicadas (verificado en `data/recipes.json`) |
+| Canonical en recetas | ✅ Hecho (sección 0.3) |
+| Precios hardcodeados en `AffiliateProducts` | ✅ Hecho — el componente ya no emite precios |
+| URLs legacy sin redirect | ✅ Hecho — 67 reglas en `src/lib/legacy-redirects.json`, 308 verificados en vivo |
+| Deploy de Vercel | ✅ Funciona — el workflow diario despliega vía CLI; sin auto-deploy por integración git, los pushes entran en el run de las 03:07 UTC |
+| **`/ads.txt` redirigido a `/`** | ❌ **Abierto** — trampa silenciosa: al activar publicidad el crawler leerá HTML en vez de la declaración de vendedor |
+| 43 recetas finas (<3 pasos; 8 con <3 ingredientes) | ❌ Abierto |
+| 4 grupos de imágenes duplicadas (fallbacks de categoría) | ❌ Abierto (sin verificar) |
+| Sitemaps de 2021 (WordPress) con error en GSC | ❌ Abierto (lado GSC) |
 
 ---
 
