@@ -1,11 +1,7 @@
 [
   {
-    "source": "/ads.txt",
-    "destination": "/"
-  },
-  {
-    "source": "/app-ads.txt",
-    "destination": "/"
+    "source": "/aviso-legal",
+    "destination": "/aviso-legal"
   },
   {
     "source": "/bebida-y-coctel-con-mambo",

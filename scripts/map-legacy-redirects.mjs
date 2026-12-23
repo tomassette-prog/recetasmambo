@@ -90,8 +90,6 @@ const STATIC_MAP = {
   "/sitemap_index.xml": "/sitemap.xml",
   "/page-sitemap.xml": "/sitemap.xml",
   "/post-sitemap.xml": "/sitemap.xml",
-  "/ads.txt": "/",
-  "/app-ads.txt": "/",
 };
 
 // Overrides revisados uno a uno: slug legacy -> destino cuando el match
@@ -131,7 +129,9 @@ for (const p of [...legacyPaths].sort()) {
   if (/^\/(wp-content|wp-json|tag|category)(\/|$)/.test(p)) continue;
   if (p.startsWith("/.well-known")) { stats.skipped++; continue; }
   if (/\.(jpe?g|png|gif|webp|svg|css|js|woff2?|ttf|eot)$/i.test(p)) { stats.skipped++; continue; }
-  if (p === "/favicon.ico" || p === "/robots.txt" || p === "/sitemap.xml") { stats.skipped++; continue; }
+  // Ficheros de protocolo que debe servir la propia app: redirigirlos taparía
+  // cualquier ads.txt real, porque next.config evalúa redirects() antes que public/.
+  if (p === "/favicon.ico" || p === "/robots.txt" || p === "/sitemap.xml" || p === "/ads.txt" || p === "/app-ads.txt") { stats.skipped++; continue; }
 
   if (segs.length === 2 && LEGACY_CATS.has(`/${segs[0]}`)) {
     const dest = RECIPE_OVERRIDES[p] ?? matchRecipe(segs[1]);
